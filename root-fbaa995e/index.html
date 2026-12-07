@@ -714,26 +714,32 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 </style>
 </head>
 <body>
+<style>
+.tabs{position:sticky;top:64px;z-index:20;display:flex;gap:10px;justify-content:center;padding:14px 0;background:rgba(247,248,248,.92);backdrop-filter:blur(8px)}
+.tabs button{display:flex;align-items:center;gap:10px;font:600 16px/1 Inter,system-ui,sans-serif;padding:10px 20px 10px 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-70);cursor:pointer}
+.tabs button img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.panel{display:none}.panel.on{display:block}
+details.part-d{margin-top:16px}
+details.part-d>summary{padding:20px 24px}
+details.part-d>summary .lbl{align-items:flex-start;gap:16px}
+details.part-d>summary .lbl b{display:block;font-size:19px;letter-spacing:-.01em}
+details.part-d>summary .lbl small.ps{display:block;font-family:Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;font-size:14.5px;color:var(--ink-50);margin-top:4px;line-height:1.45}
+details.part-d .pn{flex:none;font-size:12px;letter-spacing:.08em;color:var(--cobalt);background:#eef3fd;border-radius:8px;padding:6px 9px;margin-top:2px}
+details.part-d>.more-body{padding:10px 24px 34px;gap:0}
+details.part-d .sub-head:first-child{margin-top:8px}
+</style>
 <nav class="nav"><div class="nav-in">
   <a class="who" href="#top"><img src="assets/av-james.jpg" alt=""><span><b>Root Financial</b><small>YouTube Review · Dec 2026</small></span></a>
-  <div class="links">
-    <a href="#scorecard">Long-Form</a><a href="#works">What Works</a><a href="#tested">The Ask</a><a href="#wording">Wording</a><a href="#leads">Qualified Leads</a><a href="#next">January</a>
-  </div>
-  <a class="btn" href="#next" style="background:var(--cobalt)">See the plan</a>
+  <div class="links"><a href="#james">James</a><a href="#ari">Ari</a></div>
+  <a class="btn" href="#tabs" style="background:var(--cobalt)">Pick a channel</a>
 </div></nav>
 
 <header class="hero wrap" id="top">
   <span class="chip tag"><svg class="tag-yt" viewBox="0 0 28 20" aria-hidden="true"><path d="M27.4 3.1A3.5 3.5 0 0 0 25 .6C22.8 0 14 0 14 0S5.2 0 3 .6A3.5 3.5 0 0 0 .6 3.1C0 5.3 0 10 0 10s0 4.7.6 6.9A3.5 3.5 0 0 0 3 19.4c2.2.6 11 .6 11 .6s8.8 0 11-.6a3.5 3.5 0 0 0 2.4-2.5c.6-2.2.6-6.9.6-6.9s0-4.7-.6-6.9Z" fill="#ff0033"/><path d="M11.2 14.3 18.5 10l-7.3-4.3v8.6Z" fill="#fff"/></svg>Prepared for Root Financial · YouTube Performance Review, 7 Dec 2026</span>
   <h1>What's Working, and Where the Ask Should Go <span class="note">YouTube Review</span></h1>
-  <p class="sub">Long-form only: how <b>James's</b> and <b>Ari's</b> channels are really doing, which videos bring views and leads, <br>and what the call to action does to clicks and qualified leads.</p>
+  <p class="sub">Long-form only, one channel at a time: how <b>James's</b> and <b>Ari's</b> channels are really doing, <br>which videos bring views and leads, and what the call to action does to clicks and qualified leads.</p>
   <div class="work"><span class="work-t">The work behind this report</span><div class="work-g"><div><b data-n="82">82</b><span>videos transcribed, every ask found and timed</span></div><div><b data-n="174">174</b><span>calls to action mapped to the second, with the share of viewers still watching</span></div><div><b data-n="7022">7,022</b><span>Rebrandly clicks traced back to the video they came from</span></div><div><b data-n="416">416</b><span>qualified leads from Charis's weekly reports, 12 Oct to 29 Nov</span></div></div></div>
-
-  <div class="prog">
-    <div class="prog-top">
-      <div class="counter"><img src="assets/av-james.jpg" alt=""><div><small>James Conole · Rebrandly clicks, 16 videos</small><strong>6,339</strong></div></div>
-      <div class="counter"><img src="assets/av-ari.jpg" alt=""><div><small>Ari Taublieb · leads traced to 66 videos</small><strong>45</strong></div></div>
-    </div>
-  </div>
 
   <div class="letter has-photo" id="note">
     <img class="letter-photo" src="assets/gio.jpg" alt="Gio Vescovi">
@@ -743,234 +749,217 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
     </div>
     <div class="letter-body">
       <p>Hey Charis, James and Ari,</p>
-      <p>Charis asked a great question on 1 Dec: <b>does where we put the call to action change how many leads we get?</b></p>
-      <p>It might not look like it from the outside, but we haven't been placing the ask the same way every time. Across James's 16 linked videos the first ask has sat anywhere from 18% to 98% of the way in, and there have been one, two, three and four asks per video. Ari's videos have tried different wording too. So we already had the experiment. We just hadn't read the results.</p>
-      <p>The short version: <b>the spot in the video mattered much less than we expected.</b> Who's watching and what the ask says mattered more. Below is what we found, one step at a time, and the test we'd like to run in January to settle it.</p>
+      <p>The slide shows a drop, so first we looked at <b>long-form only</b>, the part we make, and at what has worked and what hasn't. Then Charis's question from 1 Dec: <b>does where we put the call to action change how many leads we get?</b></p>
+      <p>We haven't placed the ask the same way every time: across James's 16 linked videos the first ask sat anywhere from 18% to 98% of the way in. So we already had the experiment. We just hadn't read the results.</p>
+      <p>The two channels are different, so each has its own tab below. Open any part for the detail.</p>
       <p class="sign">Gio</p>
     </div>
     </div>
   </div>
 </header>
 
-<section id="promised" class="tight"><div class="wrap">
+<div class="tabs" id="tabs">
+  <button data-t="james" class="on"><img src="assets/av-james.jpg" alt="">James Conole</button>
+  <button data-t="ari"><img src="assets/av-ari.jpg" alt="">Ari Taublieb</button>
+</div>
+
+<!-- ======================= JAMES ======================= -->
+<div class="panel on" id="tab-james">
+<section class="tight"><div class="wrap">
   <div class="head">
-    <span class="chip g mono">What we'll cover</span>
-    <h2>You asked. <span class="red">Here's what we found.</span></h2>
-    <p>Each answer builds on the one before it.</p>
+    <span class="chip g mono">James Conole</span>
+    <h2>Up on the year, <span class="red">down on a high point</span></h2>
+    <p>The short answers. Open each part below for the charts and the videos.</p>
   </div>
   <div class="tbl-wrap"><table class="ans">
     <tr><th>The question</th><th>The answer</th><th>Where</th></tr>
-    <tr><td><b>Why do the numbers on the slide look down?</b></td><td>They include Shorts, which we don't make. Long-form only, James is <b>−32%</b> against Aug–Sep, his best stretch in over a year, and <b>+37%</b> over 6 months against the 6 before. It's not a yearly autumn dip (it fell 31% over the same stretch last year, before us, but rose in 2023 and 2024), and Dec to Feb is his best season. Our 4 Ari videos get <b>5x</b> his typical video.</td><td><a href="#scorecard">Part 1</a></td></tr>
-    <tr><td><b>What works for James?</b></td><td>James wins as the <b>teacher</b> (playbooks, rankings, what I tell every client) and loses with <b>urgency</b> ("Retire NOW", "retire earlier"). Oct–Nov repeated "should I retire now?" 4 times and "$2 million" twice. Leads come from specific money questions.</td><td><a href="#works">Part 2</a></td></tr>
-    <tr><td><b>Have we been testing the ask?</b></td><td>Yes. 16 James videos with first asks from 18% to 98%, and one to four asks each. Ari's asks have been worded in different ways.</td><td><a href="#tested">Part 3</a></td></tr>
-    <tr><td><b>Does an earlier ask get more clicks?</b></td><td>No, which surprised us. When the first ask came after the 40% mark, videos got <b>8.9 clicks per 1K views</b>, against <b>5.9</b> when it came earlier. The one thing that clearly failed was an ask only at the very end.</td><td><a href="#placement">Part 4</a></td></tr>
-    <tr><td><b>So what does change clicks?</b></td><td>Who's watching. The more a video is pushed on the home feed, the fewer clicks per view. That explains most of the fall from <b>10.7 to 2.7 clicks per 1K</b> between August and November.</td><td><a href="#audience">Part 5</a></td></tr>
-    <tr><td><b>Does the wording matter?</b></td><td>On Ari's channel, a lot. Telling people to <b>book a free call</b> brought <b>5x</b> the qualified leads per view of a vague ask or a comment keyword.</td><td><a href="#wording">Part 6</a></td></tr>
-    <tr><td><b>How do the two channels compare on qualified leads?</b></td><td>On fewer long-form views (425K vs 487K in 7 weeks), <b>Ari brought 3x the qualified leads</b> and nearly 2x the ones straight from YouTube.</td><td><a href="#leads">Part 7</a></td></tr>
-    <tr><td><b>What do we do now?</b></td><td>Keep one ask before the halfway mark, always say what to do next, and run a clean placement and wording test from January.</td><td><a href="#next">Part 8</a></td></tr>
+    <tr><td><b>Why does the slide look down?</b></td><td>It includes Shorts. Long-form only, Oct–Nov is <b>−32%</b> on Aug–Sep, a high point, and just under the year's average. Over 6 months, long-form is <b>+37%</b> on the 6 before us.</td><td><a href="#j-numbers">Part 1</a></td></tr>
+    <tr><td><b>What changed in Oct–Nov?</b></td><td>Reach: impressions <b>−32%</b>. Click-through held at <b>4.9%</b> and viewers still watch about 2 videos each, so the packaging works; the ideas reached fewer people.</td><td><a href="#j-numbers">Part 1</a></td></tr>
+    <tr><td><b>What works for James?</b></td><td>James wins as the <b>teacher</b> (playbooks, rankings, what I tell every client) and loses with <b>urgency</b> ("Retire NOW", "retire earlier"), narrow topics and case studies. Oct–Nov repeated "should I retire now?" 4 times.</td><td><a href="#j-works">Part 2</a></td></tr>
+    <tr><td><b>Does an earlier ask get more clicks?</b></td><td>No. First ask after 40%: <b>8.9 clicks per 1K views</b>; before 40%: <b>5.9</b>. Only an end-only ask clearly failed.</td><td><a href="#j-ask">Part 3</a></td></tr>
+    <tr><td><b>So what changes clicks?</b></td><td>Who's watching. The more a video is pushed on the home feed, the fewer clicks per view.</td><td><a href="#j-who">Part 4</a></td></tr>
+    <tr><td><b>Do clicks turn into leads?</b></td><td>Not in step. The videos with the most clicks didn't bring the most qualified leads; "is my number enough?" videos did.</td><td><a href="#j-leads">Part 5</a></td></tr>
+    <tr><td><b>What do we do now?</b></td><td>Teach, don't push; one ask before the halfway mark; a clean placement test from January.</td><td><a href="#j-next">Part 6</a></td></tr>
   </table></div>
 
-  <div class="sub-head">
-    <h3>The whole report in one minute</h3>
-    <p>If you read nothing else, read this.</p>
-  </div>
-  <div class="tldr" style="margin-top:0">
-    <div class="tl g"><h3>What we found</h3><ol>
-      <li><b>Long-form only, James is up 37%</b> on the 6 months before us; the slide's drop includes Shorts.</li>
-      <li><b>Placement isn't the lever.</b> Early, middle and late asks all land in a similar range.</li>
-      <li><b>An end-only ask is the exception.</b> James's 28 Nov video got 1.0 click per 1K, the lowest of all 16.</li>
-      <li><b>More asks didn't help.</b> Two asks did at least as well as three or four.</li>
-    </ol></div>
-    <div class="tl b"><h3>What really moves leads</h3><ol>
-      <li><b>Who's watching:</b> people who come from suggested videos click far more than home-feed viewers.</li>
-      <li><b>What the ask says:</b> "book a free call" beats a vague link 5 to 1 on Ari's channel.</li>
-      <li><b>Ari converts 3x more qualified leads</b> on fewer long-form views.</li>
-    </ol></div>
-    <div class="tl r"><h3>What we do next</h3><ol>
-      <li><b>One ask before the halfway mark,</b> every video.</li>
-      <li><b>Every ask says what to do:</b> book the call, scan the code.</li>
-      <li><b>From January, a clean test:</b> early vs mid asks over 8 videos per channel.</li>
-    </ol></div>
-  </div>
-</div></section>
+<details class="more part-d" id="j-numbers">
+    <summary><span class="lbl"><span class="pn mono">PART 1</span><span><b>The numbers, long-form only</b><small class="ps">Two months at a time, why Oct–Nov dipped, and 6 months with us vs the 6 before</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
 
-
-<section id="scorecard"><div class="wrap">
-  <div class="head">
-    <span class="chip k mono">Part 1 · The Numbers, Long-Form Only</span>
-    <h2>Take out the Shorts and the picture <span class="red">changes</span></h2>
-    <p>The slide compares <b>1 Oct to 30 Nov</b> with <b>1 Aug to 30 Sep</b>, and counts Shorts. We only make the long-form videos, so here are the same two periods with Shorts taken out.</p>
-  </div>
   <div class="tbl-wrap"><table>
     <tr><th></th><th>On the slide (Shorts included)</th><th>Long-form only</th></tr>
-    <tr><td><b>James · engaged views</b></td><td>945K (−41%)</td><td><b>649K (−32%)</b></td></tr>
-    <tr><td><b>James · watch hours</b></td><td>76K (−34%)</td><td><b>73K (−33%)</b></td></tr>
-    <tr><td><b>James · net subscribers</b></td><td>+1.3K (−62%)</td><td><b>+1.6K (−51%)</b></td></tr>
-    <tr><td><b>Ari · engaged views</b></td><td>903K (+6%)</td><td><b>514K (−6%)</b></td></tr>
-    <tr><td><b>Ari · watch hours</b></td><td>51K (−4%)</td><td><b>44K (−8%)</b></td></tr>
+    <tr><td><b>Engaged views</b></td><td>945K (−41%)</td><td><b>649K (−32%)</b></td></tr>
+    <tr><td><b>Watch hours</b></td><td>76K (−34%)</td><td><b>73K (−33%)</b></td></tr>
+    <tr><td><b>Net subscribers</b></td><td>+1.3K (−62%)</td><td><b>+1.6K (−51%)</b></td></tr>
   </table></div>
-  <p class="src">James's Shorts fell 54% between the two periods, which makes the slide look worse than the long-form did. Ari's +6% came from Shorts, which his own team makes. Source: YouTube Analytics, split by content type.</p>
+  <p class="src">The slide compares 1 Oct to 30 Nov with 1 Aug to 30 Sep and counts Shorts, which we don't make. James's Shorts fell 54%, which made the slide look worse than the long-form did.</p>
 
   <div class="sub-head">
-    <span class="part">a) James, two months at a time</span>
-    <h3>Aug–Sep was a high point, not the normal</h3>
-    <p>Long-form engaged views in every two-month block of the last year. Grey = before we started; blue = with us. The channel was falling before June, grew for two blocks in a row, and Oct–Nov came back to the Dec–Jan level.</p>
+    <span class="part">a) Two months at a time</span>
+    <h3>Aug–Sep was a high point. Oct–Nov sits just under the average.</h3>
+    <p>Long-form engaged views in every two-month block of the last year. Grey = before we started; blue = with us. The dashed line is the average of the six blocks (702K).</p>
   </div>
   <div class="chart">
     <div class="chart-t"><b>James · long-form engaged views per two months</b>
-      <div class="legend"><span><i style="background:#d5dae3"></i>Before Talking Heads</span><span><i style="background:var(--cobalt)"></i>With Talking Heads</span></div>
+      <div class="legend"><span><i style="background:#d5dae3"></i>Before Talking Heads</span><span><i style="background:var(--cobalt)"></i>With Talking Heads</span><span><i style="background:#111417"></i>Average</span></div>
     </div>
-    <div class="bars" style="height:260px;padding-top:52px">
-<div class="bar" style="--h:68.9%" title="Dec–Jan: 657K engaged views, 79K watch hours"><em>657K</em><i style="height:68.9%;background:#d5dae3"></i></div>
-<div class="bar" style="--h:67.4%" title="Feb–Mar: 643K engaged views, 67K watch hours"><span class="flag">-2%</span><em>643K</em><i style="height:67.4%;background:#d5dae3"></i></div>
-<div class="bar" style="--h:52.4%" title="Apr–May: 500K engaged views, 50K watch hours"><span class="flag">-22%</span><em>500K</em><i style="height:52.4%;background:#d5dae3"></i></div>
-<div class="bar" style="--h:84.7%" title="Jun–Jul: 808K engaged views, 85K watch hours"><span class="flag">+62%</span><em>808K</em><i style="height:84.7%;background:var(--cobalt)"></i></div>
-<div class="bar" style="--h:100.0%" title="Aug–Sep: 954K engaged views, 110K watch hours"><span class="flag">+18%</span><em>954K</em><i style="height:100.0%;background:var(--cobalt)"></i></div>
-<div class="bar" style="--h:68.0%" title="Oct–Nov: 649K engaged views, 73K watch hours"><span class="flag">-32%</span><em>649K</em><i style="height:68.0%;background:var(--cobalt)"></i></div>
-    </div>
-    <div class="xl"><span>Dec–Jan</span><span>Feb–Mar</span><span>Apr–May</span><span>Jun–Jul</span><span>Aug–Sep</span><span>Oct–Nov</span></div>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 340" width="100%" role="img" aria-label="James long-form engaged views per two months with the average" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:620px">
+<line x1="50" x2="980" y1="124.5" y2="124.5" stroke="#111417" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="81.5" y="135.8" width="110.4" height="164.2" rx="6" fill="#d5dae3"><title>Dec–Jan: 657K engaged views, 79K watch hours</title></rect>
+<text x="136.7" y="125.8" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">657K</text>
+<text x="136.7" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Dec–Jan</text>
+<rect x="234.8" y="139.2" width="110.4" height="160.8" rx="6" fill="#d5dae3"><title>Feb–Mar: 643K engaged views, 67K watch hours</title></rect>
+<text x="290.0" y="129.2" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">643K</text>
+<text x="290.0" y="109.2" text-anchor="middle" font-size="13" font-weight="700" fill="#e4003b">-2%</text>
+<text x="290.0" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Feb–Mar</text>
+<rect x="388.1" y="175.0" width="110.4" height="125.0" rx="6" fill="#d5dae3"><title>Apr–May: 500K engaged views, 50K watch hours</title></rect>
+<text x="443.3" y="165.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">500K</text>
+<text x="443.3" y="145.0" text-anchor="middle" font-size="13" font-weight="700" fill="#e4003b">-22%</text>
+<text x="443.3" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Apr–May</text>
+<rect x="541.5" y="98.0" width="110.4" height="202.0" rx="6" fill="#1f4fe0"><title>Jun–Jul: 808K engaged views, 85K watch hours</title></rect>
+<text x="596.7" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">808K</text>
+<text x="596.7" y="68.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0a8a4a">+62%</text>
+<text x="596.7" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Jun–Jul</text>
+<rect x="694.8" y="61.5" width="110.4" height="238.5" rx="6" fill="#1f4fe0"><title>Aug–Sep: 954K engaged views, 110K watch hours</title></rect>
+<text x="750.0" y="51.5" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">954K</text>
+<text x="750.0" y="31.5" text-anchor="middle" font-size="13" font-weight="700" fill="#0a8a4a">+18%</text>
+<text x="750.0" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Aug–Sep</text>
+<rect x="848.1" y="137.8" width="110.4" height="162.2" rx="6" fill="#1f4fe0"><title>Oct–Nov: 649K engaged views, 73K watch hours</title></rect>
+<text x="903.3" y="127.8" text-anchor="middle" font-size="15" font-weight="700" fill="#111417" stroke="#fff" stroke-width="5" paint-order="stroke">649K</text>
+<text x="903.3" y="107.8" text-anchor="middle" font-size="13" font-weight="700" fill="#e4003b">-32%</text>
+<text x="903.3" y="324" text-anchor="middle" font-size="13" fill="#6b737a">Oct–Nov</text>
+<text x="46" y="128.5" text-anchor="end" font-size="12" font-weight="700" fill="#111417">avg</text>
+<text x="46" y="142.5" text-anchor="end" font-size="12" fill="#6b737a">702K</text>
+<line x1="50" x2="980" y1="300" y2="300" stroke="#dee1e3" stroke-width="2"/></svg></div>
   </div>
   <p class="src">Watch hours follow the same line: 79K, 67K, 50K, then 85K, 110K, 73K. Aug–Sep was the channel's best stretch since mid-2025 (its all-time peak was early 2024). Give Me 16 Mins (28 Nov) counts towards December.</p>
 
   <div class="sub-head">
-    <span class="part">b) Is Oct–Nov always slower?</span>
-    <h3>Not every year. But the new year is James's strongest season.</h3>
-    <p>Each line is one year of James's long-form watch hours, month by month, set against that year's own average (100). That way a small year and a big year can share one chart. Watch hours are used because YouTube changed how it counts views in 2026.</p>
+    <span class="part">b) Why Oct–Nov dipped</span>
+    <h3>Fewer people reached, not worse packaging or less loyal viewers</h3>
+    <p>The same check Saf did for September: impressions, click-through rate and how many videos each viewer watches, long-form only.</p>
   </div>
   <div class="chart">
-    <div class="chart-t"><b>James · long-form watch hours by month, each year against its own average</b>
-      <div class="legend"><span><i style="background:#c9ced6"></i>2023</span><span><i style="background:#959ea6"></i>2024</span><span><i style="background:#4b535b"></i>2025</span><span><i style="background:var(--cobalt)"></i>2026</span></div>
+    <div class="chart-t"><b>James · long-form, by two-month block</b>
+      <div class="legend"><span><i style="background:#d5dae3"></i>Before Talking Heads</span><span><i style="background:var(--cobalt)"></i>With Talking Heads</span></div>
     </div>
-    <div style="overflow-x:auto"><svg viewBox="0 0 1000 345" width="100%" role="img" aria-label="James: long-form watch hours by month, each year indexed to its own monthly average" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:680px">
-<rect x="711" y="26" width="151" height="274" fill="#fdf6e3"/>
-<text x="787" y="20" text-anchor="middle" font-size="12.5" font-weight="600" fill="#6b737a">Oct–Nov</text>
-<line x1="70" x2="900" y1="300.0" y2="300.0" stroke="#eceef0" stroke-width="1"/>
-<text x="60" y="304.0" text-anchor="end" font-size="12" fill="#6b737a" font-weight="400">0</text>
-<line x1="70" x2="900" y1="235.0" y2="235.0" stroke="#eceef0" stroke-width="1"/>
-<text x="60" y="239.0" text-anchor="end" font-size="12" fill="#6b737a" font-weight="400">50</text>
-<line x1="70" x2="900" y1="170.0" y2="170.0" stroke="#9aa1a8" stroke-width="1.5"/>
-<text x="60" y="174.0" text-anchor="end" font-size="12" fill="#6b737a" font-weight="700">avg 100</text>
-<line x1="70" x2="900" y1="105.0" y2="105.0" stroke="#eceef0" stroke-width="1"/>
-<text x="60" y="109.0" text-anchor="end" font-size="12" fill="#6b737a" font-weight="400">150</text>
-<line x1="70" x2="900" y1="40.0" y2="40.0" stroke="#eceef0" stroke-width="1"/>
-<text x="60" y="44.0" text-anchor="end" font-size="12" fill="#6b737a" font-weight="400">200</text>
-<text x="70.0" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Jan</text>
-<text x="145.5" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Feb</text>
-<text x="220.9" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Mar</text>
-<text x="296.4" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Apr</text>
-<text x="371.8" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">May</text>
-<text x="447.3" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Jun</text>
-<text x="522.7" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Jul</text>
-<text x="598.2" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Aug</text>
-<text x="673.6" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Sep</text>
-<text x="749.1" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Oct</text>
-<text x="824.5" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Nov</text>
-<text x="900.0" y="322" text-anchor="middle" font-size="12.5" fill="#6b737a">Dec</text>
-<path d="M70.0,232.6 L145.5,159.6 L220.9,177.3 L296.4,170.9 L371.8,192.4 L447.3,230.2 L522.7,191.3 L598.2,185.9 L673.6,115.6 L749.1,175.7 L824.5,105.3 L900.0,103.0" fill="none" stroke="#c9ced6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
-<circle cx="70.0" cy="232.6" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Jan 2023: 24,563 long-form watch hours, 52 vs the year average of 100</title></circle>
-<circle cx="145.5" cy="159.6" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Feb 2023: 51,133 long-form watch hours, 108 vs the year average of 100</title></circle>
-<circle cx="220.9" cy="177.3" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Mar 2023: 44,685 long-form watch hours, 94 vs the year average of 100</title></circle>
-<circle cx="296.4" cy="170.9" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Apr 2023: 47,004 long-form watch hours, 99 vs the year average of 100</title></circle>
-<circle cx="371.8" cy="192.4" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>May 2023: 39,179 long-form watch hours, 83 vs the year average of 100</title></circle>
-<circle cx="447.3" cy="230.2" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Jun 2023: 25,408 long-form watch hours, 54 vs the year average of 100</title></circle>
-<circle cx="522.7" cy="191.3" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Jul 2023: 39,579 long-form watch hours, 84 vs the year average of 100</title></circle>
-<circle cx="598.2" cy="185.9" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Aug 2023: 41,541 long-form watch hours, 88 vs the year average of 100</title></circle>
-<circle cx="673.6" cy="115.6" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Sep 2023: 67,142 long-form watch hours, 142 vs the year average of 100</title></circle>
-<circle cx="749.1" cy="175.7" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Oct 2023: 45,260 long-form watch hours, 96 vs the year average of 100</title></circle>
-<circle cx="824.5" cy="105.3" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Nov 2023: 70,924 long-form watch hours, 150 vs the year average of 100</title></circle>
-<circle cx="900.0" cy="103.0" r="3.5" fill="#c9ced6" stroke="#fff" stroke-width="2"><title>Dec 2023: 71,746 long-form watch hours, 152 vs the year average of 100</title></circle>
-<text x="910.0" y="107.0" font-size="13" font-weight="700" fill="#959ea6">2023</text>
-<path d="M70.0,159.8 L145.5,75.8 L220.9,108.9 L296.4,148.4 L371.8,159.6 L447.3,194.2 L522.7,212.6 L598.2,218.6 L673.6,201.2 L749.1,184.6 L824.5,209.6 L900.0,166.6" fill="none" stroke="#959ea6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
-<circle cx="70.0" cy="159.8" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Jan 2024: 128,309 long-form watch hours, 108 vs the year average of 100</title></circle>
-<circle cx="145.5" cy="75.8" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Feb 2024: 205,147 long-form watch hours, 172 vs the year average of 100</title></circle>
-<circle cx="220.9" cy="108.9" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Mar 2024: 174,908 long-form watch hours, 147 vs the year average of 100</title></circle>
-<circle cx="296.4" cy="148.4" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Apr 2024: 138,725 long-form watch hours, 117 vs the year average of 100</title></circle>
-<circle cx="371.8" cy="159.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>May 2024: 128,484 long-form watch hours, 108 vs the year average of 100</title></circle>
-<circle cx="447.3" cy="194.2" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Jun 2024: 96,787 long-form watch hours, 81 vs the year average of 100</title></circle>
-<circle cx="522.7" cy="212.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Jul 2024: 79,943 long-form watch hours, 67 vs the year average of 100</title></circle>
-<circle cx="598.2" cy="218.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Aug 2024: 74,502 long-form watch hours, 63 vs the year average of 100</title></circle>
-<circle cx="673.6" cy="201.2" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Sep 2024: 90,417 long-form watch hours, 76 vs the year average of 100</title></circle>
-<circle cx="749.1" cy="184.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Oct 2024: 105,651 long-form watch hours, 89 vs the year average of 100</title></circle>
-<circle cx="824.5" cy="209.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Nov 2024: 82,733 long-form watch hours, 70 vs the year average of 100</title></circle>
-<circle cx="900.0" cy="166.6" r="3.5" fill="#959ea6" stroke="#fff" stroke-width="2"><title>Dec 2024: 122,042 long-form watch hours, 103 vs the year average of 100</title></circle>
-<text x="910.0" y="170.6" font-size="13" font-weight="700" fill="#959ea6">2024</text>
-<path d="M70.0,101.6 L145.5,90.9 L220.9,161.5 L296.4,207.0 L371.8,147.5 L447.3,144.7 L522.7,163.9 L598.2,170.2 L673.6,188.3 L749.1,214.7 L824.5,219.2 L900.0,230.5" fill="none" stroke="#4b535b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="70.0" cy="101.6" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Jan 2025: 107,035 long-form watch hours, 153 vs the year average of 100</title></circle>
-<circle cx="145.5" cy="90.9" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Feb 2025: 112,774 long-form watch hours, 161 vs the year average of 100</title></circle>
-<circle cx="220.9" cy="161.5" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Mar 2025: 74,722 long-form watch hours, 107 vs the year average of 100</title></circle>
-<circle cx="296.4" cy="207.0" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Apr 2025: 50,150 long-form watch hours, 72 vs the year average of 100</title></circle>
-<circle cx="371.8" cy="147.5" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>May 2025: 82,236 long-form watch hours, 117 vs the year average of 100</title></circle>
-<circle cx="447.3" cy="144.7" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Jun 2025: 83,751 long-form watch hours, 119 vs the year average of 100</title></circle>
-<circle cx="522.7" cy="163.9" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Jul 2025: 73,405 long-form watch hours, 105 vs the year average of 100</title></circle>
-<circle cx="598.2" cy="170.2" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Aug 2025: 70,023 long-form watch hours, 100 vs the year average of 100</title></circle>
-<circle cx="673.6" cy="188.3" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Sep 2025: 60,255 long-form watch hours, 86 vs the year average of 100</title></circle>
-<circle cx="749.1" cy="214.7" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Oct 2025: 46,007 long-form watch hours, 66 vs the year average of 100</title></circle>
-<circle cx="824.5" cy="219.2" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Nov 2025: 43,571 long-form watch hours, 62 vs the year average of 100</title></circle>
-<circle cx="900.0" cy="230.5" r="3.5" fill="#4b535b" stroke="#fff" stroke-width="2"><title>Dec 2025: 37,490 long-form watch hours, 53 vs the year average of 100</title></circle>
-<text x="910.0" y="234.5" font-size="13" font-weight="700" fill="#4b535b">2025</text>
-<path d="M70.0,160.6 L145.5,184.6 L220.9,192.3 L296.4,207.8 L371.8,224.6 L447.3,184.5 L522.7,131.4 L598.2,79.8 L673.6,150.6 L749.1,158.0 L824.5,195.8" fill="none" stroke="#1f4fe0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="70.0" cy="160.6" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Jan 2026: 41,567 long-form watch hours, 107 vs the year average of 100</title></circle>
-<circle cx="145.5" cy="184.6" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Feb 2026: 34,395 long-form watch hours, 89 vs the year average of 100</title></circle>
-<circle cx="220.9" cy="192.3" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Mar 2026: 32,116 long-form watch hours, 83 vs the year average of 100</title></circle>
-<circle cx="296.4" cy="207.8" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Apr 2026: 27,477 long-form watch hours, 71 vs the year average of 100</title></circle>
-<circle cx="371.8" cy="224.6" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>May 2026: 22,473 long-form watch hours, 58 vs the year average of 100</title></circle>
-<circle cx="447.3" cy="184.5" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Jun 2026: 34,419 long-form watch hours, 89 vs the year average of 100</title></circle>
-<circle cx="522.7" cy="131.4" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Jul 2026: 50,244 long-form watch hours, 130 vs the year average of 100</title></circle>
-<circle cx="598.2" cy="79.8" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Aug 2026: 65,633 long-form watch hours, 169 vs the year average of 100</title></circle>
-<circle cx="673.6" cy="150.6" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Sep 2026: 44,528 long-form watch hours, 115 vs the year average of 100</title></circle>
-<circle cx="749.1" cy="158.0" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Oct 2026: 42,339 long-form watch hours, 109 vs the year average of 100</title></circle>
-<circle cx="824.5" cy="195.8" r="4.5" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Nov 2026: 31,075 long-form watch hours, 80 vs the year average of 100</title></circle>
-<text x="834.5" y="199.8" font-size="13" font-weight="700" fill="#1f4fe0">2026</text>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 300" width="100%" role="img" aria-label="James long-form impressions, click-through rate and videos per viewer, by two-month block" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:680px">
+<text x="170" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Impressions</text>
+<rect x="26" y="80.0" width="40" height="160.0" rx="5" fill="#d5dae3"><title>Dec–Jan: 16.2M</title></rect>
+<text x="46" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">16.2M</text>
+<text x="46" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Dec</text>
+<rect x="75" y="149.4" width="40" height="90.6" rx="5" fill="#d5dae3"><title>Feb–Mar: 9.2M</title></rect>
+<text x="95" y="142.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">9.2M</text>
+<text x="95" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Feb</text>
+<rect x="124" y="174.5" width="40" height="65.5" rx="5" fill="#d5dae3"><title>Apr–May: 6.6M</title></rect>
+<text x="144" y="167.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">6.6M</text>
+<text x="144" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Apr</text>
+<rect x="173" y="145.9" width="40" height="94.1" rx="5" fill="#1f4fe0"><title>Jun–Jul: 9.5M</title></rect>
+<text x="193" y="138.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">9.5M</text>
+<text x="193" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Jun</text>
+<rect x="222" y="126.6" width="40" height="113.4" rx="5" fill="#1f4fe0"><title>Aug–Sep: 11.5M</title></rect>
+<text x="242" y="119.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">11.5M</text>
+<text x="242" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Aug</text>
+<rect x="271" y="162.4" width="40" height="77.6" rx="5" fill="#e4003b"><title>Oct–Nov: 7.9M</title></rect>
+<text x="291" y="155.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">7.9M</text>
+<text x="291" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Oct</text>
+<line x1="20" x2="320" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
+<text x="500" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Click-through rate</text>
+<rect x="356" y="164.7" width="40" height="75.3" rx="5" fill="#d5dae3"><title>Dec–Jan: 2.4%</title></rect>
+<text x="376" y="157.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.4%</text>
+<text x="376" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Dec</text>
+<rect x="405" y="111.4" width="40" height="128.6" rx="5" fill="#d5dae3"><title>Feb–Mar: 4.1%</title></rect>
+<text x="425" y="104.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">4.1%</text>
+<text x="425" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Feb</text>
+<rect x="454" y="95.7" width="40" height="144.3" rx="5" fill="#d5dae3"><title>Apr–May: 4.6%</title></rect>
+<text x="474" y="88.7" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">4.6%</text>
+<text x="474" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Apr</text>
+<rect x="503" y="80.0" width="40" height="160.0" rx="5" fill="#1f4fe0"><title>Jun–Jul: 5.1%</title></rect>
+<text x="523" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">5.1%</text>
+<text x="523" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Jun</text>
+<rect x="552" y="92.5" width="40" height="147.5" rx="5" fill="#1f4fe0"><title>Aug–Sep: 4.7%</title></rect>
+<text x="572" y="85.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">4.7%</text>
+<text x="572" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Aug</text>
+<rect x="601" y="86.3" width="40" height="153.7" rx="5" fill="#1f4fe0"><title>Oct–Nov: 4.9%</title></rect>
+<text x="621" y="79.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">4.9%</text>
+<text x="621" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Oct</text>
+<line x1="350" x2="650" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
+<text x="830" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Videos watched per viewer</text>
+<rect x="686" y="88.4" width="40" height="151.6" rx="5" fill="#d5dae3"><title>Dec–Jan: 2.19</title></rect>
+<text x="706" y="81.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.19</text>
+<text x="706" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Dec</text>
+<rect x="735" y="100.6" width="40" height="139.4" rx="5" fill="#d5dae3"><title>Feb–Mar: 2.02</title></rect>
+<text x="755" y="93.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.02</text>
+<text x="755" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Feb</text>
+<rect x="784" y="109.0" width="40" height="131.0" rx="5" fill="#d5dae3"><title>Apr–May: 1.89</title></rect>
+<text x="804" y="102.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">1.89</text>
+<text x="804" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Apr</text>
+<rect x="833" y="100.3" width="40" height="139.7" rx="5" fill="#1f4fe0"><title>Jun–Jul: 2.02</title></rect>
+<text x="853" y="93.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.02</text>
+<text x="853" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Jun</text>
+<rect x="882" y="80.0" width="40" height="160.0" rx="5" fill="#1f4fe0"><title>Aug–Sep: 2.31</title></rect>
+<text x="902" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.31</text>
+<text x="902" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Aug</text>
+<rect x="931" y="97.0" width="40" height="143.0" rx="5" fill="#1f4fe0"><title>Oct–Nov: 2.07</title></rect>
+<text x="951" y="90.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#111417">2.07</text>
+<text x="951" y="256" text-anchor="middle" font-size="10.5" fill="#6b737a">Oct</text>
+<line x1="680" x2="980" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
 </svg></div>
   </div>
-  <div class="tbl-wrap" style="margin-top:20px"><table>
-    <tr><th>Aug–Sep → Oct–Nov, long-form watch hours</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th><th>2026</th></tr>
-    <tr><td><b>James</b></td><td class="red"><b>-20%</b></td><td class="green"><b>+7%</b></td><td class="green"><b>+14%</b></td><td class="red"><b>-31%</b></td><td class="red"><b>-33%</b></td></tr>
-    <tr><td><b>Ari</b></td><td>n/a</td><td class="red"><b>-5%</b></td><td class="green"><b>+33%</b></td><td class="green"><b>+13%</b></td><td class="red"><b>-8%</b></td></tr>
-  </table></div>
   <div class="g3" style="margin-top:24px">
-    <div class="card t-yellow"><h3>No fixed autumn dip</h3><p>James's Oct–Nov was down on Aug–Sep in 2022 and 2025, and up in 2023 and 2024. Ari's was up or flat most years. So the season alone doesn't explain this year's drop.</p></div>
-    <div class="card t-red"><h3>It has happened before</h3><p>Last year, before we started, James's channel fell <b>31%</b> over the same stretch, about the same as this year's <b>33%</b>.</p></div>
-    <div class="card t-green"><h3>The new year is the big one</h3><p>In every year from 2022 to 2025, James's best month fell between <b>December and February</b>. People plan their retirement at the turn of the year, so the holiday videos are the ones to make count.</p></div>
+    <div class="card t-red"><h3>Impressions fell -32%</h3><p>YouTube showed James's videos 11.5M times in Aug–Sep and 7.9M in Oct–Nov. The ideas in Oct–Nov reached fewer people (see What Works: narrower and repeated angles).</p></div>
+    <div class="card t-green"><h3>Click-through held at 4.9%</h3><p>Up from 4.7% in Aug–Sep, and above the 4.1% to 4.6% before we started. When people see a thumbnail, they click as often as ever. Packaging isn't the problem.</p></div>
+    <div class="card t-blue"><h3>About 2 videos per viewer</h3><p>Each viewer watched 2.07 long-form videos in Oct–Nov, down from a high of 2.31 in Aug–Sep but above the 1.89 of Apr–May. Most viewers who find James still watch a second video.</p></div>
   </div>
+  <p class="src">YouTube Studio, content type "Videos" (long-form). Videos per viewer = long-form engaged views divided by unique long-form viewers. Studio's own "average views per viewer" for the whole channel (the figure in Saf's September review) went 2.1 (Apr–May), 2.3, 2.5, then 2.3 in Oct–Nov. Dec–Jan had 16.2M impressions at 2.4%, likely a few videos pushed very widely.</p>
 
   <div class="sub-head">
     <span class="part">c) The fair comparison</span>
-    <h3>Six months with us vs the six months before: +37% long-form engaged views</h3>
+    <h3>Six months with us vs the six months before</h3>
     <p>Same length windows, long-form only, starting the day The Real Math of Working 1 More Year went out (6 June).</p>
   </div>
-  <div class="formulas">
-    <div class="fx up"><strong>+37%</strong><span><b>Engaged views</b>2.41M, up from 1.76M</span></div>
-    <div class="fx up"><strong>+42%</strong><span><b>Watch hours</b>268K, up from 189K</span></div>
-    <div class="fx up"><strong>+21%</strong><span><b>Net subscribers</b>+8.0K, up from +6.6K</span></div>
-    <div class="fx mid"><strong>Nov</strong><span><b>The one to watch</b>November alone (31K watch hours) was back near the monthly average before June. Part 2 shows why.</span></div>
+  <div class="chart">
+    <div class="chart-t"><b>James · long-form, 181 days before vs 181 days with us</b>
+      <div class="legend"><span><i style="background:#d5dae3"></i>6 months before</span><span><i style="background:var(--cobalt)"></i>6 months with us</span></div>
+    </div>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 300" width="100%" role="img" aria-label="James long-form, six months before vs six months with Talking Heads" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:620px">
+<text x="165" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Engaged views</text>
+<text x="165" y="44" text-anchor="middle" font-size="14" font-weight="800" fill="#0a8a4a">+37%</text>
+<rect x="70" y="115.9" width="80" height="124.1" rx="6" fill="#d5dae3"><title>Engaged views, 6 months before: 1.76M</title></rect>
+<text x="110" y="107.9" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">1.76M</text>
+<text x="110" y="260" text-anchor="middle" font-size="12" fill="#6b737a">Before</text>
+<rect x="180" y="70.0" width="80" height="170.0" rx="6" fill="#1f4fe0"><title>Engaged views, 6 months with us: 2.41M</title></rect>
+<text x="220" y="62.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">2.41M</text>
+<text x="220" y="260" text-anchor="middle" font-size="12" fill="#6b737a">With us</text>
+<line x1="60" x2="270" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
+<text x="495" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Watch hours</text>
+<text x="495" y="44" text-anchor="middle" font-size="14" font-weight="800" fill="#0a8a4a">+42%</text>
+<rect x="400" y="120.1" width="80" height="119.9" rx="6" fill="#d5dae3"><title>Watch hours, 6 months before: 189K</title></rect>
+<text x="440" y="112.1" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">189K</text>
+<text x="440" y="260" text-anchor="middle" font-size="12" fill="#6b737a">Before</text>
+<rect x="510" y="70.0" width="80" height="170.0" rx="6" fill="#1f4fe0"><title>Watch hours, 6 months with us: 268K</title></rect>
+<text x="550" y="62.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">268K</text>
+<text x="550" y="260" text-anchor="middle" font-size="12" fill="#6b737a">With us</text>
+<line x1="390" x2="600" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
+<text x="825" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#111417">Net subscribers</text>
+<text x="825" y="44" text-anchor="middle" font-size="14" font-weight="800" fill="#0a8a4a">+21%</text>
+<rect x="730" y="99.8" width="80" height="140.2" rx="6" fill="#d5dae3"><title>Net subscribers, 6 months before: 6.6K</title></rect>
+<text x="770" y="91.8" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">+6.6K</text>
+<text x="770" y="260" text-anchor="middle" font-size="12" fill="#6b737a">Before</text>
+<rect x="840" y="70.0" width="80" height="170.0" rx="6" fill="#1f4fe0"><title>Net subscribers, 6 months with us: 8.0K</title></rect>
+<text x="880" y="62.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">+8.0K</text>
+<text x="880" y="260" text-anchor="middle" font-size="12" fill="#6b737a">With us</text>
+<line x1="720" x2="930" y1="240" y2="240" stroke="#dee1e3" stroke-width="2"/>
+</svg></div>
   </div>
+  <p class="src">Each pair has its own scale. November alone (31K watch hours) was back near the monthly average before June; What Works shows why.</p>
 
-  <div class="sub-head">
-    <span class="part">d) Ari</span>
-    <h3>Our 4 videos get 5x the views of a typical Ari video</h3>
-    <p>We started with Ari on 7 Nov, so Oct–Nov is mostly his team's work. A fairer read: engaged views in each video's first 7 days, our 4 against his team's 39 long-form videos since 1 Sep.</p>
-  </div>
-  <div class="vs">
-    <div class="stat lose"><strong>4.8K</strong><span>typical first-7-day engaged views, Ari's team, 39 videos (about 3 a week)</span></div>
-    <div class="vs-mid">vs</div>
-    <div class="stat win"><strong>24.9K</strong><span>typical first-7-day engaged views, our 4 videos (1 a week)</span></div>
-  </div>
-  <div class="vgrid" style="margin-top:24px">
-<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">63.2K in 7 days</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · #1 on the slide for views (103K) and qualified leads (10)</small></a>
-<a class="v" href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/FKaFpx6Alkw.jpg" alt="" loading="lazy"></div><span class="badge g">26.5K in 7 days</span><b>I'm (Politely) Begging You To Retire Before It’s Too Late…</b><small>14 Nov</small></a>
-<a class="v" href="https://youtu.be/flyRNJqP_Xs" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/flyRNJqP_Xs.jpg" alt="" loading="lazy"></div><span class="badge g">23.2K in 7 days</span><b>How Many Retirees Actually Have $2 Million? (It’s Not What You Think)</b><small>21 Nov</small></a>
-<a class="v" href="https://youtu.be/PpwlMBVzHoU" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/PpwlMBVzHoU.jpg" alt="" loading="lazy"></div><span class="badge">7.5K in 7 days</span><b>If You’re 55, This Is The Plan I’d Use To Retire By 60</b><small>28 Nov, Thanksgiving weekend</small></a>
-  </div>
-  <p class="src">Per week, our one video brings about 25K engaged views in its first 7 days, against about 14K from three of his team's.</p>
-</div></section>
+    </div>
+  </details>
+<details class="more part-d" id="j-works">
+    <summary><span class="lbl"><span class="pn mono">PART 2</span><span><b>What works for James</b><small class="ps">Top 10 vs bottom 10 for views, the Oct–Nov videos, and the videos that bring leads</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
 
-<section id="works"><div class="wrap">
-  <div class="head">
-    <span class="chip g mono">Part 2 · What Works for James</span>
-    <h2>The top 10 vs the bottom 10, <span class="red">for views and for leads</span></h2>
-    <p>All 26 long-form videos since 6 June, scored on engaged views against the typical video: <b>1.00x</b> = typical, <b>2.00x</b> = twice that. First 28 days, or first 7 days for the newest.</p>
-  </div>
   <div class="tldr" style="margin-bottom:32px">
     <h3>The pattern in one line: James is the teacher, not the alarm bell</h3>
     <div class="tldr-g">
@@ -983,6 +972,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
         <li><b>Urgency, act now:</b> Retire NOW If You Answer YES, 5 Signs You Should Retire Earlier, Think Twice Before You Retire at 65, Sell These 10 Things BEFORE You Retire.</li>
         <li><b>That tone is all over retirement YouTube.</b> From James, the advisor and educator, it lands less well.</li>
         <li><b>Narrow topics</b> (one tax list, Social Security at 62, Buy, Borrow, Die) reach fewer people, whatever the tone.</li>
+        <li><b>Case studies</b> (How Much Can You Spend With $2.5 Million, REAL Case Study, 0.83x) reach fewer people too. But they bring clicks: that one had the <b>highest click rate of all 16 linked videos</b> (14.4 per 1K), so they earn a place for leads, not reach.</li>
       </ol></div>
     </div>
   </div>
@@ -1005,7 +995,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
   </div>
   <div class="sub-head">
     <span class="part">b) Bottom 10 for views</span>
-    <h3>He pushes ("retire now") or goes narrow: 0.14x to 0.83x</h3>
+    <h3>He pushes ("retire now"), goes narrow or does a case study: 0.14x to 0.83x</h3>
     <p>Idea types: New insight (3), Permission (3), List (2). Thumbnails: chart (4), whiteboard (2). Typical length 15 min.</p>
   </div>
   <div class="vgrid">
@@ -1020,14 +1010,6 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <a class="v" href="https://youtu.be/GdtO1Bx60Rs" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/GdtO1Bx60Rs.jpg" alt="" loading="lazy"></div><span class="badge r">#25 · 0.48x</span><b>Think Twice Before You Retire at 65</b><small><b class="mono">3 Oct · Oct–Nov</b> · 20.4K engaged views in 28 days · 12 min · Warning · chart thumbnail</small></a>
 <a class="v" href="https://youtu.be/QY0yzul17hA" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/QY0yzul17hA.jpg" alt="" loading="lazy"></div><span class="badge r">#26 · 0.14x</span><b>How the Top 1% Keep Their Wealth (Buy, Borrow, Die, Upgraded)</b><small><b class="mono">21 Nov · Oct–Nov</b> · 4.0K engaged views in 7 days · 20 min · New insight · collage thumbnail</small></a>
   </div>
-  <div class="tbl-wrap" style="margin-top:24px"><table>
-    <tr><th></th><th>Top 10</th><th>Bottom 10</th></tr>
-    <tr><td><b>Warnings, playbooks, ranked, the whole picture</b></td><td>5</td><td>1</td></tr>
-    <tr><td><b>Permission titles</b> ("Retire NOW if...", "You'll never spend it")</td><td>0</td><td>3</td></tr>
-    <tr><td><b>Dollar amount in the title</b></td><td>1</td><td>2</td></tr>
-    <tr><td><b>Whiteboard thumbnail</b></td><td>3</td><td>2</td></tr>
-    <tr><td><b>Typical length</b></td><td>17 min</td><td>15 min</td></tr>
-  </table></div>
   <div class="g3" style="margin-top:24px">
     <div class="card t-green"><h3>The idea</h3><p>The top 10 protect or equip <b>everyone near retirement</b>: the mistakes, the warning signs, the whole playbook, what I tell every client. The bottom 10 give permission ("retire now") or go narrow (tax, Social Security at 62, Buy, Borrow, Die).</p></div>
     <div class="card t-blue"><h3>The thumbnail</h3><p>A 2 to 3 word verdict ("You're Not Ready.", "Don't Ruin Your Retirement", "Copy This Strategy") on a whiteboard or a bold chart. The bottom 10 lean on checklists, collages and busy charts.</p></div>
@@ -1087,12 +1069,16 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <a class="v" href="https://youtu.be/QY0yzul17hA" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/QY0yzul17hA.jpg" alt="" loading="lazy"></div><span class="badge r">0 qualified leads</span><b>How the Top 1% Keep Their Wealth (Buy, Borrow, Die, Upgraded)</b><small>21 Nov · no tracked link · views score 0.14x</small></a>
   </div>
   <div class="card t-yellow" style="margin-top:24px"><h3>What this means for the plan</h3><p><b>Views and leads come from different ideas.</b> Big warnings and playbooks bring the reach (and new subscribers). Specific money questions ("$2 million", "you'll never spend it", "what I tell every client") bring fewer views but the people ready to plan. So the plan is a mix: mostly big warnings and playbooks, with one "is $X enough?" video a month. Only 14 traced leads so far, so we'll keep checking this as the QR links add data.</p></div>
-</div></section>
 
-<section id="tested"><div class="wrap">
-  <div class="head">
-    <span class="chip k mono">Part 3 · What We've Been Testing</span>
-    <h2>16 videos, <span class="red">16 different setups</span></h2>
+    </div>
+  </details>
+<details class="more part-d" id="j-ask">
+    <summary><span class="lbl"><span class="pn mono">PART 3</span><span><b>Where the ask goes</b><small class="ps">16 videos, 16 setups, ranked by clicks; early vs middle vs end</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="sub-head" style="margin-top:8px">
+    <span class="part">a) What we've been testing</span>
+    <h3>16 videos, 16 different setups</h3>
     <p>Each row is one of James's videos with its own Rebrandly link, ranked by clicks per 1K views (best at the top). Each dot is an ask, at the moment James says it. The last column is the qualified leads Root traced to the video.</p>
   </div>
   <div class="chart">
@@ -1110,28 +1096,28 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="760" y="34" font-size="13" font-weight="600" fill="#6b737a">Clicks per 1K views ↓</text>
 <text x="985" y="34" text-anchor="end" font-size="13" font-weight="600" fill="#6b737a">Leads</text>
 <line x1="300" x2="740" y1="66.0" y2="66.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="70.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">15 Aug</tspan>  How Much Can You Spend With $2.5…</text>
+<a href="https://youtu.be/ZQ_Vj_QHoMU" target="_blank" rel="noopener"><text x="290" y="70.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study)</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">15 Aug</tspan>  How Much Can You Spend With $2.5…</text></a>
 <circle cx="607.6" cy="66.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study): ask at 70% of the video</title></circle>
 <circle cx="706.6" cy="66.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study): ask at 92% of the video</title></circle>
 <rect x="760" y="59.0" width="129.5" height="14" rx="4" fill="#959ea6"><title>601 clicks on 41,769 engaged views</title></rect>
 <text x="895.5" y="70.0" font-size="12.5" font-weight="700" fill="#111417">14.4 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 601</tspan></text>
 <text x="985" y="70.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">1</text>
 <line x1="300" x2="740" y1="98.0" y2="98.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="102.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">23 Aug</tspan>  How To Invest Once You Retire</text>
+<a href="https://youtu.be/X9W16JJoWt4" target="_blank" rel="noopener"><text x="290" y="102.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: How To Invest Once You Retire</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">23 Aug</tspan>  How To Invest Once You Retire</text></a>
 <circle cx="521.3" cy="98.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>How To Invest Once You Retire: ask at 50% of the video</title></circle>
 <circle cx="718.0" cy="98.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>How To Invest Once You Retire: ask at 95% of the video</title></circle>
 <rect x="760" y="91.0" width="108.1" height="14" rx="4" fill="#959ea6"><title>1,882 clicks on 156,759 engaged views</title></rect>
 <text x="874.1" y="102.0" font-size="12.5" font-weight="700" fill="#111417">12.0 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 1,882</tspan></text>
 <text x="985" y="102.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">3</text>
 <line x1="300" x2="740" y1="130.0" y2="130.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="134.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">3 Oct</tspan>  Think Twice Before You Retire at 65</text>
+<a href="https://youtu.be/GdtO1Bx60Rs" target="_blank" rel="noopener"><text x="290" y="134.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: Think Twice Before You Retire at 65</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">3 Oct</tspan>  Think Twice Before You Retire at 65</text></a>
 <circle cx="626.5" cy="130.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Think Twice Before You Retire at 65: ask at 74% of the video</title></circle>
 <circle cx="729.9" cy="130.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Think Twice Before You Retire at 65: ask at 98% of the video</title></circle>
 <rect x="760" y="123.0" width="94.0" height="14" rx="4" fill="#959ea6"><title>220 clicks on 21,074 engaged views</title></rect>
 <text x="860.0" y="134.0" font-size="12.5" font-weight="700" fill="#111417">10.4 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 220</tspan></text>
 <text x="985" y="134.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="162.0" y2="162.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="166.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">29 Aug</tspan>  $3M vs $2M in Retirement: Here’s…</text>
+<a href="https://youtu.be/vvNhrlgRgIg" target="_blank" rel="noopener"><text x="290" y="166.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: $3M vs $2M in Retirement: Here’s What Changes</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">29 Aug</tspan>  $3M vs $2M in Retirement: Here’s…</text></a>
 <circle cx="497.1" cy="162.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>$3M vs $2M in Retirement: Here’s What Changes: ask at 45% of the video</title></circle>
 <circle cx="681.9" cy="162.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>$3M vs $2M in Retirement: Here’s What Changes: ask at 87% of the video</title></circle>
 <circle cx="730.3" cy="162.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>$3M vs $2M in Retirement: Here’s What Changes: ask at 98% of the video</title></circle>
@@ -1139,42 +1125,42 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="850.3" y="166.0" font-size="12.5" font-weight="700" fill="#111417">9.4 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 596</tspan></text>
 <text x="985" y="166.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="194.0" y2="194.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="198.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">8 Aug</tspan>  19 Unsexy Habits That Lead to a…</text>
+<a href="https://youtu.be/Hz-BQkxOnkA" target="_blank" rel="noopener"><text x="290" y="198.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: 19 Unsexy Habits That Lead to a Great Retirement</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">8 Aug</tspan>  19 Unsexy Habits That Lead to a…</text></a>
 <circle cx="471.2" cy="194.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>19 Unsexy Habits That Lead to a Great Retirement: ask at 39% of the video</title></circle>
 <circle cx="733.0" cy="194.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>19 Unsexy Habits That Lead to a Great Retirement: ask at 98% of the video</title></circle>
 <rect x="760" y="187.0" width="73.1" height="14" rx="4" fill="#959ea6"><title>823 clicks on 101,411 engaged views</title></rect>
 <text x="839.1" y="198.0" font-size="12.5" font-weight="700" fill="#111417">8.1 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 823</tspan></text>
 <text x="985" y="198.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="226.0" y2="226.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="230.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">10 Oct</tspan>  15 Years of Advising $2M+ Retirees…</text>
+<a href="https://youtu.be/biLC037ljv8" target="_blank" rel="noopener"><text x="290" y="230.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: 15 Years of Advising $2M+ Retirees in 18 Minutes</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">10 Oct</tspan>  15 Years of Advising $2M+ Retirees…</text></a>
 <circle cx="454.0" cy="226.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>15 Years of Advising $2M+ Retirees in 18 Minutes: ask at 35% of the video</title></circle>
 <circle cx="728.1" cy="226.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>15 Years of Advising $2M+ Retirees in 18 Minutes: ask at 97% of the video</title></circle>
 <rect x="760" y="219.0" width="71.6" height="14" rx="4" fill="#959ea6"><title>305 clicks on 38,325 engaged views</title></rect>
 <text x="837.6" y="230.0" font-size="12.5" font-weight="700" fill="#111417">8.0 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 305</tspan></text>
 <text x="985" y="230.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="258.0" y2="258.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="262.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">12 Sep</tspan>  If I Started With $1M, Here&#x27;s My…</text>
+<a href="https://youtu.be/U17ISHol3Eg" target="_blank" rel="noopener"><text x="290" y="262.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">12 Sep</tspan>  If I Started With $1M, Here&#x27;s My…</text></a>
 <circle cx="524.8" cy="258.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years: ask at 51% of the video</title></circle>
 <circle cx="730.3" cy="258.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years: ask at 98% of the video</title></circle>
 <rect x="760" y="251.0" width="67.4" height="14" rx="4" fill="#959ea6"><title>341 clicks on 45,511 engaged views</title></rect>
 <text x="833.4" y="262.0" font-size="12.5" font-weight="700" fill="#111417">7.5 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 341</tspan></text>
 <text x="985" y="262.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="290.0" y2="290.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="294.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">19 Sep</tspan>  My Honest Advice To Anyone Retiring…</text>
+<a href="https://youtu.be/J2f_dG_3vSM" target="_blank" rel="noopener"><text x="290" y="294.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: My Honest Advice To Anyone Retiring With $2 Million</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">19 Sep</tspan>  My Honest Advice To Anyone Retiring…</text></a>
 <circle cx="443.9" cy="290.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>My Honest Advice To Anyone Retiring With $2 Million: ask at 33% of the video</title></circle>
 <circle cx="732.5" cy="290.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>My Honest Advice To Anyone Retiring With $2 Million: ask at 98% of the video</title></circle>
 <rect x="760" y="283.0" width="66.5" height="14" rx="4" fill="#959ea6"><title>444 clicks on 60,056 engaged views</title></rect>
 <text x="832.5" y="294.0" font-size="12.5" font-weight="700" fill="#111417">7.4 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 444</tspan></text>
 <text x="985" y="294.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="322.0" y2="322.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="326.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">7 Nov</tspan>  You’ll Probably Never Spend Your…</text>
+<a href="https://youtu.be/TtO0r4i-gCc" target="_blank" rel="noopener"><text x="290" y="326.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: You’ll Probably Never Spend Your Retirement Savings (Here’s Why)</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">7 Nov</tspan>  You’ll Probably Never Spend Your…</text></a>
 <circle cx="664.3" cy="322.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>You’ll Probably Never Spend Your Retirement Savings (Here’s Why): ask at 83% of the video</title></circle>
 <circle cx="727.7" cy="322.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>You’ll Probably Never Spend Your Retirement Savings (Here’s Why): ask at 97% of the video</title></circle>
 <rect x="760" y="315.0" width="53.6" height="14" rx="4" fill="#959ea6"><title>130 clicks on 21,848 engaged views</title></rect>
 <text x="819.5" y="326.0" font-size="12.5" font-weight="700" fill="#111417">6.0 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 130</tspan></text>
 <text x="985" y="326.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">4</text>
 <line x1="300" x2="740" y1="354.0" y2="354.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="358.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">24 Oct</tspan>  Retire NOW If You Answer &quot;YES&quot; to…</text>
+<a href="https://youtu.be/Jm3xIYchchE" target="_blank" rel="noopener"><text x="290" y="358.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: Retire NOW If You Answer &quot;YES&quot; to All 5 Questions</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">24 Oct</tspan>  Retire NOW If You Answer &quot;YES&quot; to…</text></a>
 <circle cx="433.3" cy="354.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Retire NOW If You Answer &quot;YES&quot; to All 5 Questions: ask at 30% of the video</title></circle>
 <circle cx="553.0" cy="354.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Retire NOW If You Answer &quot;YES&quot; to All 5 Questions: ask at 58% of the video</title></circle>
 <circle cx="597.9" cy="354.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Retire NOW If You Answer &quot;YES&quot; to All 5 Questions: ask at 68% of the video</title></circle>
@@ -1183,7 +1169,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="813.0" y="358.0" font-size="12.5" font-weight="700" fill="#111417">5.2 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 158</tspan></text>
 <text x="985" y="358.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="386.0" y2="386.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="390.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">14 Nov</tspan>  5 Signs You Should Retire Earlier…</text>
+<a href="https://youtu.be/IJB4J1NCJLE" target="_blank" rel="noopener"><text x="290" y="390.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: 5 Signs You Should Retire Earlier Than You Think</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">14 Nov</tspan>  5 Signs You Should Retire Earlier…</text></a>
 <circle cx="489.2" cy="386.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>5 Signs You Should Retire Earlier Than You Think: ask at 43% of the video</title></circle>
 <circle cx="567.1" cy="386.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>5 Signs You Should Retire Earlier Than You Think: ask at 61% of the video</title></circle>
 <circle cx="734.3" cy="386.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>5 Signs You Should Retire Earlier Than You Think: ask at 99% of the video</title></circle>
@@ -1191,7 +1177,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="810.0" y="390.0" font-size="12.5" font-weight="700" fill="#111417">4.9 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 104</tspan></text>
 <text x="985" y="390.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="418.0" y2="418.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="422.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">5 Sep</tspan>  10 GREAT REASONS to File for Social…</text>
+<a href="https://youtu.be/3B9Ys-vJ9HI" target="_blank" rel="noopener"><text x="290" y="422.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: 10 GREAT REASONS to File for Social Security at Age 62</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">5 Sep</tspan>  10 GREAT REASONS to File for Social…</text></a>
 <circle cx="424.1" cy="418.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>10 GREAT REASONS to File for Social Security at Age 62: ask at 28% of the video</title></circle>
 <circle cx="637.9" cy="418.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>10 GREAT REASONS to File for Social Security at Age 62: ask at 77% of the video</title></circle>
 <circle cx="732.1" cy="418.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>10 GREAT REASONS to File for Social Security at Age 62: ask at 98% of the video</title></circle>
@@ -1199,7 +1185,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="803.8" y="422.0" font-size="12.5" font-weight="700" fill="#111417">4.2 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 184</tspan></text>
 <text x="985" y="422.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 <line x1="300" x2="740" y1="450.0" y2="450.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="454.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">31 Oct</tspan>  The Honest Truth About Retiring…</text>
+<a href="https://youtu.be/vuhlvE5dfY4" target="_blank" rel="noopener"><text x="290" y="454.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: The Honest Truth About Retiring With $2 Million</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">31 Oct</tspan>  The Honest Truth About Retiring…</text></a>
 <circle cx="378.3" cy="450.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>The Honest Truth About Retiring With $2 Million: ask at 18% of the video</title></circle>
 <circle cx="459.3" cy="450.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>The Honest Truth About Retiring With $2 Million: ask at 36% of the video</title></circle>
 <circle cx="564.4" cy="450.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>The Honest Truth About Retiring With $2 Million: ask at 60% of the video</title></circle>
@@ -1208,7 +1194,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="800.5" y="454.0" font-size="12.5" font-weight="700" fill="#111417">3.8 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 127</tspan></text>
 <text x="985" y="454.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">3</text>
 <line x1="300" x2="740" y1="482.0" y2="482.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="486.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">26 Sep</tspan>  9 Things I Tell Every Client Before…</text>
+<a href="https://youtu.be/7Zg23X8I1yE" target="_blank" rel="noopener"><text x="290" y="486.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: 9 Things I Tell Every Client Before They Retire Early</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">26 Sep</tspan>  9 Things I Tell Every Client Before…</text></a>
 <circle cx="456.6" cy="482.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>9 Things I Tell Every Client Before They Retire Early: ask at 36% of the video</title></circle>
 <circle cx="630.0" cy="482.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>9 Things I Tell Every Client Before They Retire Early: ask at 75% of the video</title></circle>
 <circle cx="733.4" cy="482.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>9 Things I Tell Every Client Before They Retire Early: ask at 98% of the video</title></circle>
@@ -1216,7 +1202,7 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="787.3" y="486.0" font-size="12.5" font-weight="700" fill="#111417">2.4 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 150</tspan></text>
 <text x="985" y="486.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">2</text>
 <line x1="300" x2="740" y1="514.0" y2="514.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="518.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">17 Oct</tspan>  Once You Understand This, You&#x27;ll…</text>
+<a href="https://youtu.be/f2f_HDvYouE" target="_blank" rel="noopener"><text x="290" y="518.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: Once You Understand This, You&#x27;ll Stop Working Past 55</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">17 Oct</tspan>  Once You Understand This, You&#x27;ll…</text></a>
 <circle cx="538.9" cy="514.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: ask at 54% of the video</title></circle>
 <circle cx="576.3" cy="514.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: ask at 63% of the video</title></circle>
 <circle cx="719.8" cy="514.0" r="7" fill="#1f4fe0" stroke="#fff" stroke-width="2"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: ask at 95% of the video</title></circle>
@@ -1224,26 +1210,19 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 <text x="786.9" y="518.0" font-size="12.5" font-weight="700" fill="#111417">2.3 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 208</tspan></text>
 <text x="985" y="518.0" text-anchor="end" font-size="13" font-weight="700" fill="#0a8a4a">1</text>
 <line x1="300" x2="740" y1="546.0" y2="546.0" stroke="#dee1e3" stroke-width="2"/>
-<text x="290" y="550.0" text-anchor="end" font-size="13" fill="#111417"><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">28 Nov</tspan>  Give Me 16 Mins and I’ll Show You…</text>
+<a href="https://youtu.be/7gfHEr1ZR0w" target="_blank" rel="noopener"><text x="290" y="550.0" text-anchor="end" font-size="13" fill="#1f4fe0" text-decoration="underline"><title>Watch: Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="11">28 Nov</tspan>  Give Me 16 Mins and I’ll Show You…</text></a>
 <circle cx="730.8" cy="546.0" r="7" fill="#e4003b" stroke="#fff" stroke-width="2"><title>Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement: ask at 98% of the video</title></circle>
 <rect x="760" y="539.0" width="8.9" height="14" rx="4" fill="#e4003b"><title>66 clicks on 66,987 engaged views</title></rect>
 <text x="774.9" y="550.0" font-size="12.5" font-weight="700" fill="#111417">1.0 <tspan font-weight="400" fill="#6b737a" font-size="11.5">· 66</tspan></text>
 <text x="985" y="550.0" text-anchor="end" font-size="13" font-weight="700" fill="#b5bbc1">–</text>
 </svg></div>
   </div>
-  <p class="src">Asks found in each video's captions ("link in the description", "Sequoia System", "pinned comment"). Clicks per 1K = lifetime Rebrandly clicks per 1,000 engaged views; the small grey number is total clicks. Leads = qualified leads Root traced straight to the video, 12 Oct to 29 Nov only, so August and September videos are undercounted. Hover a dot or bar for the detail.</p>
-  <div class="card t-yellow" style="margin-top:24px"><h3>More clicks didn't mean more leads</h3><p>The top 4 for click rate brought 4 traced leads between them. Rows 13 to 15, near the bottom, brought 6. You'll Probably Never Spend Your Retirement Savings had just 130 clicks and brought the most (4). A click is curiosity; a lead is someone who is ready for help. That depends on who the viewer is and where they are in life, which no ask can change. What we can control is <b>where</b> the ask sits and <b>what it says</b>, which is what the next parts look at.</p></div>
-  <div class="g3" style="margin-top:24px">
-    <div class="stat"><strong class="green">18% to 98%</strong><span>where the <b>first ask</b> landed, from The Honest Truth About Retiring With $2 Million to Give Me 16 Mins</span></div>
-    <div class="stat"><strong class="green">1 to 4</strong><span><b>asks per video</b>: 1 video had one, 8 had two, 5 had three, 2 had four</span></div>
-    <div class="stat"><strong class="green">0.99 to 14.4</strong><span><b>clicks per 1K views</b>, a 14x spread across the same channel and the same offer</span></div>
-  </div>
-</div></section>
+  <p class="src">Asks found in each video's captions ("link in the description", "Sequoia System", "pinned comment"). Clicks per 1K = lifetime Rebrandly clicks per 1,000 engaged views; the small grey number is total clicks. Leads = qualified leads Root traced straight to the video, 12 Oct to 29 Nov only, so August and September videos are undercounted.</p>
+  <div class="card t-yellow" style="margin-top:24px"><h3>More clicks didn't mean more leads</h3><p>The top 4 for click rate brought 4 traced leads between them. Rows 13 to 15, near the bottom, brought 6. You'll Probably Never Spend Your Retirement Savings had just 130 clicks and brought the most (4). A click is curiosity; a lead is someone who is ready for help. That depends on who the viewer is and where they are in life, which no ask can change. What we can control is <b>where</b> the ask sits and <b>what it says</b>.</p></div>
 
-<section id="placement"><div class="wrap">
-  <div class="head">
-    <span class="chip g mono">Part 4 · Placement</span>
-    <h2>Asking earlier <span class="red">didn't get more clicks</span></h2>
+  <div class="sub-head">
+    <span class="part">b) Early vs middle</span>
+    <h3>Asking earlier didn't get more clicks</h3>
     <p>The common advice is "ask early, before people leave." On James's channel, it went the other way.</p>
   </div>
   <div class="vs">
@@ -1252,81 +1231,31 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
     <div class="stat win"><strong>8.9</strong><span>clicks per 1K views when the first ask came <b>between 40% and 85%</b> (8 videos)</span></div>
   </div>
   <p class="callout">Fewer people are still watching at the middle, <span class="hl">but the ones who are, click.</span></p>
-  <p class="src" style="text-align:center;max-width:720px;margin:12px auto 0">Why: someone who has watched half the video has already given James 8 minutes. They trust him by then, so the ask lands as help, not as a pitch.</p>
+  <p class="src" style="text-align:center;max-width:720px;margin:12px auto 0">Why: someone who has watched half the video has already given James 8 minutes. They trust him by then, so the ask lands as help, not as a pitch. Part of the gap is timing too: most early-ask videos went out in September and October, when every video got fewer clicks (10.7 per 1K in August, 5.3, 4.8, then 2.7 in November).</p>
 
   <div class="sub-head">
-    <span class="part">a) The groups side by side</span>
-    <h3>Early and middle asks both work. An end-only ask doesn't.</h3>
-    <p>Clicks per 1K engaged views, by where the first ask came.</p>
-  </div>
-  <div class="chart">
-    <div class="chart-t"><b>James: clicks per 1K views, by first ask</b></div>
-    <div class="bars">
-      <div class="bar" style="--h:66.5%"><em>5.9</em><i style="height:66.5%;background:#959ea6"></i></div>
-      <div class="bar" style="--h:99.4%"><em>8.9</em><i style="height:99.4%;background:var(--cobalt)"></i></div>
-      <div class="bar" style="--h:11.1%"><span class="flag">only 27% still watching</span><em>1.0</em><i style="height:11.1%;background:var(--red)"></i></div>
-    </div>
-    <div class="xl"><span>Before 40% · 7 videos</span><span>40% to 85% · 8 videos</span><span>End only · 1 video</span></div>
-  </div>
-
-  <div class="sub-head">
-    <span class="part">b) Ari's channel</span>
-    <h3>Same pattern on Ari's: later asks brought more qualified leads, not fewer</h3>
-    <p>Qualified leads Root traced to each of Ari's 62 videos from 25 Jul to 3 Nov, per 100K views, by where the first ask came.</p>
-  </div>
-  <div class="formulas">
-    <div class="fx mid"><strong>2.3</strong><span><b>First ask before 40% (35 videos)</b>13 leads on 565K views</span></div>
-    <div class="fx mid"><strong>2.9</strong><span><b>First ask at 40% to 85% (9 videos)</b>3 leads on 103K views</span></div>
-    <div class="fx up"><strong>4.8</strong><span><b>One ask, at the end (18 videos)</b>16 leads on 333K views, including the Roth case study with 6</span></div>
-    <div class="fx mid"><strong>~6</strong><span><b>Within the same topic</b>Technical videos (Roth, 401(k), tax) got about 6 per 100K whether the ask was early or late</span></div>
-  </div>
-  <p class="src">On Ari's channel the topic explains this: his technical videos happened to have the ask at the end. Compared topic for topic, placement made almost no difference.</p>
-
-  <div class="sub-head">
-    <span class="part">c) Why we don't read too much into early vs middle</span>
-    <h3>The release date explains it better than the placement</h3>
-    <p>James's click rate fell every month, wherever the ask sat. Most early-ask videos went out in September and October, when every video got fewer clicks. Once we allow for the month, timing barely matters.</p>
-  </div>
-  <div class="chart">
-    <div class="chart-t"><b>James: clicks per 1K views, by the month the video went out</b></div>
-    <div class="bars">
-      <div class="bar" style="--h:100%"><em>10.7</em><i style="height:100%;background:var(--cobalt)"></i></div>
-      <div class="bar" style="--h:49%"><em>5.3</em><i style="height:49%;background:var(--cobalt)"></i></div>
-      <div class="bar" style="--h:44.6%"><em>4.8</em><i style="height:44.6%;background:var(--cobalt)"></i></div>
-      <div class="bar" style="--h:25.3%"><em>2.7</em><i style="height:25.3%;background:var(--cobalt)"></i></div>
-    </div>
-    <div class="xl"><span>August · 4 videos</span><span>September · 4</span><span>October · 5</span><span>November · 3</span></div>
-  </div>
-
-  <div class="sub-head">
-    <span class="part">d) The one clear warning</span>
+    <span class="part">c) The one clear warning</span>
     <h3>The only end-only ask got the lowest click rate of all 16 videos</h3>
-    <p>Give Me 16 Mins asked once, at 98%, when 27% of viewers were still there. It was a strong video that brought almost no clicks.</p>
+    <p>Give Me 16 Mins asked once, at 98%, when 27% of viewers were still there: 145K views, 66 clicks, 1.0 per 1K. One video can't prove it, so we'll protect against it: <b>every video keeps at least one ask before the halfway mark.</b></p>
   </div>
-  <div class="vgrid" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin:0 auto">
-<a class="v" href="https://youtu.be/7gfHEr1ZR0w" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/7gfHEr1ZR0w.jpg" alt="" loading="lazy"></div><span class="badge r">James · 1 ask at 98%</span><b>Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement</b><small>145K views · 66 clicks · 1.0 per 1K engaged views</small></a>
-<a class="v" href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/FKaFpx6Alkw.jpg" alt="" loading="lazy"></div><span class="badge ">Ari · 1 ask at 99%</span><b>I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</b><small>60K views · 177 clicks · 5.6 per 1K engaged views · 1 qualified lead</small></a>
-  </div>
-  <div class="card t-yellow" style="margin-top:24px"><h3>Why we call it a warning, not a rule</h3><p>Ari's 14 Nov video also asked only at the end and did fine. One video can't prove it, so we'll protect against it rather than conclude: <b>every video keeps at least one ask before the halfway mark</b> until the January test tells us more.</p></div>
 
   <div class="sub-head">
-    <span class="part">e) How many times to ask</span>
+    <span class="part">d) How many times to ask</span>
     <h3>More asks didn't bring more clicks</h3>
-    <p>Asking three or four times didn't beat asking twice.</p>
   </div>
   <div class="formulas">
     <div class="fx up"><strong>9.8</strong><span><b>Two asks (8 videos)</b>Clicks per 1K views</span></div>
     <div class="fx dn"><strong>4.4</strong><span><b>Three or four asks (7 videos)</b>Clicks per 1K views. Part of the gap is timing again: most went out in the autumn.</span></div>
   </div>
-</div></section>
+  <div class="card t-blue" style="margin-top:24px"><h3>How James asks</h3><p>In 13 of 16 videos the ask is <b>"check out our Sequoia System video"</b>, often with "top link in the description, pinned comment." It's a two-step journey: watch the training, then book. Worth testing against a direct "book a free call" after the placement test.</p></div>
 
-<section id="audience"><div class="wrap">
-  <div class="head">
-    <span class="chip k mono">Part 5 · Who Clicks</span>
-    <h2>It's not where you ask. <span class="red">It's who's watching.</span></h2>
-    <p>If placement doesn't explain the 14x spread, what does? The clearest answer is where each video's viewers came from.</p>
-  </div>
-  <div class="chart">
+    </div>
+  </details>
+<details class="more part-d" id="j-who">
+    <summary><span class="lbl"><span class="pn mono">PART 4</span><span><b>Who clicks</b><small class="ps">Home feed vs suggested viewers</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="chart" style="margin-top:8px">
     <div class="chart-t"><b>Home feed share vs clicks, James's 16 videos</b>
       <div class="legend"><span><i style="background:var(--cobalt)"></i>A video</span><span><i style="background:var(--ink-30)"></i>Trend</span></div>
     </div>
@@ -1369,31 +1298,282 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
   </div>
   <p class="src">Each dot is one video. Home feed = YouTube's "browse features" traffic, from YouTube Analytics.</p>
   <div class="g2" style="margin-top:24px">
-    <div class="card t-red"><span class="col-label red">Home feed viewers</span><h3>Many people, few clicks</h3><p>YouTube shows the video to people who weren't looking for it. Great for reach and subscribers, but most of them aren't ready to plan their retirement with someone yet. The more of a video's views came from the home feed, the fewer clicks per view, almost every time.</p></div>
-    <div class="card t-green"><span class="col-label green">Suggested-video viewers</span><h3>Fewer people, many more clicks</h3><p>They arrive from another retirement video, already deep in the topic. <b>How To Invest Once You Retire</b> and the <b>$2.5 Million case study</b> had the most suggested traffic and the highest click rates on the channel (12.0 and 14.4 per 1K).</p></div>
+    <div class="card t-red"><span class="col-label red">Home feed viewers</span><h3>Many people, few clicks</h3><p>YouTube shows the video to people who weren't looking for it. Great for reach and subscribers, but most aren't ready to plan their retirement with someone yet.</p></div>
+    <div class="card t-green"><span class="col-label green">Suggested-video viewers</span><h3>Fewer people, many more clicks</h3><p>They arrive from another retirement video, already deep in the topic. <b>How To Invest Once You Retire</b> and the <b>$2.5 Million case study</b> had the most suggested traffic and the highest click rates (12.0 and 14.4 per 1K).</p></div>
   </div>
   <p class="callout">As the channel grows, more views come from the home feed. <span class="hl">Reach goes up, and each view clicks a little less.</span></p>
-  <p class="src">That's why James's clicks per 1K fell from 10.7 (August) to 2.7 (November). The share of views from the home feed rose from 73% to 81% over the same months.</p>
-</div></section>
+  <p class="src">James's clicks per 1K fell from 10.7 (August) to 2.7 (November) while the home-feed share of views rose from 73% to 81%.</p>
 
-<section id="wording"><div class="wrap">
-  <div class="head">
-    <span class="chip g mono">Part 6 · Wording</span>
-    <h2>What the ask says <span class="red">matters more than where it goes</span></h2>
-    <p>James and Ari ask in two different ways, and that gives us a second experiment.</p>
+    </div>
+  </details>
+<details class="more part-d" id="j-leads">
+    <summary><span class="lbl"><span class="pn mono">PART 5</span><span><b>Qualified leads</b><small class="ps">What counts as one, and the weekly numbers</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="card t-blue" style="margin-top:8px"><h3>What counts as a qualified lead?</h3><p>Charis's report counts <b>website form submissions</b> ("QLs - Website Forms") that Root marks as qualified, from every source: website, email, social and YouTube. It is not the same as a booked or held call, and not a new client. <b>Worth asking Root:</b> what makes a form "qualified", and how many of these turned into calls and clients.</p></div>
+  <div class="chart" style="margin-top:24px">
+    <div class="chart-t"><b>James · qualified leads per week, 12 Oct to 29 Nov</b>
+      <div class="legend"><span><i style="background:var(--cobalt)"></i>Straight from YouTube</span><span><i style="background:#d5dae3"></i>All other sources</span></div>
+    </div>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 320" width="100%" role="img" aria-label="James: qualified leads per week, with the part straight from YouTube" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:620px">
+<text x="60" y="22" font-size="15" font-weight="700" fill="#111417">102 qualified leads in 7 weeks <tspan font-weight="500" fill="#6b737a" font-size="13">· 24 straight from YouTube</tspan></text>
+<rect x="85.0" y="67.6" width="81.5" height="182.0" rx="5" fill="#d5dae3"><title>Week of 12 Oct: 22 qualified leads, 2 straight from YouTube</title></rect>
+<rect x="85.0" y="251.6" width="81.5" height="18.4" rx="3" fill="#1f4fe0"><title>2 straight from YouTube</title></rect>
+<text x="125.7" y="60.6" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">22</text>
+<text x="125.7" y="246.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">2</text>
+<text x="125.7" y="290" text-anchor="middle" font-size="12" fill="#6b737a">12 Oct</text>
+<rect x="216.4" y="104.4" width="81.5" height="126.8" rx="5" fill="#d5dae3"><title>Week of 19 Oct: 18 qualified leads, 4 straight from YouTube</title></rect>
+<rect x="216.4" y="233.2" width="81.5" height="36.8" rx="3" fill="#1f4fe0"><title>4 straight from YouTube</title></rect>
+<text x="257.1" y="97.4" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">18</text>
+<text x="257.1" y="249.2" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text>
+<text x="257.1" y="290" text-anchor="middle" font-size="12" fill="#6b737a">19 Oct</text>
+<rect x="347.8" y="141.2" width="81.5" height="99.2" rx="5" fill="#d5dae3"><title>Week of 26 Oct: 14 qualified leads, 3 straight from YouTube</title></rect>
+<rect x="347.8" y="242.4" width="81.5" height="27.6" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
+<text x="388.6" y="134.2" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">14</text>
+<text x="388.6" y="258.4" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">3</text>
+<text x="388.6" y="290" text-anchor="middle" font-size="12" fill="#6b737a">26 Oct</text>
+<rect x="479.3" y="113.6" width="81.5" height="90.0" rx="5" fill="#d5dae3"><title>Week of 2 Nov: 17 qualified leads, 7 straight from YouTube</title></rect>
+<rect x="479.3" y="205.6" width="81.5" height="64.4" rx="3" fill="#1f4fe0"><title>7 straight from YouTube</title></rect>
+<text x="520.0" y="106.6" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">17</text>
+<text x="520.0" y="221.6" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">7</text>
+<text x="520.0" y="290" text-anchor="middle" font-size="12" fill="#6b737a">2 Nov</text>
+<rect x="610.7" y="168.8" width="81.5" height="62.4" rx="5" fill="#d5dae3"><title>Week of 9 Nov: 11 qualified leads, 4 straight from YouTube</title></rect>
+<rect x="610.7" y="233.2" width="81.5" height="36.8" rx="3" fill="#1f4fe0"><title>4 straight from YouTube</title></rect>
+<text x="651.4" y="161.8" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">11</text>
+<text x="651.4" y="249.2" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">4</text>
+<text x="651.4" y="290" text-anchor="middle" font-size="12" fill="#6b737a">9 Nov</text>
+<rect x="742.1" y="187.2" width="81.5" height="53.2" rx="5" fill="#d5dae3"><title>Week of 16 Nov: 9 qualified leads, 3 straight from YouTube</title></rect>
+<rect x="742.1" y="242.4" width="81.5" height="27.6" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
+<text x="782.9" y="180.2" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">9</text>
+<text x="782.9" y="258.4" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">3</text>
+<text x="782.9" y="290" text-anchor="middle" font-size="12" fill="#6b737a">16 Nov</text>
+<rect x="873.5" y="168.8" width="81.5" height="90.0" rx="5" fill="#d5dae3"><title>Week of 23 Nov: 11 qualified leads, 1 straight from YouTube</title></rect>
+<rect x="873.5" y="260.8" width="81.5" height="9.2" rx="3" fill="#1f4fe0"><title>1 straight from YouTube</title></rect>
+<text x="914.3" y="161.8" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">11</text>
+<text x="914.3" y="255.8" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">1</text>
+<text x="914.3" y="290" text-anchor="middle" font-size="12" fill="#6b737a">23 Nov</text>
+<line x1="55" x2="985" y1="270" y2="270" stroke="#dee1e3" stroke-width="2"/></svg></div>
   </div>
-  <div class="g2">
-    <div class="card t-blue"><span class="col-label">James · 13 of 16 videos</span><h3>"Check out our Sequoia System video"</h3><p>The ask points to a video first. It's a two-step journey: watch the Sequoia System training, then book. James names the system almost every time, often with "top link in the description, pinned comment."</p></div>
-    <div class="card t-green"><span class="col-label green">Ari · 52 of 66 videos</span><h3>"Book a free call with us"</h3><p>The ask is the call itself, one step. Ari says what will happen ("we'll show you exactly how we'd help you"), and often adds "scan this if you're watching on TV."</p></div>
-  </div>
+  <p class="src">"Straight from YouTube" = a form filled in from a YouTube link that Root could trace. Most leads arrive as "direct" traffic, so YouTube's real share is higher than the blue bars. The YouTube share rose from 17% (12 Oct to 1 Nov) to 31% (2 to 29 Nov).</p>
 
   <div class="sub-head">
-    <span class="part">a) Ari's asks, by wording</span>
-    <h3>Saying "book a free call" brought 5x the leads of a vague ask</h3>
-    <p>Qualified leads Root traced to each video, per 100K views, grouped by what the ask said.</p>
+    <span class="part">Views, clicks and leads, side by side</span>
+    <h3>More views bring somewhat more clicks. Neither predicts leads.</h3>
+    <p>James's 16 linked videos, most viewed at the top. Click a title to watch it.</p>
   </div>
   <div class="chart">
-    <div class="chart-t"><b>Ari: qualified leads per 100K views</b></div>
+    <div class="chart-t"><b>James · per video: engaged views, clicks and qualified leads</b></div>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 540" width="100%" role="img" aria-label="James: engaged views, clicks and qualified leads per video, side by side" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:760px">
+<text x="290" y="28" text-anchor="end" font-size="13" font-weight="600" fill="#6b737a">Video, most viewed first</text>
+<text x="310" y="28" font-size="13" font-weight="700" fill="#111417">Engaged views</text>
+<rect x="310" y="41" width="150.0" height="16" rx="4" fill="#959ea6"><title>How To Invest Once You Retire: 157K engaged views</title></rect>
+<text x="466.0" y="54" font-size="12" font-weight="700" fill="#111417">157K</text>
+<rect x="310" y="71" width="97.0" height="16" rx="4" fill="#959ea6"><title>19 Unsexy Habits That Lead to a Great Retirement: 101K engaged views</title></rect>
+<text x="413.0" y="84" font-size="12" font-weight="700" fill="#111417">101K</text>
+<rect x="310" y="101" width="85.7" height="16" rx="4" fill="#959ea6"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: 90K engaged views</title></rect>
+<text x="401.7" y="114" font-size="12" font-weight="700" fill="#111417">90K</text>
+<rect x="310" y="131" width="64.1" height="16" rx="4" fill="#959ea6"><title>Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement: 67K engaged views</title></rect>
+<text x="380.1" y="144" font-size="12" font-weight="700" fill="#111417">67K</text>
+<rect x="310" y="161" width="60.9" height="16" rx="4" fill="#959ea6"><title>$3M vs $2M in Retirement: Here’s What Changes: 64K engaged views</title></rect>
+<text x="376.9" y="174" font-size="12" font-weight="700" fill="#111417">64K</text>
+<rect x="310" y="191" width="60.7" height="16" rx="4" fill="#959ea6"><title>9 Things I Tell Every Client Before They Retire Early: 63K engaged views</title></rect>
+<text x="376.7" y="204" font-size="12" font-weight="700" fill="#111417">63K</text>
+<rect x="310" y="221" width="57.5" height="16" rx="4" fill="#959ea6"><title>My Honest Advice To Anyone Retiring With $2 Million: 60K engaged views</title></rect>
+<text x="373.5" y="234" font-size="12" font-weight="700" fill="#111417">60K</text>
+<rect x="310" y="251" width="43.5" height="16" rx="4" fill="#959ea6"><title>If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years: 46K engaged views</title></rect>
+<text x="359.5" y="264" font-size="12" font-weight="700" fill="#111417">46K</text>
+<rect x="310" y="281" width="41.9" height="16" rx="4" fill="#959ea6"><title>10 GREAT REASONS to File for Social Security at Age 62: 44K engaged views</title></rect>
+<text x="357.9" y="294" font-size="12" font-weight="700" fill="#111417">44K</text>
+<rect x="310" y="311" width="40.0" height="16" rx="4" fill="#959ea6"><title>How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study): 42K engaged views</title></rect>
+<text x="356.0" y="324" font-size="12" font-weight="700" fill="#111417">42K</text>
+<rect x="310" y="341" width="36.7" height="16" rx="4" fill="#959ea6"><title>15 Years of Advising $2M+ Retirees in 18 Minutes: 38K engaged views</title></rect>
+<text x="352.7" y="354" font-size="12" font-weight="700" fill="#111417">38K</text>
+<rect x="310" y="371" width="31.7" height="16" rx="4" fill="#959ea6"><title>The Honest Truth About Retiring With $2 Million: 33K engaged views</title></rect>
+<text x="347.7" y="384" font-size="12" font-weight="700" fill="#111417">33K</text>
+<rect x="310" y="401" width="29.0" height="16" rx="4" fill="#959ea6"><title>Retire NOW If You Answer &quot;YES&quot; to All 5 Questions: 30K engaged views</title></rect>
+<text x="345.0" y="414" font-size="12" font-weight="700" fill="#111417">30K</text>
+<rect x="310" y="431" width="20.9" height="16" rx="4" fill="#959ea6"><title>You’ll Probably Never Spend Your Retirement Savings (Here’s Why): 22K engaged views</title></rect>
+<text x="336.9" y="444" font-size="12" font-weight="700" fill="#111417">22K</text>
+<rect x="310" y="461" width="20.4" height="16" rx="4" fill="#959ea6"><title>5 Signs You Should Retire Earlier Than You Think: 21K engaged views</title></rect>
+<text x="336.4" y="474" font-size="12" font-weight="700" fill="#111417">21K</text>
+<rect x="310" y="491" width="20.2" height="16" rx="4" fill="#959ea6"><title>Think Twice Before You Retire at 65: 21K engaged views</title></rect>
+<text x="336.2" y="504" font-size="12" font-weight="700" fill="#111417">21K</text>
+<text x="540" y="28" font-size="13" font-weight="700" fill="#111417">Rebrandly clicks</text>
+<rect x="540" y="41" width="150.0" height="16" rx="4" fill="#1f4fe0"><title>How To Invest Once You Retire: 1,882 rebrandly clicks</title></rect>
+<text x="696.0" y="54" font-size="12" font-weight="700" fill="#111417">1,882</text>
+<rect x="540" y="71" width="65.6" height="16" rx="4" fill="#1f4fe0"><title>19 Unsexy Habits That Lead to a Great Retirement: 823 rebrandly clicks</title></rect>
+<text x="611.6" y="84" font-size="12" font-weight="700" fill="#111417">823</text>
+<rect x="540" y="101" width="16.6" height="16" rx="4" fill="#1f4fe0"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: 208 rebrandly clicks</title></rect>
+<text x="562.6" y="114" font-size="12" font-weight="700" fill="#111417">208</text>
+<rect x="540" y="131" width="5.3" height="16" rx="4" fill="#1f4fe0"><title>Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement: 66 rebrandly clicks</title></rect>
+<text x="551.3" y="144" font-size="12" font-weight="700" fill="#111417">66</text>
+<rect x="540" y="161" width="47.5" height="16" rx="4" fill="#1f4fe0"><title>$3M vs $2M in Retirement: Here’s What Changes: 596 rebrandly clicks</title></rect>
+<text x="593.5" y="174" font-size="12" font-weight="700" fill="#111417">596</text>
+<rect x="540" y="191" width="12.0" height="16" rx="4" fill="#1f4fe0"><title>9 Things I Tell Every Client Before They Retire Early: 150 rebrandly clicks</title></rect>
+<text x="558.0" y="204" font-size="12" font-weight="700" fill="#111417">150</text>
+<rect x="540" y="221" width="35.4" height="16" rx="4" fill="#1f4fe0"><title>My Honest Advice To Anyone Retiring With $2 Million: 444 rebrandly clicks</title></rect>
+<text x="581.4" y="234" font-size="12" font-weight="700" fill="#111417">444</text>
+<rect x="540" y="251" width="27.2" height="16" rx="4" fill="#1f4fe0"><title>If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years: 341 rebrandly clicks</title></rect>
+<text x="573.2" y="264" font-size="12" font-weight="700" fill="#111417">341</text>
+<rect x="540" y="281" width="14.7" height="16" rx="4" fill="#1f4fe0"><title>10 GREAT REASONS to File for Social Security at Age 62: 184 rebrandly clicks</title></rect>
+<text x="560.7" y="294" font-size="12" font-weight="700" fill="#111417">184</text>
+<rect x="540" y="311" width="47.9" height="16" rx="4" fill="#1f4fe0"><title>How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study): 601 rebrandly clicks</title></rect>
+<text x="593.9" y="324" font-size="12" font-weight="700" fill="#111417">601</text>
+<rect x="540" y="341" width="24.3" height="16" rx="4" fill="#1f4fe0"><title>15 Years of Advising $2M+ Retirees in 18 Minutes: 305 rebrandly clicks</title></rect>
+<text x="570.3" y="354" font-size="12" font-weight="700" fill="#111417">305</text>
+<rect x="540" y="371" width="10.1" height="16" rx="4" fill="#1f4fe0"><title>The Honest Truth About Retiring With $2 Million: 127 rebrandly clicks</title></rect>
+<text x="556.1" y="384" font-size="12" font-weight="700" fill="#111417">127</text>
+<rect x="540" y="401" width="12.6" height="16" rx="4" fill="#1f4fe0"><title>Retire NOW If You Answer &quot;YES&quot; to All 5 Questions: 158 rebrandly clicks</title></rect>
+<text x="558.6" y="414" font-size="12" font-weight="700" fill="#111417">158</text>
+<rect x="540" y="431" width="10.4" height="16" rx="4" fill="#1f4fe0"><title>You’ll Probably Never Spend Your Retirement Savings (Here’s Why): 130 rebrandly clicks</title></rect>
+<text x="556.4" y="444" font-size="12" font-weight="700" fill="#111417">130</text>
+<rect x="540" y="461" width="8.3" height="16" rx="4" fill="#1f4fe0"><title>5 Signs You Should Retire Earlier Than You Think: 104 rebrandly clicks</title></rect>
+<text x="554.3" y="474" font-size="12" font-weight="700" fill="#111417">104</text>
+<rect x="540" y="491" width="17.5" height="16" rx="4" fill="#1f4fe0"><title>Think Twice Before You Retire at 65: 220 rebrandly clicks</title></rect>
+<text x="563.5" y="504" font-size="12" font-weight="700" fill="#111417">220</text>
+<text x="770" y="28" font-size="13" font-weight="700" fill="#111417">Qualified leads</text>
+<rect x="770" y="41" width="112.5" height="16" rx="4" fill="#0a8a4a"><title>How To Invest Once You Retire: 3 qualified leads</title></rect>
+<text x="888.5" y="54" font-size="12" font-weight="700" fill="#111417">3</text>
+<text x="779.0" y="84" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<rect x="770" y="101" width="37.5" height="16" rx="4" fill="#0a8a4a"><title>Once You Understand This, You&#x27;ll Stop Working Past 55: 1 qualified leads</title></rect>
+<text x="813.5" y="114" font-size="12" font-weight="700" fill="#111417">1</text>
+<text x="779.0" y="144" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<text x="779.0" y="174" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<rect x="770" y="191" width="75.0" height="16" rx="4" fill="#0a8a4a"><title>9 Things I Tell Every Client Before They Retire Early: 2 qualified leads</title></rect>
+<text x="851.0" y="204" font-size="12" font-weight="700" fill="#111417">2</text>
+<text x="779.0" y="234" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<text x="779.0" y="264" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<text x="779.0" y="294" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<rect x="770" y="311" width="37.5" height="16" rx="4" fill="#0a8a4a"><title>How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study): 1 qualified leads</title></rect>
+<text x="813.5" y="324" font-size="12" font-weight="700" fill="#111417">1</text>
+<text x="779.0" y="354" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<rect x="770" y="371" width="112.5" height="16" rx="4" fill="#0a8a4a"><title>The Honest Truth About Retiring With $2 Million: 3 qualified leads</title></rect>
+<text x="888.5" y="384" font-size="12" font-weight="700" fill="#111417">3</text>
+<text x="779.0" y="414" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<rect x="770" y="431" width="150.0" height="16" rx="4" fill="#0a8a4a"><title>You’ll Probably Never Spend Your Retirement Savings (Here’s Why): 4 qualified leads</title></rect>
+<text x="926.0" y="444" font-size="12" font-weight="700" fill="#111417">4</text>
+<text x="779.0" y="474" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<text x="779.0" y="504" font-size="12" font-weight="700" fill="#b5bbc1">0</text>
+<a href="https://youtu.be/X9W16JJoWt4" target="_blank" rel="noopener"><text x="290" y="54" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: How To Invest Once You Retire</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">23 Aug</tspan>  How To Invest Once You Retire</text></a>
+<a href="https://youtu.be/Hz-BQkxOnkA" target="_blank" rel="noopener"><text x="290" y="84" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: 19 Unsexy Habits That Lead to a Great Retirement</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">8 Aug</tspan>  19 Unsexy Habits That Lead to a…</text></a>
+<a href="https://youtu.be/f2f_HDvYouE" target="_blank" rel="noopener"><text x="290" y="114" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: Once You Understand This, You&#x27;ll Stop Working Past 55</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">17 Oct</tspan>  Once You Understand This,…</text></a>
+<a href="https://youtu.be/7gfHEr1ZR0w" target="_blank" rel="noopener"><text x="290" y="144" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: Give Me 16 Mins and I’ll Show You How Most People Ruin Retirement</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">28 Nov</tspan>  Give Me 16 Mins and I’ll Show…</text></a>
+<a href="https://youtu.be/vvNhrlgRgIg" target="_blank" rel="noopener"><text x="290" y="174" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: $3M vs $2M in Retirement: Here’s What Changes</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">29 Aug</tspan>  $3M vs $2M in Retirement:…</text></a>
+<a href="https://youtu.be/7Zg23X8I1yE" target="_blank" rel="noopener"><text x="290" y="204" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: 9 Things I Tell Every Client Before They Retire Early</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">26 Sep</tspan>  9 Things I Tell Every Client…</text></a>
+<a href="https://youtu.be/J2f_dG_3vSM" target="_blank" rel="noopener"><text x="290" y="234" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: My Honest Advice To Anyone Retiring With $2 Million</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">19 Sep</tspan>  My Honest Advice To Anyone…</text></a>
+<a href="https://youtu.be/U17ISHol3Eg" target="_blank" rel="noopener"><text x="290" y="264" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: If I Started With $1M, Here&#x27;s My Exact Plan To Retire In 5 Years</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">12 Sep</tspan>  If I Started With $1M, Here&#x27;s…</text></a>
+<a href="https://youtu.be/3B9Ys-vJ9HI" target="_blank" rel="noopener"><text x="290" y="294" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: 10 GREAT REASONS to File for Social Security at Age 62</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">5 Sep</tspan>  10 GREAT REASONS to File for…</text></a>
+<a href="https://youtu.be/ZQ_Vj_QHoMU" target="_blank" rel="noopener"><text x="290" y="324" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: How Much Can You Spend With $2.5 Million In Retirement? (REAL Case Study)</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">15 Aug</tspan>  How Much Can You Spend With…</text></a>
+<a href="https://youtu.be/biLC037ljv8" target="_blank" rel="noopener"><text x="290" y="354" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: 15 Years of Advising $2M+ Retirees in 18 Minutes</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">10 Oct</tspan>  15 Years of Advising $2M+…</text></a>
+<a href="https://youtu.be/vuhlvE5dfY4" target="_blank" rel="noopener"><text x="290" y="384" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: The Honest Truth About Retiring With $2 Million</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">31 Oct</tspan>  The Honest Truth About Retiring…</text></a>
+<a href="https://youtu.be/Jm3xIYchchE" target="_blank" rel="noopener"><text x="290" y="414" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: Retire NOW If You Answer &quot;YES&quot; to All 5 Questions</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">24 Oct</tspan>  Retire NOW If You Answer &quot;YES&quot;…</text></a>
+<a href="https://youtu.be/TtO0r4i-gCc" target="_blank" rel="noopener"><text x="290" y="444" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: You’ll Probably Never Spend Your Retirement Savings (Here’s Why)</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">7 Nov</tspan>  You’ll Probably Never Spend…</text></a>
+<a href="https://youtu.be/IJB4J1NCJLE" target="_blank" rel="noopener"><text x="290" y="474" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: 5 Signs You Should Retire Earlier Than You Think</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">14 Nov</tspan>  5 Signs You Should Retire…</text></a>
+<a href="https://youtu.be/GdtO1Bx60Rs" target="_blank" rel="noopener"><text x="290" y="504" text-anchor="end" font-size="12.5" fill="#1f4fe0" text-decoration="underline"><title>Watch: Think Twice Before You Retire at 65</title><tspan fill="#6b737a" font-family="Space Mono,monospace" font-size="10.5">3 Oct</tspan>  Think Twice Before You Retire…</text></a>
+</svg></div>
+  </div>
+  <p class="src">Engaged views and clicks are lifetime totals (read 3 Dec). Leads are the qualified leads Root traced straight to each video, 12 Oct to 29 Nov only, so August and September videos are undercounted.</p>
+  <div class="card t-yellow" style="margin-top:24px"><h3>The pattern</h3><p><b>Views and clicks move together, loosely:</b> the most-viewed videos mostly got the most clicks (rank correlation 0.46). <b>Leads follow neither</b> (−0.09 with clicks, 0.07 with views). The two biggest lead videos, You'll Probably Never Spend Your Retirement Savings (4) and The Honest Truth About Retiring With $2 Million (3), sit near the <b>bottom for views and clicks</b>. Their viewers are asking "is my number enough?", which is exactly the question a planning call answers. Small numbers (14 traced leads), so we'll keep checking as the QR links add data.</p></div>
+
+    </div>
+  </details>
+<details class="more part-d" id="j-next">
+    <summary><span class="lbl"><span class="pn mono">PART 6</span><span><b>What we do next</b><small class="ps">Starting now, and the January test</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="g2">
+    <div class="card do t-green"><span class="col-label green">Starting now</span>
+      <ul class="doc-l">
+        <li><span><b>One ask before the halfway mark</b> in every video, plus the end ask.</span></li>
+        <li><span><b>Every ask says what to do:</b> watch the Sequoia System video, or book a call.</span></li>
+        <li><span><b>Teach, don't push:</b> more whole-picture playbooks and rankings, fewer "retire now" titles, and no more than one "$X" or case-study video a month (they bring leads, not reach).</span></li>
+        <li><span><b>QR codes with their own tracking</b> (<code>?rb.src=QR</code>) on every video, so TV viewers count too.</span></li>
+      </ul>
+    </div>
+    <div class="card t-blue"><span class="col-label">January test · 8 videos</span>
+      <ul class="doc-l">
+        <li><span><b>Alternate two setups:</b> an early ask (about 25%, right after the first payoff) and a middle ask (about 55%). Both keep the end ask.</span></li>
+        <li><span><b>Keep everything else the same,</b> so placement is the only thing that changes.</span></li>
+        <li><span><b>Track per video:</b> Rebrandly clicks, QR scans and qualified leads from Charis's report.</span></li>
+        <li><span><b>Then a wording test</b>, if James is open to it: the Sequoia System video vs a direct "book a free call".</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="callout">By the end of February, <span class="hl">we'll know where and how to ask</span> on James's channel.</p>
+    </div>
+  </details>
+</div></section>
+</div>
+
+<!-- ======================= ARI ======================= -->
+<div class="panel" id="tab-ari">
+<section class="tight"><div class="wrap">
+  <div class="head">
+    <span class="chip g mono">Ari Taublieb</span>
+    <h2>Four videos in, <span class="red">5x his typical start</span></h2>
+    <p>We started on 7 Nov, so most of this period is his own team's work. The short answers, then the detail.</p>
+  </div>
+  <div class="tbl-wrap"><table class="ans">
+    <tr><th>The question</th><th>The answer</th><th>Where</th></tr>
+    <tr><td><b>Why does the slide look up?</b></td><td>Shorts, made by his team. Long-form only, Oct–Nov is <b>−6%</b>. Our 4 videos get <b>5x</b> the first-week views of his team's.</td><td><a href="#a-numbers">Part 1</a></td></tr>
+    <tr><td><b>Does the placement of the ask matter?</b></td><td>Not much. Compared topic for topic, early and late asks bring about the same leads. Technical topics (Roth, 401(k), tax) bring about 3x more.</td><td><a href="#a-ask">Part 2</a></td></tr>
+    <tr><td><b>Does the wording matter?</b></td><td>A lot. <b>"Book a free call"</b> brought <b>5x</b> the qualified leads per view of a vague ask or a comment keyword.</td><td><a href="#a-ask">Part 2</a></td></tr>
+    <tr><td><b>Where do his leads come from?</b></td><td>314 qualified leads in 7 weeks; the share straight from YouTube went from <b>6% to 21%</b> once our links and the free-call ask started on 7 Nov.</td><td><a href="#a-leads">Part 3</a></td></tr>
+  </table></div>
+
+<details class="more part-d" id="a-numbers">
+    <summary><span class="lbl"><span class="pn mono">PART 1</span><span><b>The numbers, long-form only</b><small class="ps">The slide without Shorts, and our 4 videos vs his team's</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="tbl-wrap"><table>
+    <tr><th></th><th>On the slide (Shorts included)</th><th>Long-form only</th></tr>
+    <tr><td><b>Engaged views</b></td><td>903K (+6%)</td><td><b>514K (−6%)</b></td></tr>
+    <tr><td><b>Watch hours</b></td><td>51K (−4%)</td><td><b>44K (−8%)</b></td></tr>
+  </table></div>
+  <p class="src">a) The slide compares 1 Oct to 30 Nov with 1 Aug to 30 Sep and counts Shorts. Ari's +6% came from Shorts, which his own team makes. We started on 7 Nov, so this window is mostly his team's long-form too.</p>
+  <div class="sub-head" style="margin-top:0">
+    <span class="part">b) Our 4 videos</span>
+    <h3>Our 4 videos get 5x the views of a typical Ari video</h3>
+    <p>We started with Ari on 7 Nov, so Oct–Nov is mostly his team's work. A fairer read: engaged views in each video's first 7 days, our 4 against his team's 39 long-form videos since 1 Sep.</p>
+  </div>
+  <div class="vs">
+    <div class="stat lose"><strong>4.8K</strong><span>typical first-7-day engaged views, Ari's team, 39 videos (about 3 a week)</span></div>
+    <div class="vs-mid">vs</div>
+    <div class="stat win"><strong>24.9K</strong><span>typical first-7-day engaged views, our 4 videos (1 a week)</span></div>
+  </div>
+  <div class="vgrid" style="margin-top:24px">
+<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">63.2K in 7 days</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · #1 on the slide for views (103K) and qualified leads (10)</small></a>
+<a class="v" href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/FKaFpx6Alkw.jpg" alt="" loading="lazy"></div><span class="badge g">26.5K in 7 days</span><b>I'm (Politely) Begging You To Retire Before It’s Too Late…</b><small>14 Nov</small></a>
+<a class="v" href="https://youtu.be/flyRNJqP_Xs" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/flyRNJqP_Xs.jpg" alt="" loading="lazy"></div><span class="badge g">23.2K in 7 days</span><b>How Many Retirees Actually Have $2 Million? (It’s Not What You Think)</b><small>21 Nov</small></a>
+<a class="v" href="https://youtu.be/PpwlMBVzHoU" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/PpwlMBVzHoU.jpg" alt="" loading="lazy"></div><span class="badge">7.5K in 7 days</span><b>If You’re 55, This Is The Plan I’d Use To Retire By 60</b><small>28 Nov, Thanksgiving weekend</small></a>
+  </div>
+  <p class="src">Per week, our one video brings about 25K engaged views in its first 7 days, against about 14K from three of his team's.</p>
+
+
+    </div>
+  </details>
+<details class="more part-d" id="a-ask">
+    <summary><span class="lbl"><span class="pn mono">PART 2</span><span><b>Where the ask goes, and what it says</b><small class="ps">Placement by topic, and 'book a free call' vs a vague ask</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
+
+  <div class="sub-head" style="margin-top:8px">
+    <span class="part">a) Placement</span>
+    <h3>Later asks brought more qualified leads, not fewer, but the topic explains it</h3>
+    <p>Qualified leads Root traced to each of Ari's 62 videos from 25 Jul to 3 Nov, per 100K views, by where the first ask came.</p>
+  </div>
+  <div class="formulas">
+    <div class="fx mid"><strong>2.3</strong><span><b>First ask before 40% (35 videos)</b>13 leads on 565K views</span></div>
+    <div class="fx mid"><strong>2.9</strong><span><b>First ask at 40% to 85% (9 videos)</b>3 leads on 103K views</span></div>
+    <div class="fx up"><strong>4.8</strong><span><b>One ask, at the end (18 videos)</b>16 leads on 333K views, including the Roth case study with 6</span></div>
+    <div class="fx mid"><strong>~6</strong><span><b>Within the same topic</b>Technical videos (Roth, 401(k), tax) got about 6 per 100K whether the ask was early or late</span></div>
+  </div>
+  <div class="sub-head">
+    <span class="part">b) Wording</span>
+    <h3>Saying "book a free call" brought 5x the leads of a vague ask</h3>
+    <p>In 52 of 66 videos Ari asks for the call itself, one step, and says what will happen ("we'll show you exactly how we'd help you").</p>
+  </div>
+  <div class="chart">
+    <div class="chart-t"><b>Ari: qualified leads per 100K views, by what the ask said</b></div>
     <div style="overflow-x:auto"><svg viewBox="0 0 1000 230" width="100%" role="img" aria-label="Ari: qualified leads per 100K views by how the ask was worded" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:680px">
 <text x="0" y="34" font-size="14.5" font-weight="600" fill="#111417">Says what to do: “book a free call”</text>
 <text x="0" y="54" font-size="12.5" fill="#6b737a">41 videos</text>
@@ -1410,187 +1590,124 @@ table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
 </svg></div>
   </div>
   <p class="src">"Vague" = the ask never says what to do next ("it's in the description", "scan this") or asks for a comment keyword instead of the call. 13 videos with 154K views brought 1 traced lead.</p>
-
   <div class="sub-head">
-    <span class="part">b) The best of both</span>
-    <h3>Ari's best lead video used James's words and Ari's ask</h3>
-    <p>Once You Learn This (7 Nov) brought <b>11 qualified leads straight from the video</b>, the most of any video in either report. Both of its asks named the system <i>and</i> the action: "book a free call with us, and we'll show you exactly how we'd help you retire early using our Sequoia System." They came at 59% and 78%.</p>
+    <span class="part">c) The best one</span>
+    <h3>Once You Learn This named the system and the action</h3>
+    <p>11 qualified leads straight from the video. Both mid-video asks said: "book a free call with us, and we'll show you exactly how we'd help you retire early using our Sequoia System", at 59% and 78%.</p>
   </div>
   <div class="vgrid" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin:0 auto">
-<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">Ari · 11 qualified leads</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>242K views · asks at 59%, 78% and 98% · free call + Sequoia System</small></a>
-<a class="v" href="https://youtu.be/TtO0r4i-gCc" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/TtO0r4i-gCc.jpg" alt="" loading="lazy"></div><span class="badge g">James · 4 qualified leads</span><b>You’ll Probably Never Spend Your Retirement Savings (Here’s Why)</b><small>James's best lead video since 12 Oct · asks at 83% and 97%</small></a>
+<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">11 qualified leads</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · 242K views · asks at 59%, 78% and 98%</small></a>
+<a class="v" href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/FKaFpx6Alkw.jpg" alt="" loading="lazy"></div><span class="badge ">1 ask at 99%</span><b>I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</b><small>14 Nov · 60K views · 177 clicks · 1 qualified lead</small></a>
   </div>
 
-  <div class="sub-head">
-    <span class="part">c) Same window, both channels</span>
-    <h3>Since 7 Nov, Ari's one-step ask gets more clicks and turns more of them into leads</h3>
-    <p>7 Nov is when both channels had their own Rebrandly link on every video, so this is the fairest comparison we have.</p>
-  </div>
-  <div class="g2">
-    <div class="vs" style="margin:0">
-      <div class="stat"><strong>2.7</strong><span>James: clicks per 1K views</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="stat win"><strong>4.1</strong><span>Ari: clicks per 1K views</span></div>
     </div>
-    <div class="vs" style="margin:0">
-      <div class="stat"><strong>1.3</strong><span>James: qualified leads per 100 clicks (4 of 300)</span></div>
-      <div class="vs-mid">vs</div>
-      <div class="stat win"><strong>1.9</strong><span>Ari: qualified leads per 100 clicks (13 of 683)</span></div>
-    </div>
-  </div>
-  <p class="src">Small numbers: 3 James and 4 Ari videos. Read it as a direction, not a verdict.</p>
-</div></section>
+  </details>
+<details class="more part-d" id="a-leads">
+    <summary><span class="lbl"><span class="pn mono">PART 3</span><span><b>Qualified leads</b><small class="ps">What counts as one, the weekly numbers, and the videos that bring them</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
 
-<section id="leads"><div class="wrap">
-  <div class="head">
-    <span class="chip k mono">Part 7 · Qualified Leads</span>
-    <h2>Fewer views, <span class="red">3x the qualified leads</span> on Ari's side</h2>
-    <p>From Charis's weekly lead reports: qualified leads from Root's website forms, and how many came straight from a YouTube link.</p>
-  </div>
-  <div class="card t-blue" style="margin-bottom:28px"><h3>What counts as a qualified lead?</h3><p>Charis's report counts <b>website form submissions</b> ("QLs - Website Forms") that Root marks as qualified, from every source: website, email, social and YouTube. It is not the same as a booked or held call, and not a new client. The report doesn't say how many became calls. <b>Worth asking Root:</b> what makes a form "qualified", and how many of these turned into calls and clients.</p></div>
-  <div class="vs">
-    <div class="stat"><strong>102</strong><span>James: qualified leads in 7 weeks, on <b>487K</b> long-form engaged views</span></div>
-    <div class="vs-mid">vs</div>
-    <div class="stat win"><strong>314</strong><span>Ari: qualified leads in 7 weeks, on <b>425K</b> long-form engaged views</span></div>
-  </div>
+  <div class="card t-blue" style="margin-top:8px"><h3>What counts as a qualified lead?</h3><p>Charis's report counts <b>website form submissions</b> that Root marks as qualified, from every source, including Root's main "start here" page. It is not the same as a booked or held call, and not a new client.</p></div>
   <div class="chart" style="margin-top:24px">
-    <div class="chart-t"><b>Qualified leads per week, 12 Oct to 29 Nov</b>
+    <div class="chart-t"><b>Ari · qualified leads per week, 12 Oct to 29 Nov</b>
       <div class="legend"><span><i style="background:var(--cobalt)"></i>Straight from YouTube</span><span><i style="background:#d5dae3"></i>All other sources</span></div>
     </div>
-    <div style="overflow-x:auto"><svg viewBox="0 0 1000 340" width="100%" role="img" aria-label="Qualified leads per week from Root's website forms, James and Ari, with the YouTube-direct part" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:680px">
-<text x="40" y="20" font-size="15" font-weight="700" fill="#111417">James  <tspan font-weight="500" fill="#6b737a" font-size="13">102 qualified leads, 24 straight from YouTube</tspan></text>
-<line x1="40" x2="470" y1="280.0" y2="280.0" stroke="#ebeef0"/>
-<text x="34" y="284.0" text-anchor="end" font-size="11" fill="#959ea6">0</text>
-<line x1="40" x2="470" y1="211.42857142857144" y2="211.42857142857144" stroke="#ebeef0"/>
-<text x="34" y="215.42857142857144" text-anchor="end" font-size="11" fill="#959ea6">20</text>
-<line x1="40" x2="470" y1="142.85714285714286" y2="142.85714285714286" stroke="#ebeef0"/>
-<text x="34" y="146.85714285714286" text-anchor="end" font-size="11" fill="#959ea6">40</text>
-<line x1="40" x2="470" y1="74.28571428571428" y2="74.28571428571428" stroke="#ebeef0"/>
-<text x="34" y="78.28571428571428" text-anchor="end" font-size="11" fill="#959ea6">60</text>
-<rect x="50" y="204.57142857142856" width="46" height="66.6" rx="5" fill="#d5dae3"><title>James, week of 12 Oct: 22 qualified leads, 2 straight from YouTube</title></rect>
-<rect x="50" y="273.14285714285717" width="46" height="6.9" rx="3" fill="#1f4fe0"><title>2 straight from YouTube</title></rect>
-<text x="73.0" y="198.57142857142856" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">22</text>
-<text x="73.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">12 Oct</text>
-<rect x="110" y="218.28571428571428" width="46" height="46.0" rx="5" fill="#d5dae3"><title>James, week of 19 Oct: 18 qualified leads, 4 straight from YouTube</title></rect>
-<rect x="110" y="266.2857142857143" width="46" height="13.7" rx="3" fill="#1f4fe0"><title>4 straight from YouTube</title></rect>
-<text x="133.0" y="212.28571428571428" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">18</text>
-<text x="133.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">19 Oct</text>
-<rect x="170" y="232.0" width="46" height="35.7" rx="5" fill="#d5dae3"><title>James, week of 26 Oct: 14 qualified leads, 3 straight from YouTube</title></rect>
-<rect x="170" y="269.7142857142857" width="46" height="10.3" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
-<text x="193.0" y="226.0" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">14</text>
-<text x="193.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">26 Oct</text>
-<rect x="230" y="221.71428571428572" width="46" height="32.3" rx="5" fill="#d5dae3"><title>James, week of 2 Nov: 17 qualified leads, 7 straight from YouTube</title></rect>
-<rect x="230" y="256.0" width="46" height="24.0" rx="3" fill="#1f4fe0"><title>7 straight from YouTube</title></rect>
-<text x="253.0" y="215.71428571428572" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">17</text>
-<text x="253.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">2 Nov</text>
-<rect x="290" y="242.28571428571428" width="46" height="22.0" rx="5" fill="#d5dae3"><title>James, week of 9 Nov: 11 qualified leads, 4 straight from YouTube</title></rect>
-<rect x="290" y="266.2857142857143" width="46" height="13.7" rx="3" fill="#1f4fe0"><title>4 straight from YouTube</title></rect>
-<text x="313.0" y="236.28571428571428" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">11</text>
-<text x="313.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">9 Nov</text>
-<rect x="350" y="249.14285714285714" width="46" height="18.6" rx="5" fill="#d5dae3"><title>James, week of 16 Nov: 9 qualified leads, 3 straight from YouTube</title></rect>
-<rect x="350" y="269.7142857142857" width="46" height="10.3" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
-<text x="373.0" y="243.14285714285714" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">9</text>
-<text x="373.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">16 Nov</text>
-<rect x="410" y="242.28571428571428" width="46" height="32.3" rx="5" fill="#d5dae3"><title>James, week of 23 Nov: 11 qualified leads, 1 straight from YouTube</title></rect>
-<rect x="410" y="276.57142857142856" width="46" height="3.4" rx="3" fill="#1f4fe0"><title>1 straight from YouTube</title></rect>
-<text x="433.0" y="236.28571428571428" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">11</text>
-<text x="433.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">23 Nov</text>
-<line x1="40" x2="470" y1="280" y2="280" stroke="#dee1e3" stroke-width="2"/>
-<text x="540" y="20" font-size="15" font-weight="700" fill="#111417">Ari  <tspan font-weight="500" fill="#6b737a" font-size="13">314 qualified leads, 40 straight from YouTube</tspan></text>
-<line x1="540" x2="970" y1="280.0" y2="280.0" stroke="#ebeef0"/>
-<text x="534" y="284.0" text-anchor="end" font-size="11" fill="#959ea6">0</text>
-<line x1="540" x2="970" y1="211.42857142857144" y2="211.42857142857144" stroke="#ebeef0"/>
-<text x="534" y="215.42857142857144" text-anchor="end" font-size="11" fill="#959ea6">20</text>
-<line x1="540" x2="970" y1="142.85714285714286" y2="142.85714285714286" stroke="#ebeef0"/>
-<text x="534" y="146.85714285714286" text-anchor="end" font-size="11" fill="#959ea6">40</text>
-<line x1="540" x2="970" y1="74.28571428571428" y2="74.28571428571428" stroke="#ebeef0"/>
-<text x="534" y="78.28571428571428" text-anchor="end" font-size="11" fill="#959ea6">60</text>
-<rect x="550" y="57.14285714285714" width="46" height="200.3" rx="5" fill="#d5dae3"><title>Ari, week of 12 Oct: 65 qualified leads, 6 straight from YouTube</title></rect>
-<rect x="550" y="259.42857142857144" width="46" height="20.6" rx="3" fill="#1f4fe0"><title>6 straight from YouTube</title></rect>
-<text x="573.0" y="51.14285714285714" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">65</text>
-<text x="573.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">12 Oct</text>
-<rect x="610" y="53.71428571428572" width="46" height="214.0" rx="5" fill="#d5dae3"><title>Ari, week of 19 Oct: 66 qualified leads, 3 straight from YouTube</title></rect>
-<rect x="610" y="269.7142857142857" width="46" height="10.3" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
-<text x="633.0" y="47.71428571428572" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">66</text>
-<text x="633.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">19 Oct</text>
-<rect x="670" y="142.85714285714286" width="46" height="131.7" rx="5" fill="#d5dae3"><title>Ari, week of 26 Oct: 40 qualified leads, 1 straight from YouTube</title></rect>
-<rect x="670" y="276.57142857142856" width="46" height="3.4" rx="3" fill="#1f4fe0"><title>1 straight from YouTube</title></rect>
-<text x="693.0" y="136.85714285714286" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">40</text>
-<text x="693.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">26 Oct</text>
-<rect x="730" y="170.28571428571428" width="46" height="90.6" rx="5" fill="#d5dae3"><title>Ari, week of 2 Nov: 32 qualified leads, 5 straight from YouTube</title></rect>
-<rect x="730" y="262.85714285714283" width="46" height="17.1" rx="3" fill="#1f4fe0"><title>5 straight from YouTube</title></rect>
-<text x="753.0" y="164.28571428571428" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">32</text>
-<text x="753.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">2 Nov</text>
-<rect x="790" y="108.57142857142858" width="46" height="128.3" rx="5" fill="#d5dae3"><title>Ari, week of 9 Nov: 50 qualified leads, 12 straight from YouTube</title></rect>
-<rect x="790" y="238.85714285714286" width="46" height="41.1" rx="3" fill="#1f4fe0"><title>12 straight from YouTube</title></rect>
-<text x="813.0" y="102.57142857142858" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">50</text>
-<text x="813.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">9 Nov</text>
-<rect x="850" y="163.42857142857144" width="46" height="87.1" rx="5" fill="#d5dae3"><title>Ari, week of 16 Nov: 34 qualified leads, 8 straight from YouTube</title></rect>
-<rect x="850" y="252.57142857142858" width="46" height="27.4" rx="3" fill="#1f4fe0"><title>8 straight from YouTube</title></rect>
-<text x="873.0" y="157.42857142857144" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">34</text>
-<text x="873.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">16 Nov</text>
-<rect x="910" y="187.42857142857144" width="46" height="73.4" rx="5" fill="#d5dae3"><title>Ari, week of 23 Nov: 27 qualified leads, 5 straight from YouTube</title></rect>
-<rect x="910" y="262.85714285714283" width="46" height="17.1" rx="3" fill="#1f4fe0"><title>5 straight from YouTube</title></rect>
-<text x="933.0" y="181.42857142857144" text-anchor="middle" font-size="12" font-weight="700" fill="#454c53">27</text>
-<text x="933.0" y="298" text-anchor="middle" font-size="11" fill="#6b737a">23 Nov</text>
-<line x1="540" x2="970" y1="280" y2="280" stroke="#dee1e3" stroke-width="2"/>
-</svg></div>
+    <div style="overflow-x:auto"><svg viewBox="0 0 1000 320" width="100%" role="img" aria-label="Ari: qualified leads per week, with the part straight from YouTube" style="font-family:Inter,system-ui,sans-serif;display:block;min-width:620px">
+<text x="60" y="22" font-size="15" font-weight="700" fill="#111417">314 qualified leads in 7 weeks <tspan font-weight="500" fill="#6b737a" font-size="13">· 40 straight from YouTube</tspan></text>
+<rect x="85.0" y="56.4" width="81.5" height="191.9" rx="5" fill="#d5dae3"><title>Week of 12 Oct: 65 qualified leads, 6 straight from YouTube</title></rect>
+<rect x="85.0" y="250.3" width="81.5" height="19.7" rx="3" fill="#1f4fe0"><title>6 straight from YouTube</title></rect>
+<text x="125.7" y="49.4" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">65</text>
+<text x="125.7" y="245.3" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">6</text>
+<text x="125.7" y="290" text-anchor="middle" font-size="12" fill="#6b737a">12 Oct</text>
+<rect x="216.4" y="53.1" width="81.5" height="205.0" rx="5" fill="#d5dae3"><title>Week of 19 Oct: 66 qualified leads, 3 straight from YouTube</title></rect>
+<rect x="216.4" y="260.1" width="81.5" height="9.9" rx="3" fill="#1f4fe0"><title>3 straight from YouTube</title></rect>
+<text x="257.1" y="46.1" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">66</text>
+<text x="257.1" y="255.1" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">3</text>
+<text x="257.1" y="290" text-anchor="middle" font-size="12" fill="#6b737a">19 Oct</text>
+<rect x="347.8" y="138.6" width="81.5" height="126.1" rx="5" fill="#d5dae3"><title>Week of 26 Oct: 40 qualified leads, 1 straight from YouTube</title></rect>
+<rect x="347.8" y="266.7" width="81.5" height="3.3" rx="3" fill="#1f4fe0"><title>1 straight from YouTube</title></rect>
+<text x="388.6" y="131.6" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">40</text>
+<text x="388.6" y="261.7" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">1</text>
+<text x="388.6" y="290" text-anchor="middle" font-size="12" fill="#6b737a">26 Oct</text>
+<rect x="479.3" y="164.9" width="81.5" height="86.7" rx="5" fill="#d5dae3"><title>Week of 2 Nov: 32 qualified leads, 5 straight from YouTube</title></rect>
+<rect x="479.3" y="253.6" width="81.5" height="16.4" rx="3" fill="#1f4fe0"><title>5 straight from YouTube</title></rect>
+<text x="520.0" y="157.9" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">32</text>
+<text x="520.0" y="248.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">5</text>
+<text x="520.0" y="290" text-anchor="middle" font-size="12" fill="#6b737a">2 Nov</text>
+<rect x="610.7" y="105.7" width="81.5" height="122.9" rx="5" fill="#d5dae3"><title>Week of 9 Nov: 50 qualified leads, 12 straight from YouTube</title></rect>
+<rect x="610.7" y="230.6" width="81.5" height="39.4" rx="3" fill="#1f4fe0"><title>12 straight from YouTube</title></rect>
+<text x="651.4" y="98.7" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">50</text>
+<text x="651.4" y="246.6" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">12</text>
+<text x="651.4" y="290" text-anchor="middle" font-size="12" fill="#6b737a">9 Nov</text>
+<rect x="742.1" y="158.3" width="81.5" height="83.4" rx="5" fill="#d5dae3"><title>Week of 16 Nov: 34 qualified leads, 8 straight from YouTube</title></rect>
+<rect x="742.1" y="243.7" width="81.5" height="26.3" rx="3" fill="#1f4fe0"><title>8 straight from YouTube</title></rect>
+<text x="782.9" y="151.3" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">34</text>
+<text x="782.9" y="259.7" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">8</text>
+<text x="782.9" y="290" text-anchor="middle" font-size="12" fill="#6b737a">16 Nov</text>
+<rect x="873.5" y="181.3" width="81.5" height="70.3" rx="5" fill="#d5dae3"><title>Week of 23 Nov: 27 qualified leads, 5 straight from YouTube</title></rect>
+<rect x="873.5" y="253.6" width="81.5" height="16.4" rx="3" fill="#1f4fe0"><title>5 straight from YouTube</title></rect>
+<text x="914.3" y="174.3" text-anchor="middle" font-size="14" font-weight="700" fill="#111417">27</text>
+<text x="914.3" y="248.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1f4fe0">5</text>
+<text x="914.3" y="290" text-anchor="middle" font-size="12" fill="#6b737a">23 Nov</text>
+<line x1="55" x2="985" y1="270" y2="270" stroke="#dee1e3" stroke-width="2"/></svg></div>
   </div>
-  <p class="src">Totals are every source (website, email, social), not only YouTube. "Straight from YouTube" = a form filled in from a YouTube link that Root could trace. Most leads arrive as "direct" traffic, so YouTube's real share is higher than the blue bars. Totals are as Charis reports them per creator; Ari's include leads through Root's main "start here" page.</p>
+  <p class="src">The share straight from YouTube went from 6% before 7 Nov to 21% after, when his own Rebrandly links and the free-call ask started.</p>
+  <div class="vgrid" style="margin-top:24px">
+<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">11 leads</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · 242K views</small></a>
+<a class="v" href="https://youtu.be/TBqiD2cym-c" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/TBqiD2cym-c.jpg" alt="" loading="lazy"></div><span class="badge g">6 leads</span><b>Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)</b><small>30 Aug · 69K views</small></a>
+<a class="v" href="https://youtu.be/aUz6SLR8Fu4" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/aUz6SLR8Fu4.jpg" alt="" loading="lazy"></div><span class="badge g">4 leads</span><b>Why Wealthy Retirees Are Ditching Roth Conversions</b><small>30 Sep · 34K views</small></a>
+  </div>
+  <p class="src">Ari's July to October lead numbers come from Root's UTM report, the rest from the weekly canvases.</p>
 
-  <div class="g3" style="margin-top:24px">
-    <div class="stat"><strong class="green">40 vs 24</strong><span>qualified leads <b>straight from YouTube</b>, Ari vs James: <b>1.9x</b> per long-form view</span></div>
-    <div class="stat"><strong class="green">6% → 21%</strong><span>Ari: share of qualified leads straight from YouTube, before and after the 7 Nov links and free-call ask</span></div>
-    <div class="stat"><strong class="green">17% → 31%</strong><span>James: same share, 12 Oct to 1 Nov vs 2 to 29 Nov</span></div>
-  </div>
+    </div>
+  </details>
+<details class="more part-d" id="a-next">
+    <summary><span class="lbl"><span class="pn mono">PART 4</span><span><b>What we do next</b><small class="ps">Starting now, and the January test</small></span></span><span class="plus">+</span></summary>
+    <div class="more-body">
 
-  <div class="sub-head">
-    <span class="part">The videos that brought qualified leads</span>
-    <h3>Ari's Roth videos and one big idea lead the list</h3>
-    <p>The videos Root traced the most qualified leads to. Ari's July to October numbers come from Root's UTM report, the rest from the weekly canvases.</p>
-  </div>
-  <div class="vgrid">
-<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">Ari · 11 leads</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · 242K views</small></a>
-<a class="v" href="https://youtu.be/TBqiD2cym-c" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/TBqiD2cym-c.jpg" alt="" loading="lazy"></div><span class="badge g">Ari · 6 leads</span><b>Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)</b><small>30 Aug · 69K views</small></a>
-<a class="v" href="https://youtu.be/aUz6SLR8Fu4" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/aUz6SLR8Fu4.jpg" alt="" loading="lazy"></div><span class="badge g">Ari · 4 leads</span><b>Why Wealthy Retirees Are Ditching Roth Conversions</b><small>30 Sep · 34K views</small></a>
-<a class="v" href="https://youtu.be/TtO0r4i-gCc" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/TtO0r4i-gCc.jpg" alt="" loading="lazy"></div><span class="badge g">James · 4 leads</span><b>You’ll Probably Never Spend Your Retirement Savings (Here’s Why)</b><small>7 Nov · 130 clicks</small></a>
-<a class="v" href="https://youtu.be/X9W16JJoWt4" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/X9W16JJoWt4.jpg" alt="" loading="lazy"></div><span class="badge g">James · 3 leads</span><b>How To Invest Once You Retire</b><small>23 Aug · 1,882 clicks, the most of any video</small></a>
-<a class="v" href="https://youtu.be/vuhlvE5dfY4" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vuhlvE5dfY4.jpg" alt="" loading="lazy"></div><span class="badge g">James · 3 leads</span><b>The Honest Truth About Retiring With $2 Million</b><small>31 Oct · 127 clicks</small></a>
-  </div>
-  <div class="card t-yellow" style="margin-top:24px"><h3>Clicks and leads aren't the same thing</h3><p>How To Invest Once You Retire got 1,882 clicks and 3 traced leads. You'll Probably Never Spend Your Retirement Savings got 130 clicks and 4. The click shows interest; what happens after the click decides the lead. That's why Ari's one-step "book a free call" matters.</p></div>
-</div></section>
-
-<section id="next"><div class="wrap">
-  <div class="head">
-    <span class="chip g mono">Part 8 · What We Do Next</span>
-    <h2>From patterns <span class="red">to a proper test</span></h2>
-    <p>We've learned a lot from the variety so far. In January we'll test one thing at a time, so the answer is clear.</p>
-  </div>
   <div class="g2">
     <div class="card do t-green"><span class="col-label green">Starting now</span>
       <ul class="doc-l">
         <li><span><b>One ask before the halfway mark</b> in every video, plus the end ask.</span></li>
         <li><span><b>Every ask says what to do:</b> "book a free call", "scan this code". No comment keywords as the main ask.</span></li>
         <li><span><b>Name the system and the action together</b>, like Once You Learn This: "book a free call and we'll show you how we'd do it with our Sequoia System".</span></li>
-        <li><span><b>QR codes with their own tracking</b> (<code>?rb.src=QR</code>) on every video from next weekend, so TV viewers count too.</span></li>
+        <li><span><b>QR codes with their own tracking</b> (<code>?rb.src=QR</code>) on every video, so TV viewers count too.</span></li>
       </ul>
     </div>
-    <div class="card t-blue"><span class="col-label">January test · 8 videos per channel</span>
+    <div class="card t-blue"><span class="col-label">January test · 8 videos</span>
       <ul class="doc-l">
         <li><span><b>Alternate two setups:</b> an early ask (about 25%, right after the first payoff) and a middle ask (about 55%). Both keep the end ask.</span></li>
-        <li><span><b>Keep everything else the same</b> within each channel, so placement is the only thing that changes.</span></li>
+        <li><span><b>Keep everything else the same,</b> so placement is the only thing that changes.</span></li>
         <li><span><b>Track per video:</b> Rebrandly clicks, QR scans and qualified leads from Charis's report.</span></li>
-        <li><span><b>Then a wording test for James</b>, if he's open to it: the Sequoia System video vs "book a free call".</span></li>
+        
       </ul>
     </div>
   </div>
-  <p class="callout">By the end of February, <span class="hl">we'll know where and how to ask</span>, for each channel.</p>
+  <p class="callout">By the end of February, <span class="hl">we'll know where and how to ask</span> on Ari's channel.</p>
+    </div>
+  </details>
 </div></section>
+</div>
 
 <footer><div class="wrap">
-  <p><b>About the data.</b> Every view, watch-hour and subscriber figure on this page is long-form only (YouTube Analytics content type "video on demand"); Shorts and lives are left out. Two-month blocks and the slide comparison use YouTube Analytics daily data to 30 Nov. Views scores: first-28-day engaged views divided by the typical (median) James video since 6 June, or first 7 days for the 3 newest. James: 16 long-form videos from 8 Aug to 28 Nov 2026 with their own Rebrandly link (Buy, Borrow, Die on 21 Nov had none). Ari: 66 long-form videos from 25 Jul to 28 Nov; his own Rebrandly links start on 7 Nov. Asks were found in each video's auto-captions and may be off by a few seconds. Clicks are lifetime Rebrandly totals read on 3 Dec; views, engaged views, retention and traffic sources come from the YouTube Analytics API. Clicks per 1K = clicks per 1,000 lifetime engaged views. Qualified leads: Charis's weekly lead reports for James and Ari (12 Oct to 29 Nov, website forms) and, for Ari's videos from 25 Jul to 12 Oct, Root's UTM report. "Allowing for the month" means comparing videos against others released at the same time. With 16 and 66 videos, these are patterns to test, not proof.</p>
+  <p><b>About the data.</b> Every view, watch-hour and subscriber figure on this page is long-form only (YouTube Analytics content type "video on demand"; YouTube Studio content type "Videos"); Shorts and lives are left out. Two-month blocks and the slide comparison use YouTube Analytics daily data to 30 Nov. Impressions, click-through rate and unique viewers come from YouTube Studio, read on 7 Dec. Views scores: first-28-day engaged views divided by the typical (median) James video since 6 June, or first 7 days for the 3 newest. James: 16 long-form videos from 8 Aug to 28 Nov 2026 with their own Rebrandly link (Buy, Borrow, Die on 21 Nov had none). Ari: 66 long-form videos from 25 Jul to 28 Nov; his own Rebrandly links start on 7 Nov. Asks were found in each video's auto-captions and may be off by a few seconds. Clicks are lifetime Rebrandly totals read on 3 Dec. Qualified leads: Charis's weekly lead reports (12 Oct to 29 Nov, website forms) and, for Ari's videos from 25 Jul to 12 Oct, Root's UTM report. With 16 and 66 videos, these are patterns to test, not proof.</p>
   <p style="margin-top:14px">Prepared by Talking Heads · Private, for Root Financial</p>
 </div></footer>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  function show(id,scroll){tabs.forEach(function(b){b.classList.toggle('on',b.dataset.t===id)});
+    [].slice.call(document.querySelectorAll('.panel')).forEach(function(p){p.classList.toggle('on',p.id==='tab-'+id)});
+    if(scroll){var t=document.getElementById('tabs');window.scrollTo({top:t.getBoundingClientRect().top+scrollY-70,behavior:'smooth'})}}
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.t,true);history.replaceState(null,'','#'+b.dataset.t)})});
+  function go(h){if(!h)return;h=h.replace('#','');if(h==='james'||h==='ari'){show(h,true);return}
+    var el=document.getElementById(h);if(!el)return;var p=el.closest('.panel');if(p)show(p.id.replace('tab-',''),false);
+    var d=el.closest('details')||(el.tagName==='DETAILS'?el:null);if(d)d.open=true;
+    setTimeout(function(){window.scrollTo({top:el.getBoundingClientRect().top+scrollY-140,behavior:'smooth'})},50)}
+  document.addEventListener('click',function(ev){var a=ev.target.closest('a[href^="#"]');if(!a)return;var h=a.getAttribute('href');
+    if(h.length>1&&!/^#(top|note)$/.test(h)){ev.preventDefault();go(h)}});
+  if(location.hash)go(location.hash);
+})();
+</script>
 <script>
 // Count the proof-of-work numbers up when they scroll into view
 (function () {
