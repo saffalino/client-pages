@@ -1,0 +1,1254 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ari Taublieb: Review of Our First Months</title>
+<meta name="description" content="Ari Taublieb's channel since Talking Heads started: views, reach, audience, comments and leads, against the same number of days before.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@600&family=Space+Mono:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --red:#e4003b; --marker:#f7c25a; --cobalt:#1f4fe0; --red-dark:#a8002c; --red-50:#fef3f6; --red-100:#fbe3ea;
+  --green:#1b8a4a; --green-50:#edf7f1; --blue-50:#eef3fd; --yellow-50:#fdf6e3; --amber:#9a6a00;
+  --ink:#111417; --ink-70:#454c53; --ink-50:#6b737a; --ink-30:#959ea6;
+  --paper:#f7f8f8; --white:#fff; --line:#dee1e3; --line-soft:#ebeef0;
+  --shadow-sm:0 1px 2px rgba(17,20,23,.05),0 4px 12px -6px rgba(17,20,23,.10);
+  --shadow-md:0 1px 2px rgba(17,20,23,.05),0 16px 40px -18px rgba(17,20,23,.20);
+  --r-lg:22px; --r-md:16px;
+  --f:'Inter',system-ui,sans-serif; --mono:'Space Mono',ui-monospace,monospace; --yt:'Roboto',Arial,sans-serif;
+  --wrap:1080px; --gut:clamp(16px,4vw,32px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+html,body{overflow-x:clip}
+body{font-family:var(--f);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.red{color:var(--red)}.cobalt{color:var(--cobalt)}.green{color:var(--green)}
+.nowrap{white-space:nowrap}
+
+/* Nav */
+.nav{position:sticky;top:12px;z-index:50;margin:12px auto 0;max-width:var(--wrap);padding:0 var(--gut)}
+.nav-in{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 20px;box-shadow:var(--shadow-sm)}
+.who{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--yt);white-space:nowrap;margin-left:-12px}
+.who img{width:36px;height:36px;border-radius:50%;object-fit:cover}
+.who b{display:block;font-size:15px;font-weight:500;color:#0f0f0f;line-height:1.2}
+.who small{display:block;font-size:12px;color:#606060;line-height:1.2}
+.links{display:flex;gap:4px;margin:0 auto;font-size:15px;color:var(--ink-70)}
+.links a{white-space:nowrap;text-decoration:none;padding:6px 12px;border-radius:999px;transition:background-color .3s,color .3s}.links a:hover{color:var(--ink)}
+.links a.on{background:rgba(17,20,23,.055);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;border-radius:999px;padding:12px 22px;white-space:nowrap}
+.btn:hover{background:#000}
+
+/* Type */
+.chip{display:inline-block;background:var(--red-50);color:var(--red);border:1px solid var(--red-100);font-weight:600;font-size:14px;border-radius:999px;padding:6px 16px}
+.chip.b{background:#e6f5fc;color:#0b7fb8;border-color:#bfe6f8}
+.chip.g{background:#e7f6ec;color:var(--green);border-color:#c3ebd1}
+.chip.y{background:#fdf3dc;color:var(--amber);border-color:#f6e0a8}
+.chip.k{background:#f2f3f4;color:#2f3439;border-color:#e3e5e7}
+.chip.mono{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:7px 16px}
+.chip.tag{display:inline-flex;align-items:center;gap:10px;background:#f2f3f4;color:#2f3439;border-color:#e3e5e7;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:9px 20px}
+.tag-yt{width:22px;height:16px;flex-shrink:0}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.04;color:var(--ink)}
+h1{font-size:clamp(36px,6vw,68px);text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.03em;text-wrap:balance}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+section{padding:clamp(52px,6vw,80px) 0}
+.head{text-align:center;max-width:860px;margin:0 auto 48px}
+.head .chip{margin-bottom:20px}
+.head p{margin-top:18px;font-size:18px;color:var(--ink-70);text-wrap:balance}
+.head p b{color:var(--ink);font-weight:500}
+.sub-head{text-align:center;max-width:760px;margin:clamp(64px,8vw,104px) auto 32px}
+.sub-head h3{font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.025em;line-height:1.15;text-wrap:balance}
+.sub-head p{margin-top:12px;font-size:17px;color:var(--ink-70);text-wrap:balance}
+.sub-head p b{color:var(--ink);font-weight:500}
+.part{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-50);display:block;margin-bottom:14px}
+.callout{max-width:760px;margin:36px auto 0;text-align:center;font-size:clamp(19px,2.4vw,24px);font-weight:600;letter-spacing:-.01em;line-height:1.45;text-wrap:balance}
+.src{text-align:center;margin-top:16px;font-size:13px;color:var(--ink-30)}
+.hl{background:linear-gradient(transparent 55%,rgba(247,194,90,.75) 55%);padding:0 .08em}
+
+/* Hero */
+.hero{padding-top:clamp(36px,5vw,64px);text-align:center}
+.hero h1{margin:22px auto 0;max-width:1000px}
+.note{position:relative;z-index:0;white-space:nowrap}
+.note::before{content:'';position:absolute;z-index:-1;left:-.1em;right:-.12em;top:.44em;bottom:-.02em;background:var(--marker);mix-blend-mode:multiply;opacity:.85;clip-path:polygon(1% 18%,4% 2%,40% 6%,97% 0,100% 22%,99% 80%,96% 100%,55% 94%,3% 98%,0 66%);transform:rotate(-1deg) scaleX(0);transform-origin:left;animation:swipe .5s cubic-bezier(.6,.1,.3,1) .4s forwards}
+@keyframes swipe{to{transform:rotate(-1deg) scaleX(1)}}
+.note .arrow{position:absolute;left:calc(100% + .06em);top:.52em;width:.62em;height:.62em;overflow:visible}
+.note .arrow path{fill:none;stroke:var(--red);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .5s ease-out .95s forwards}
+.note .arrow path+path{animation-delay:1.35s;animation-duration:.2s}
+.note .aside{position:absolute;left:calc(100% + 1.3em);top:2.02em;font-family:'Caveat',cursive;font-weight:600;font-size:.42em;letter-spacing:0;color:var(--red);transform:rotate(-5deg);opacity:0;animation:pop .4s ease-out 1.45s forwards;white-space:nowrap}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:rotate(-5deg) translateY(4px)}to{opacity:1;transform:rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){.note::before{animation:none;transform:rotate(-1deg)}.note .arrow path{animation:none;stroke-dashoffset:0}.note .aside{animation:none;opacity:1}}
+@media (max-width:960px){.hero h1{padding-bottom:.7em}.note .arrow{display:none}.note .aside{left:auto;right:-.1em;top:2.35em;font-size:.5em}}
+.sub{font-size:clamp(18px,2.2vw,22px);line-height:1.45;color:var(--ink-70);margin:22px auto 0;max-width:720px;text-wrap:balance}
+.sub b{color:var(--ink);font-weight:500}
+.hello{font-family:'Caveat',cursive;font-size:clamp(26px,3vw,32px);color:var(--red);transform:rotate(-3deg);display:inline-block;margin-top:28px}
+
+/* Hero stat strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:960px;margin:40px auto 0}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px 20px;box-shadow:var(--shadow-sm)}
+.stat strong{display:block;font-size:clamp(36px,4.6vw,52px);font-weight:800;letter-spacing:-.04em;line-height:1}
+.stat span{display:block;margin-top:8px;color:var(--ink-70);font-size:15px;line-height:1.4}
+.stat.goal{background:linear-gradient(135deg,#3463f2,#1a3fc4);border-color:transparent;color:#fff;box-shadow:0 18px 40px -20px rgba(31,79,224,.55)}
+.stat.goal span{color:rgba(255,255,255,.85)}
+
+.work{max-width:1000px;margin:34px auto 0}
+.work-t{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-50);margin-bottom:12px}
+.work-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-md);overflow:hidden}
+.work-g>div{padding:clamp(16px,2.4vw,24px) 14px;border-right:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.work-g>div:nth-child(4n){border-right:0}.work-g>div:nth-child(n+5){border-bottom:0}
+.work-g b{display:block;font-size:clamp(38px,5vw,60px);font-weight:800;letter-spacing:-.045em;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.work-g span{display:block;margin-top:8px;font-size:14px;line-height:1.35;color:var(--ink-70)}
+@media (max-width:640px){.work-g{grid-template-columns:1fr 1fr}.work-g>div:nth-child(n){border-right:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}.work-g>div:nth-child(2n){border-right:0}.work-g>div:nth-child(n+7){border-bottom:0}.work-g b{font-size:36px}.work-g span{font-size:13px}.sub br{display:none}}
+.letter.has-photo{display:grid;grid-template-columns:250px minmax(0,1fr);gap:30px;max-width:900px;align-items:center}
+.letter-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+@media (max-width:760px){.letter.has-photo{grid-template-columns:1fr;gap:18px}.letter-photo{aspect-ratio:4/3;object-position:50% 30%}}
+/* Hero progress: counter, goal bar, growth curve */
+.prog{max-width:1000px;margin:40px auto 0;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-md);padding:clamp(18px,3vw,28px);text-align:left}
+.prog-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.counter{display:flex;align-items:center;gap:16px;font-family:var(--yt)}
+.counter img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.counter small{display:block;font-size:13px;color:#606060}
+.counter strong{display:block;font-size:clamp(40px,5.4vw,58px);font-weight:700;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums;color:#0f0f0f}
+.gb-track{position:relative;height:14px;border-radius:999px;background:var(--line-soft)}
+.gb-track i{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:linear-gradient(90deg,#6d8ef7,var(--cobalt))}
+.gb-track b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink-30);border-radius:2px}
+.gb-lab{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--ink-50);margin-top:10px}
+.gb-lab b{color:var(--cobalt);font-weight:800}
+.studio{margin:26px 0 0;padding-right:44px}
+.st-plot{position:relative;line-height:0}
+.st-plot>img{display:block;width:100%;height:auto;filter:saturate(1.5)}
+.bd{position:absolute;top:0;bottom:0;mix-blend-mode:multiply;pointer-events:none}
+.b0{background:rgba(17,20,23,.025)}.b1{background:rgba(31,79,224,.07)}.b2{background:rgba(247,194,90,.13)}.b3{background:rgba(228,0,59,.05)}
+.yl{position:absolute;left:calc(100% + 10px);transform:translateY(-50%);font-size:12px;line-height:1;color:var(--ink-50);font-family:var(--yt)}
+.mk{position:absolute;width:0;height:0;line-height:1}
+.mk b{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #111417;box-shadow:0 0 0 3px rgba(255,255,255,.8)}
+.mk em{position:absolute;right:14px;bottom:10px;white-space:nowrap;font-style:normal;font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 10px;box-shadow:var(--shadow-sm)}
+.mk.r em{left:14px;right:auto;bottom:auto;top:-6px;transform:translateY(-100%)}
+.mk.br em{left:12px;right:auto;bottom:auto;top:10px}
+.mk.live b{border-color:var(--red);background:var(--red);animation:ping 2s ease-out infinite}
+.mk.live em{top:16px;bottom:auto;right:-4px;color:#fff;background:var(--red);border-color:var(--red)}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(228,0,59,.45)}70%{box-shadow:0 0 0 12px rgba(228,0,59,0)}100%{box-shadow:0 0 0 0 rgba(228,0,59,0)}}
+@media (prefers-reduced-motion:reduce){.mk.live b{animation:none}}
+.pin{position:absolute;width:0;height:0;line-height:1;z-index:2}
+.pin::before{content:'';position:absolute;left:-1px;width:2px;height:var(--stem);background:var(--ink-30)}
+.pin.up::before{bottom:0}.pin.down::before{top:0}
+.pin .dot{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #111417}
+.pc{position:absolute;left:50%;transform:translateX(-50%);width:clamp(110px,13vw,150px);background:#fff;border:1px solid var(--line);border-radius:12px;padding:5px;box-shadow:var(--shadow-md);text-decoration:none;color:var(--ink);transition:transform .2s}
+.pin.up .pc{bottom:var(--stem)}.pin.down .pc{top:var(--stem)}
+.pc:hover{transform:translateX(-50%) translateY(-2px)}
+.pc img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.pc em{display:block;font-style:normal;font-size:12px;color:var(--ink-50);padding:6px 3px 2px;white-space:nowrap}
+.pc em b{color:var(--ink);font-weight:800}
+.st-top{display:none}
+.st-ch{display:flex;margin-top:10px;gap:3px}
+.st-ch>span{flex:none;border-radius:6px;padding:7px 8px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st-ch .c0{background:#f2f3f4;color:var(--ink-50)}.st-ch .c1{background:var(--blue-50);color:var(--cobalt)}.st-ch .c2{background:var(--yellow-50);color:var(--amber)}.st-ch .c3{background:var(--red-50);color:var(--red)}
+.st-ch .short,.mk .short{display:none}
+.st-x{position:relative;height:20px;margin-top:8px}
+.st-x span{position:absolute;transform:translateX(-50%);font-size:12px;color:var(--ink-50);white-space:nowrap}
+.st-x span:first-child{transform:none}.st-x span:last-child{transform:translateX(-100%)}
+.studio figcaption{margin-top:6px;font-size:12px;color:var(--ink-30)}
+@media (max-width:640px){
+  .studio{padding-right:34px}
+  .yl{font-size:10px;left:calc(100% + 6px)}
+  .mk b{left:-5px;top:-5px;width:10px;height:10px;border-width:2px}
+  .mk em{font-size:10.5px;padding:3px 7px;right:10px;bottom:7px}
+  .mk.live em{top:11px}
+  .mk.sm-hide{display:none}
+  .pc{display:none}.pin::before{display:none}.pin .dot{left:-5px;top:-5px;width:10px;height:10px;border-width:2px}
+  .st-top{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.st-top a{text-decoration:none;color:var(--ink-50)}.st-top img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}.st-top em{display:block;font-style:normal;font-size:11px;margin-top:4px}.st-top b{color:var(--ink)}
+  .st-ch>span{font-size:9px;letter-spacing:.02em;padding:6px 4px}
+  .st-ch .full,.mk .full{display:none}.st-ch .short,.mk .short{display:inline}
+  .st-x span{font-size:10px}.st-x span:nth-child(2),.st-x span:nth-child(5){display:none}
+}
+@media (max-width:760px){.prog-top{grid-template-columns:1fr;gap:18px}}
+
+/* Note from the strategist */
+.letter{max-width:760px;margin:44px auto 0;text-align:left;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-md);padding:clamp(22px,4vw,34px);position:relative}
+.letter-who{display:flex;align-items:center;gap:14px;padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line-soft)}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--red-50);color:var(--red);font-weight:800;font-size:18px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.letter-who b{display:block;font-size:17px}
+.letter-who small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-top:3px}
+.letter-body p{font-size:17px;line-height:1.65;color:var(--ink-70)}
+.letter-body p+p{margin-top:12px}
+.letter-body b{color:var(--ink);font-weight:600}
+.letter-body .sign{font-family:'Caveat',cursive;font-size:30px;color:var(--red);line-height:1;margin-top:16px}
+
+/* TL;DR */
+.tldr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1080px;margin:56px auto 0;text-align:left}
+.tl{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:14px}
+.tl h3{font-size:18px}
+.tl ol{list-style:none;counter-reset:n;display:flex;flex-direction:column;gap:10px}
+.tl li{counter-increment:n;position:relative;padding-left:30px;font-size:15px;color:var(--ink-70);line-height:1.5}
+.tl li b{color:var(--ink);font-weight:600}
+.tl li::before{content:counter(n);position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;font-family:var(--mono);font-size:11px;display:grid;place-items:center;background:var(--line-soft);color:var(--ink-50)}
+.tl.g{border-top:4px solid var(--green)}.tl.g li::before{background:var(--green-50);color:var(--green)}
+.tl.r{border-top:4px solid var(--red)}.tl.r li::before{background:var(--red-50);color:var(--red)}
+.tl.b{border-top:4px solid var(--cobalt)}.tl.b li::before{background:var(--blue-50);color:var(--cobalt)}
+
+/* Generic grids and cards */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:18px}
+.card p{font-size:15px;color:var(--ink-70);line-height:1.55}
+.card p b{color:var(--ink);font-weight:600}
+.card .proof{margin-top:auto;padding-top:12px;font-size:14px;font-weight:600;line-height:1.45}
+.card .ic{font-size:26px;line-height:1;margin-bottom:6px}
+.num{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--mono);font-size:13px;font-weight:700;margin-bottom:6px}
+.t-blue{background:var(--blue-50)}.t-green{background:var(--green-50)}.t-yellow{background:var(--yellow-50)}.t-red{background:var(--red-50)}
+.card.t-blue,.card.t-green,.card.t-yellow,.card.t-red{border-color:transparent;box-shadow:none}
+.t-blue .num{background:#fff;color:var(--cobalt)}.t-blue .proof{color:var(--cobalt)}
+.t-green .num{background:#fff;color:var(--green)}.t-green .proof{color:var(--green)}
+.t-yellow .num{background:#fff;color:var(--amber)}.t-yellow .proof{color:var(--amber)}
+.t-red .num{background:#fff;color:var(--red)}.t-red .proof{color:var(--red)}
+.col-label{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px;display:block}
+
+/* Goal bar */
+.summary{margin-top:28px;background:linear-gradient(135deg,#3463f2,#1a3fc4);color:#fff;box-shadow:0 18px 40px -20px rgba(31,79,224,.55);border-radius:var(--r-lg);padding:clamp(28px,5vw,44px);text-align:center}
+.summary strong{display:block;font-size:clamp(24px,3.2vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.summary p{margin:12px auto 0;max-width:640px;font-size:17px;color:rgba(255,255,255,.88);text-wrap:balance}
+.summary p b{color:#fff}
+
+/* Bar charts (HTML, readable on phones) */
+.chart{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);padding:24px 24px 18px}
+.chart-t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.chart-t b{font-size:16px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--ink-50)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.bars{display:flex;align-items:flex-end;gap:clamp(3px,.8vw,10px);height:230px;padding-top:28px;border-bottom:2px solid var(--line)}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative;min-width:0}
+.bar i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:#d5dae3;flex-shrink:0}
+.bar em{flex-shrink:0;font-style:normal;font-size:12px;font-weight:600;color:var(--ink-70);margin-bottom:4px;white-space:nowrap}
+.bar.c i{background:var(--cobalt)}.bar.y i{background:var(--marker)}.bar.r em{color:var(--red)}
+.bar .flag{position:absolute;bottom:calc(var(--h) + 26px);left:50%;transform:translateX(-50%);font-family:'Caveat',cursive;font-size:19px;line-height:1;color:var(--red);white-space:nowrap}
+.xl{display:flex;gap:clamp(3px,.8vw,10px);margin-top:8px}
+.xl span{flex:1;text-align:center;font-size:11px;color:var(--ink-50);line-height:1.25;min-width:0}
+.line-row{position:relative;height:90px;margin-top:22px;border-top:1px dashed var(--line)}
+.line-row svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ctr-lab{display:flex;gap:clamp(3px,.8vw,10px);margin-top:4px}
+.ctr-lab span{flex:1;text-align:center;font-size:11px;font-weight:600;color:var(--green);min-width:0}
+@media (max-width:640px){
+  .chart{padding:18px 14px 14px}
+  .bars{height:190px}
+  .bar em{font-size:9px;letter-spacing:-.02em}
+  .xl span,.ctr-lab span{font-size:8.5px}
+  .bar .flag{font-size:15px}
+  .bars.many .bar em{display:none}.bars.many .bar.k em{display:block}
+}
+
+/* Three-phase strip */
+.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ph{background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:18px;box-shadow:var(--shadow-sm)}
+.ph small{display:block;font-size:13px;font-weight:600;color:var(--ink-70);margin-bottom:12px}
+.ph-row{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line-soft);font-size:13px;color:var(--ink-50)}
+.ph-row b{font-size:20px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.ph-row:first-of-type b{color:var(--cobalt)}.ph-row:last-child b{color:var(--red)}
+
+/* Big stat pair */
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;max-width:820px;margin:0 auto}
+.vs .stat{text-align:center}
+.vs .stat.win strong{color:var(--green)}.vs .stat.lose strong{color:var(--red)}
+.vs-mid{font-family:'Caveat',cursive;font-size:30px;color:var(--ink-30)}
+
+/* Thumbnails */
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.v{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;font-family:var(--yt)}
+.v-img{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--line-soft)}
+.v-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.v:hover .v-img img{transform:scale(1.03)}
+.v b{font-size:15px;font-weight:500;line-height:1.35;color:#0f0f0f}
+.v small{font-size:13px;color:#606060;line-height:1.4}
+.v small .x{color:var(--red);font-weight:600}
+.v .badge{align-self:flex-start;background:var(--paper);color:var(--ink);font-family:var(--f);font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+.v .badge.g{background:var(--green);color:#fff}
+.v .badge.r{background:var(--red);color:#fff}
+
+/* Value props */
+.vp .v-img{margin-bottom:6px}
+.vp-tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+
+/* Comments */
+.wall{columns:2 360px;column-gap:16px}
+.cm{break-inside:avoid;margin:0 0 16px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px 10px;box-shadow:var(--shadow-sm)}
+.cm figcaption{font-size:13px;font-weight:600;color:var(--ink-70);margin-bottom:8px}
+.cm figcaption b{color:var(--ink)}
+.cm img{display:block;width:100%;height:auto}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair .cm figcaption{display:flex;align-items:center;gap:8px}
+
+/* Hooks */
+.hook{border-radius:var(--r-lg);padding:22px 24px;display:flex;flex-direction:column;gap:12px}
+.hook.good{background:var(--green-50)}.hook.ok{background:#f1f2f3}
+.hook-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hook-top b{font-size:16px}
+.hook-top span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.hook.good .hook-top span{color:var(--green)}.hook.ok .hook-top span{color:var(--ink-50)}
+.hook blockquote{font-size:15px;line-height:1.6;color:var(--ink-70);font-style:italic}
+.hook blockquote p+p{margin-top:8px}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-md);background:var(--white)}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+th{background:#f4f5f6;font-weight:600;font-size:13px;color:var(--ink-70);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+td.bad{color:var(--red);font-weight:600}
+td b{font-weight:600}
+
+/* Drop-downs: the full analysis */
+details.more{margin-top:28px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--white);box-shadow:var(--shadow-sm);overflow:hidden}
+details.more>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px;font-weight:600;font-size:15px}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary .lbl{display:flex;align-items:center;gap:10px}
+details.more>summary .lbl small{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50);font-weight:400}
+details.more>summary .plus{flex:none;width:28px;height:28px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:18px;line-height:1;color:var(--ink-70);transition:transform .25s}
+details.more[open]>summary .plus{transform:rotate(45deg)}
+details.more>summary:hover{background:#fafbfb}
+.more-body{padding:6px 22px 26px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:20px}
+.more-body h4{font-size:16px;font-weight:700;margin-top:10px}
+.more-body p,.more-body li{font-size:15px;color:var(--ink-70);line-height:1.6}
+.more-body p b,.more-body li b{color:var(--ink);font-weight:600}
+.more-body ul,.more-body ol{padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.more-body figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line-soft)}
+.more-body figure figcaption{font-size:13px;color:var(--ink-50);margin-top:8px}
+.note-box{background:var(--paper);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--ink-70)}
+.note-box b{color:var(--ink)}
+.script{background:var(--paper);border-left:3px solid var(--red);border-radius:0 12px 12px 0;padding:14px 16px;font-style:italic;color:var(--ink-70);font-size:15px}
+.script p+p{margin-top:8px}
+.script small{display:block;font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50);margin-bottom:6px}
+
+/* Formula list */
+.formulas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fx{display:flex;align-items:center;gap:14px;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
+.fx strong{flex:none;min-width:58px;text-align:center;font-size:18px;font-weight:800;letter-spacing:-.02em;border-radius:10px;padding:6px 8px}
+.fx.up strong{background:var(--green-50);color:var(--green)}.fx.dn strong{background:var(--red-50);color:var(--red)}.fx.mid strong{background:var(--yellow-50);color:var(--amber)}
+.fx span{font-size:14px;color:var(--ink-70);line-height:1.4}
+.fx span b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+
+/* Remakes */
+.remake{display:flex;flex-direction:column;gap:12px}
+.remake .from{font-family:var(--yt);font-size:13px;color:#606060;line-height:1.4}
+.remake .to{background:var(--red-50);border-radius:12px;padding:12px 14px;font-weight:700;font-size:15px;line-height:1.35}
+.remake .to small{display:block;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:4px}
+
+/* Projection chart */
+.proj{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);padding:24px}
+.proj svg{display:block;width:100%;height:auto;overflow:visible}
+.proj text{font-family:var(--f);font-size:13px;fill:var(--ink-50)}
+.proj .lab{font-weight:700;font-size:14px}
+.paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
+.path{border-radius:var(--r-md);padding:14px 16px;font-size:14px;color:var(--ink-70);line-height:1.45}
+.path strong{display:block;font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.path b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.path.well{background:var(--green-50)}.path.well strong{color:var(--green)}
+.path.okay{background:var(--blue-50)}.path.okay strong{color:var(--cobalt)}
+.path.none{background:var(--red-50)}.path.none strong{color:var(--red)}
+@media (max-width:640px){.proj{padding:14px}.proj text{font-size:26px}.proj .lab{font-size:28px}.proj .ms{display:none}}
+
+/* Benchmarks */
+.bench h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bench h3 small{font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.06em;color:var(--ink-50)}
+.bench .big{font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1;margin:8px 0 2px}
+.bench ul{list-style:none;display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.bench li{font-size:14px;color:var(--ink-70);line-height:1.5;padding-left:16px;position:relative}
+.bench li::before{content:'';position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--ink-30)}
+.bench li b{color:var(--ink);font-weight:600}
+
+/* Collabs */
+.collab{display:flex;flex-direction:column;gap:10px}
+.collab .who-c{display:flex;align-items:center;gap:12px}
+.collab .who-c i{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:15px;color:#fff}
+.collab .who-c b{font-size:16px;line-height:1.2}
+.collab .who-c small{display:block;font-size:13px;color:var(--ink-50)}
+.collab .idea{background:var(--paper);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600;line-height:1.4}
+.collab .idea small{display:block;font-family:var(--mono);font-size:10px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50);margin-bottom:2px}
+
+/* Ideas */
+.ideas{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.idea-row{display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 16px}
+.idea-row>b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-family:var(--mono);font-size:12px}
+.idea-row div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.idea-row strong{font-size:15px;font-weight:600;line-height:1.35}
+.idea-row .meta{display:flex;gap:6px;flex-wrap:wrap}
+.pill{font-size:11px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.p1{background:var(--green-50);color:var(--green)}.p2{background:var(--blue-50);color:var(--cobalt)}.p3{background:var(--red-50);color:var(--red)}.p4{background:var(--yellow-50);color:var(--amber)}
+.pill.thumb{background:#14171b;color:#fff;font-style:italic}
+.pill.live{background:var(--green);color:#fff}
+
+/* Rollout timeline */
+.live-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px;box-shadow:var(--shadow-sm);max-width:820px;margin:0 auto 28px}
+@media (max-width:640px){.live-card{grid-template-columns:1fr;gap:12px}}
+.weeks{list-style:none;display:flex;flex-direction:column;gap:0;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-sm)}
+.wk{display:grid;grid-template-columns:110px 1fr auto;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line-soft)}
+.wk:last-child{border-bottom:0}
+.wk time{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--ink-50)}
+.wk time b{display:block;font-family:var(--f);font-size:14px;letter-spacing:0;color:var(--ink)}
+.wk strong{font-size:15px;font-weight:600;line-height:1.35}
+.wk strong small{display:block;font-weight:400;font-size:13px;color:var(--ink-50);margin-top:2px}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.st.live{background:var(--green);color:#fff}.st.edit{background:var(--yellow-50);color:var(--amber)}.st.plan{background:var(--paper);color:var(--ink-50)}
+.wk.is-live{background:var(--green-50)}
+@media (max-width:640px){.wk{grid-template-columns:1fr auto;gap:6px 12px;padding:14px 16px}.wk time{grid-column:1/-1;display:flex;gap:8px;align-items:baseline}.wk time b{display:inline}}
+
+/* Milestones */
+.miles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative}
+.mile{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;box-shadow:var(--shadow-sm)}
+.mile small{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50)}
+.mile strong{display:block;font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:6px 0}
+.mile:last-child strong{color:var(--cobalt)}
+.mile p{font-size:14px;color:var(--ink-70)}
+
+/* Checklists */
+.checks{list-style:none;display:flex;flex-direction:column;gap:10px}
+.checks li{display:flex;gap:12px;font-size:15px;line-height:1.45;color:var(--ink-70)}
+.checks li::before{content:'';flex:none;width:20px;height:20px;border-radius:6px;border:2px solid var(--line);margin-top:1px}
+.checks li b{color:var(--ink);font-weight:600}
+
+/* Do more / less */
+.doc-l{list-style:none;display:flex;flex-direction:column;gap:10px}
+.doc-l li{display:flex;gap:10px;font-size:15px;line-height:1.45}
+.doc-l li::before{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px}
+.do .doc-l li::before{content:'+';background:var(--green);color:#fff}
+.dont .doc-l li::before{content:'\2212';background:var(--red);color:#fff}
+
+footer{padding:48px 0 64px;text-align:center;color:var(--ink-30);font-size:13px}
+footer p{max-width:720px;margin:0 auto}
+
+@media (max-width:1120px){.links{display:none}.nav-in{justify-content:space-between}}
+@media (max-width:900px){
+  .tldr,.g3,.vgrid,.paths,.miles{grid-template-columns:1fr}
+  .g4,.phases{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .strip{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .g2,.g4,.formulas,.ideas,.pair{grid-template-columns:1fr}
+  .phases{grid-template-columns:1fr 1fr;gap:8px}.ph{padding:12px}.ph-row b{font-size:17px}
+  .vs{grid-template-columns:1fr;gap:8px}.vs-mid{text-align:center}
+  .vgrid{gap:22px}
+  details.more>summary{padding:14px 16px}.more-body{padding:4px 16px 20px}
+  .nav-in{padding-left:16px}
+  .btn{padding:10px 16px;font-size:14px}
+  .who small{display:none}
+}
+
+/* Calm pass: fewer colours, fewer boxes, more air */
+section{padding:clamp(72px,9vw,128px) 0}
+.head{margin-bottom:clamp(40px,5vw,64px)}
+.head p{font-size:19px;line-height:1.55;max-width:680px;margin-left:auto;margin-right:auto}
+.sub-head{margin:clamp(88px,10vw,140px) auto 36px}
+.sub-head p{font-size:18px;line-height:1.55}
+.g2,.g3,.g4{gap:20px}
+.card{box-shadow:none;border:1px solid var(--line-soft);padding:28px 28px 30px;gap:10px}
+.card h3{font-size:19px;line-height:1.3}
+.card p{font-size:16px;line-height:1.6}
+.card .ic{display:none}
+.card.t-blue,.card.t-green,.card.t-yellow,.card.t-red{background:var(--white);border:1px solid var(--line-soft)}
+.t-blue .num,.t-green .num,.t-yellow .num,.t-red .num{background:var(--paper)}
+.stat,.chart,.proj,.mile,.idea-row,.fx,.weeks,.cm,details.more,.tbl-wrap,.cs-card{box-shadow:none}
+.stat,.chart,.proj,.mile{border-color:var(--line-soft)}
+.summary{box-shadow:none}
+.callout{margin-top:48px}
+details.more{margin-top:40px;border-color:var(--line-soft)}
+.hook{padding:26px 28px}
+.hook blockquote{font-size:16px}
+.vgrid{gap:28px 22px}
+/* Chart labels: no white circles over the curve */
+.pin .dot{display:none}
+.mk:not(.live) b{display:none}
+.mk.br em{left:18px;top:16px}
+
+/* Rollout calendar (Notion-style) */
+.cal{background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r-lg);overflow:hidden}
+.cal-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;padding:18px 20px 14px}
+.cal-top b{font-size:16px}
+.cal-top>span{font-size:13px;color:var(--ink-50)}
+.cal-key{margin-left:auto;display:flex;gap:14px;font-size:12px;color:var(--ink-50)}
+.cal-key i{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:6px;vertical-align:0}
+.k-live{background:var(--green)}.k-edit{background:var(--marker)}.k-plan{background:#c9ced3}.k-shoot{background:var(--cobalt)}
+.cal-dow{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line-soft)}
+.cal-dow span{padding:8px 10px;font-size:12px;color:var(--ink-50);text-align:right}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line-soft)}
+.cd{position:relative;min-height:104px;padding:6px 6px 8px;border-right:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.cd:nth-child(7n){border-right:0}
+.cd:nth-last-child(-n+7){border-bottom:0}
+.cd.we{background:#fbfbfb}
+.dn{display:block;text-align:right;font-size:12px;color:var(--ink-50);padding:2px 4px 6px}
+.cd.alt .dn{color:var(--ink-30)}
+.cd.today .dn{text-align:right}
+.cd.today .dn b{display:inline-block;min-width:22px;padding:2px 6px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-align:center}
+.ev{position:relative;z-index:1;border-radius:6px;padding:6px 8px;font-size:12px;font-weight:600;line-height:1.3;background:#f1f2f3;color:var(--ink);box-shadow:0 1px 0 rgba(17,20,23,.06),inset 0 0 0 1px rgba(17,20,23,.06);}
+.ev small{display:block;font-size:10.5px;font-weight:600;color:var(--ink-50);margin-bottom:2px}
+.ev.live{background:var(--green-50);box-shadow:inset 3px 0 0 var(--green),inset 0 0 0 1px #c3ebd1}
+.ev.live small{color:var(--green)}
+.ev.edit{background:#fdf3dc;box-shadow:inset 3px 0 0 var(--marker),inset 0 0 0 1px #f6e0a8}
+.ev.edit small{color:var(--amber)}
+.ev.plan{box-shadow:inset 3px 0 0 #c9ced3,inset 0 0 0 1px rgba(17,20,23,.06)}
+.ev.shoot{background:var(--blue-50);color:var(--cobalt);box-shadow:inset 3px 0 0 var(--cobalt)}
+.ev.shoot small{color:var(--cobalt)}
+.ev.span4{width:calc(400% + 36px)}
+@media (min-width:641px){.weeks{display:none}}
+@media (max-width:640px){.cal{display:none}}
+
+/* Comment stacks: label outside, screenshot as the top card of a pile */
+.stacks{gap:clamp(28px,4vw,48px);align-items:start}
+.stk-lab{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;margin-bottom:22px}
+.stk-lab p{font-size:17px;font-weight:600;color:var(--ink)}
+.stack{position:relative;isolation:isolate;margin:0 14px 22px}
+.stack::before,.stack::after{content:'';position:absolute;inset:0;border-radius:16px;background:#fff;border:1px solid var(--line);z-index:-1}
+.stack::before{transform:translate(10px,10px) rotate(1.6deg);box-shadow:var(--shadow-sm)}
+.stack::after{transform:translate(20px,20px) rotate(3.2deg);z-index:-2;opacity:.8}
+.stack img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 12px;box-shadow:var(--shadow-md)}
+.stk-col:last-child .stack::before{transform:translate(-10px,10px) rotate(-1.6deg)}
+.stk-col:last-child .stack::after{transform:translate(-20px,20px) rotate(-3.2deg)}
+.k-gap{background:#fff;border:1.5px dashed var(--red)}
+.ev.gap{background:#fff;color:var(--ink-70);font-weight:500;box-shadow:inset 0 0 0 1.5px var(--red-100);border:1px dashed var(--red)}
+.ev.gap small{color:var(--red)}
+.st.gapst{background:var(--red-50);color:var(--red)}
+.wk.is-gap{background:#fffafb}
+
+/* ===== Jatin page additions ===== */
+:root{--purple:#6b3fd4;--purple-50:#f2edfd}
+section.tight{padding-top:clamp(56px,7vw,96px)}
+.sub-head .part{margin-bottom:10px}
+
+/* Hero: two channels + road */
+.two-ch{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tc{border:1px solid var(--line-soft);border-radius:14px;padding:14px 16px;background:var(--paper)}
+.tc small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50)}
+.tc b{display:block;font-size:17px;margin-top:4px}
+.tc span{display:block;font-size:13px;color:var(--ink-70);line-height:1.4;margin-top:4px}
+.tc.new{background:var(--blue-50);border-color:#d3defb}.tc.new small{color:var(--cobalt)}
+.road{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;position:relative}
+.road::before{content:'';position:absolute;left:12px;right:12px;top:11px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--line),#6d8ef7 70%,var(--cobalt))}
+.road li{position:relative;padding:28px 10px 0 0}
+.road li::before{content:'';position:absolute;left:4px;top:4px;width:17px;height:17px;border-radius:50%;background:#fff;border:3px solid #6d8ef7}
+.road li.goal::before{background:var(--cobalt);border-color:var(--cobalt);box-shadow:0 0 0 5px var(--blue-50)}
+.road small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-50)}
+.road b{display:block;font-size:15px;line-height:1.3;margin-top:3px}
+.road li.goal b{color:var(--cobalt)}
+@media (max-width:760px){.two-ch{grid-template-columns:1fr}.road{grid-template-columns:1fr 1fr;row-gap:18px}.road::before{display:none}}
+
+/* Promise checklist */
+.promise{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:1000px;margin:0 auto}
+.pr{display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:inherit;background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r-md);padding:18px 18px 16px;transition:border-color .2s,transform .2s}
+.pr:hover{border-color:var(--green);transform:translateY(-1px)}
+.pr>i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);position:relative;margin-top:1px}
+.pr>i::after{content:'';position:absolute;left:9px;top:5px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.pr div{flex:1;min-width:0}
+.pr b{display:block;font-size:16px;line-height:1.35}
+.pr span{display:block;font-size:14px;color:var(--ink-70);line-height:1.5;margin-top:4px}
+.pr em{flex:none;font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--green-50);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.src a{color:var(--ink-50)}
+.tl.y{border-top:4px solid var(--marker)}.tl.y li::before{background:var(--yellow-50);color:var(--amber)}
+@media (max-width:760px){.promise{grid-template-columns:1fr}.pr{flex-wrap:wrap}.pr em{margin-left:40px}}
+
+/* Figures */
+.fig{background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r-lg);padding:clamp(10px,2vw,18px);margin:0}
+.fig img{display:block;width:100%;height:auto;border-radius:10px}
+.fig figcaption{font-size:13px;color:var(--ink-50);margin-top:10px;line-height:1.5;padding:0 4px}
+.meta-line{font-size:14px !important;color:var(--ink-50) !important}
+.comp-list{display:flex;flex-direction:column;gap:12px;margin-top:20px}
+.comp-list details.more{margin-top:0}
+.comp-list .vgrid{gap:22px 18px}
+.tbl-t{font-size:16px;font-weight:700;margin:28px 0 12px}
+
+/* Comparison tables */
+table.cmp th.hi{background:var(--blue-50);color:var(--cobalt)}
+table.cmp td.hi{background:#f7f9fe;color:var(--ink);font-weight:500}
+table.ans td:last-child{white-space:nowrap}
+table.ans a{color:var(--cobalt);font-weight:600;text-decoration:none}
+table.ans td:first-child{width:32%}
+
+/* Channel statement */
+.letter.statement{border-left:4px solid var(--red)}
+.letter.statement .letter-body p{font-size:18px;color:var(--ink)}
+.xy{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:900px;margin:22px auto 0}
+.xy span{background:var(--white);border:1px solid var(--line-soft);border-radius:999px;padding:9px 16px;font-size:14px;color:var(--ink-70)}
+.xy b{color:var(--ink);font-weight:600}
+
+/* Levers */
+.levers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.levers a.card{text-decoration:none;color:inherit;transition:transform .2s,border-color .2s;padding:22px 20px 24px}
+.levers a.card:hover{transform:translateY(-2px);border-color:var(--cobalt)}
+.levers .card h3{font-size:17px}.levers .card p{font-size:14px}
+@media (max-width:1000px){.levers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.levers{grid-template-columns:1fr}}
+
+/* Hook colour key */
+.hp{background:rgba(228,0,59,.09)}.hs{background:rgba(247,194,90,.28)}.hpr{background:rgba(27,138,74,.12)}
+.key{display:inline-block;border-radius:6px;padding:2px 10px;margin:0 3px;color:var(--ink-70);font-size:12px}
+
+/* Pillars */
+.pil{border-top:4px solid var(--line) !important}
+.pil.p-1{border-top-color:var(--cobalt) !important}.pil.p-1 .col-label{color:var(--cobalt)}
+.pil.p-2{border-top-color:var(--purple) !important}.pil.p-2 .col-label{color:var(--purple)}
+.pil.p-3{border-top-color:var(--green) !important}.pil.p-3 .col-label{color:var(--green)}
+.pil .pain{font-family:'Caveat',cursive;font-size:22px;line-height:1.25;color:var(--ink)}
+.pil .proof{color:var(--ink-70);font-weight:500}
+.pp1{background:var(--blue-50);color:var(--cobalt)}
+.pp2{background:var(--purple-50);color:var(--purple)}
+.pp3{background:var(--green-50);color:var(--green)}
+.pill.score{background:#14171b;color:#fff}
+.pill{background:#f2f3f4;color:var(--ink-70)}
+.pill.live{background:var(--green);color:#fff}
+
+/* Launch videos */
+.lv{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(20px,3vw,36px);background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r-lg);padding:clamp(16px,2.6vw,28px);margin-top:20px;align-items:start}
+.lv-media{position:sticky;top:96px;display:flex;flex-direction:column;gap:14px}
+.tslot{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#111417}
+.tslot>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.tph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(14px,2vw,22px);background:radial-gradient(120% 90% at 85% 20%,#2a3a6b 0%,#14192a 55%,#0d0f14 100%);color:#fff}
+.tph.p2{background:radial-gradient(120% 90% at 85% 20%,#4b2f8f 0%,#1d1533 55%,#0e0c14 100%)}
+.tph-l{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:rgba(255,255,255,.14);border:1px dashed rgba(255,255,255,.4);border-radius:999px;padding:4px 10px}
+.tph b{font-size:clamp(28px,4vw,46px);font-weight:800;letter-spacing:-.03em;line-height:.95;text-transform:uppercase}
+.tph small{font-size:12.5px;line-height:1.4;color:rgba(255,255,255,.72);margin-top:10px;max-width:90%}
+.refs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.refs>span{grid-column:1/-1;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-50)}
+.refs a{text-decoration:none;color:var(--ink-50);font-family:var(--yt)}
+.refs img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.refs em{display:block;font-style:normal;font-size:12px;margin-top:5px}
+.refs em b{color:var(--red)}
+.lv-body{display:flex;flex-direction:column;gap:14px;min-width:0}
+.lv-tags{display:flex;gap:6px;flex-wrap:wrap}
+.lv-tags .pill{font-size:12px;padding:4px 11px}
+.lv-body>h3{font-size:clamp(22px,2.6vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.15}
+.lv-vp{font-size:16px;color:var(--ink-70);line-height:1.55}
+.lv-stat{display:flex;gap:14px;align-items:center;background:var(--paper);border-radius:12px;padding:12px 14px}
+.lv-stat b{flex:none;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--green)}
+.lv-stat span{font-size:14px;color:var(--ink-70);line-height:1.45}
+.lv .hook{padding:20px 22px}
+.lv .hook blockquote{font-style:normal;color:var(--ink);font-size:16px}
+mark{background:rgba(247,194,90,.55);color:inherit;border-radius:4px;padding:0 3px;font-style:normal}
+details.more.mini{margin-top:0}
+details.more.mini>summary{padding:12px 16px;font-size:14px}
+ol.steps{display:flex;flex-direction:column;gap:6px;padding-left:24px}
+ol.steps li{font-weight:600;color:var(--ink)!important}
+.lv-link{align-self:flex-start;font-weight:600;font-size:15px;color:var(--cobalt);text-decoration:none}
+.lv-link:hover{text-decoration:underline}
+@media (max-width:860px){.lv{grid-template-columns:1fr}.lv-media{position:static}}
+
+/* Ideas */
+.idea-row.is-launch{border-color:var(--green);box-shadow:0 0 0 3px var(--green-50)}
+.idea-row.bonus{background:var(--paper)}
+.idea-row>b{font-size:11px}
+.exg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.exg img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line-soft)}
+.ideas-more h4{margin-top:18px}
+@media (max-width:640px){.exg{grid-template-columns:1fr 1fr}}
+
+/* Launch plan */
+a.card.lw{text-decoration:none;color:inherit}
+.wk .pill{justify-self:end}
+.big-t{font-size:46px !important;font-weight:800;letter-spacing:-.04em;line-height:1 !important;color:var(--green) !important}
+@media (max-width:960px){.hero h1{padding-bottom:0}}
+.fx.dn{display:flex;text-align:left;padding:14px 16px;font-size:inherit;color:inherit}
+@media (min-width:641px){.weeks{display:flex}}
+.pts{list-style:none;display:flex;flex-direction:column;gap:10px;margin-top:4px}
+.pts li{position:relative;padding-left:16px;font-size:15.5px;line-height:1.55;color:var(--ink-70)}
+.pts li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--cobalt);opacity:.6}
+.pts b{color:var(--ink);font-weight:600}
+/* Tighter rhythm */
+section{padding:clamp(44px,5.5vw,76px) 0}
+section+section{padding-top:clamp(28px,3.5vw,48px)}
+.sub-head{margin:clamp(52px,6vw,84px) auto 28px}
+.head{margin-bottom:clamp(32px,4vw,48px)}
+details.more{margin-top:28px}
+.callout{margin-top:36px}
+.kstats{max-width:900px;margin:0 auto;text-align:center}
+.stat strong .dash{display:inline;margin:0 .08em;letter-spacing:0;font-size:inherit;color:inherit}
+.vs{align-items:stretch}.vs .stat{display:flex;flex-direction:column;justify-content:center}.vs .vs-mid{align-self:center}
+
+/* Launch plan: list and calendar views */
+.lp-tabs{display:inline-flex;gap:4px;padding:4px;background:var(--paper);border:1px solid var(--line);border-radius:999px;margin:4px 0 20px}
+.lp-tabs button{font:600 14px var(--f);border:0;background:transparent;color:var(--ink-70);padding:8px 18px;border-radius:999px;cursor:pointer}
+.lp-tabs button[aria-selected="true"]{background:var(--white);color:var(--ink);box-shadow:var(--shadow-sm)}
+.lp-tabs button:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px}
+.lp-view[hidden]{display:none}
+.lp-list{list-style:none;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden}
+.lp-phase{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:12px 20px;background:var(--paper);border-bottom:1px solid var(--line-soft)}
+.lp-phase b{font-size:14px;font-weight:700;color:var(--ink)}
+.lp-phase span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-50)}
+.lp-row{display:grid;grid-template-columns:120px 1fr auto;gap:16px;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line-soft)}
+.lp-row:last-child{border-bottom:0}
+.lp-row time{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--ink-50)}
+.lp-row time b{display:block;font-family:var(--f);font-size:14px;letter-spacing:0;color:var(--ink)}
+.lp-row strong{font-size:15px;font-weight:600;line-height:1.35}
+.lp-row strong small{display:block;font-weight:400;font-size:13px;color:var(--ink-50);margin-top:2px}
+.lp-row.is-live{background:var(--green-50)}
+.lp-row .pill{justify-self:end}
+.lp-cal-wrap{overflow-x:auto;background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg)}
+table.lp-cal{min-width:760px;table-layout:fixed;font-size:12px}
+table.lp-cal th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50);font-weight:400;padding:10px 8px;text-align:left;background:var(--paper)}
+table.lp-cal thead th:first-child{width:104px}
+table.lp-cal tbody th{font-family:var(--f);font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:600;vertical-align:top}
+table.lp-cal td{vertical-align:top;padding:6px;border-top:1px solid var(--line-soft);border-left:1px solid var(--line-soft);height:56px}
+table.lp-cal tr.is-launch td,table.lp-cal tr.is-launch th{background:var(--green-50)}
+.ev{display:block;font-size:12px;line-height:1.3;border-radius:8px;padding:4px 7px;margin-bottom:4px;background:var(--paper);color:var(--ink-70)}
+table.lp-cal td.span .ev{display:inline-block;margin-right:4px}
+.ev.up{font-weight:700}
+.ev.up.p1{background:var(--red-50);color:var(--red-dark)}
+.ev.up.p2{background:var(--purple-50);color:var(--purple)}
+.ev.up.p3{background:var(--green-50);color:var(--green)}
+.ev.you{background:var(--yellow-50);color:var(--amber)}
+.ev.us{background:var(--paper);color:var(--ink-70);border:1px dashed var(--line)}
+.ev.rev{background:var(--blue-50);color:var(--cobalt)}
+.lp-legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lp-legend .ev{display:inline-block;margin:0}
+.lp-after{margin-top:14px;font-size:15px;color:var(--ink-70);line-height:1.6}
+.lp-target{margin-top:24px}
+.lp-target .big-t{font-size:28px;font-weight:800;color:var(--green);margin-right:6px}
+@media (max-width:640px){.lp-row{grid-template-columns:1fr auto;gap:6px 12px;padding:14px 16px}.lp-row time{grid-column:1/-1;display:flex;gap:8px;align-items:baseline}.lp-row time b{display:inline}.lp-phase{padding:12px 16px}}
+/* SPACING: stacked blocks need air (context layer, section 11) */
+.fig + :is(.g2,.g3,.g4,.fig,.tbl-wrap,.note-box), :is(.g2,.g3,.g4) + :is(.g2,.g3,.g4,.fig,.tbl-wrap,.note-box), .tbl-wrap + :is(.g2,.g3,.g4,.fig,.note-box), .note-box + :is(.g2,.g3,.g4,.fig){margin-top:24px}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-in">
+  <a class="who" href="#top"><img src="assets/av-ari.jpg" alt=""><span><b>Ari Taublieb</b><small>Channel Review</small></span></a>
+  <div class="links">
+    <a href="#scorecard">Scorecard</a><a href="#reach">Reach</a><a href="#thumbs">Thumbnails</a><a href="#audience">Audience</a><a href="#comments">Comments</a><a href="#leads">Leads</a><a href="#next">What's Next</a>
+  </div>
+  <a class="btn" href="#scorecard" style="background:var(--cobalt)">See the videos</a>
+</div></nav>
+
+<header class="hero wrap" id="top">
+  <span class="chip tag"><svg class="tag-yt" viewBox="0 0 28 20" aria-hidden="true"><path d="M27.4 3.1A3.5 3.5 0 0 0 25 .6C22.8 0 14 0 14 0S5.2 0 3 .6A3.5 3.5 0 0 0 .6 3.1C0 5.3 0 10 0 10s0 4.7.6 6.9A3.5 3.5 0 0 0 3 19.4c2.2.6 11 .6 11 .6s8.8 0 11-.6a3.5 3.5 0 0 0 2.4-2.5c.6-2.2.6-6.9.6-6.9s0-4.7-.6-6.9Z" fill="#ff0033"/><path d="M11.2 14.3 18.5 10l-7.3-4.3v8.6Z" fill="#fff"/></svg>Prepared for Ari Taublieb · 22 Dec 2026</span>
+  <h1>Ari Taublieb's Channel, Before and After Talking Heads <span class="note">Channel Review</span></h1>
+  <p class="sub">The 67 days since we started (15 Oct) against the 67 days before. <br>Views, reach, who's watching, <b>what viewers say</b> and <b>where the leads come from</b>.</p>
+  <div class="work"><span class="work-t">The work behind this review</span><div class="work-g"><div><b data-n="46">46</b><span>long-form videos compared: your team's 39 before we started, and our 7</span></div><div><b data-n="134">134</b><span>days of YouTube Analytics and Studio data</span></div><div><b data-n="3166">3,166</b><span>viewer comments read and sorted</span></div><div><b data-n="10">10</b><span>weeks of Root's lead reports, plus link clicks on every video we made</span></div></div></div>
+
+  <div class="prog">
+    <div class="prog-top">
+      <div class="counter"><img src="assets/av-ari.jpg" alt=""><div><small>@earlyretirementari · subscribers today</small><strong>91.7K</strong></div></div>
+    </div>
+  </div>
+
+  <div class="letter has-photo" id="note">
+    <img class="letter-photo" src="assets/gio.jpg" alt="Gio Vescovi">
+    <div class="letter-main">
+    <div class="letter-who">
+      <div><b>Gio Vescovi</b><small>YouTube Strategist, Talking Heads Media</small></div>
+    </div>
+    <div class="letter-body">
+      <p>Hey Ari,</p>
+      <p>We changed a lot at once: one longer video a week instead of four or five, new ideas, new packaging. This is the look back on what that did, using the same number of days on each side.</p>
+      <p>The short version: <b>your videos now average 4.7x the engaged views of your team's at the same age</b>, the channel holds the same watch time on a quarter of the uploads, and YouTube now brings in more people who have never seen you. Leads from YouTube went up too.</p>
+      <p>Here's to the next three months!</p>
+      <p class="sign">Gio</p>
+    </div>
+    </div>
+  </div>
+</header>
+
+<section id="promised" class="tight"><div class="wrap">
+  <div class="head">
+    <span class="chip g mono">What we'll cover</span>
+    <h2>Before and after. <span class="red">Here's what changed.</span></h2>
+    <p>The questions we set out to answer, and where we landed.</p>
+  </div>
+  <div id="answers">
+<div style="text-align:center"><div class="lp-tabs" role="tablist" aria-label="Before and after" style="flex-wrap:wrap;justify-content:center"><button type="button" role="tab" id="lp-t-0" aria-controls="lp-p-0" aria-selected="true">Videos</button><button type="button" role="tab" id="lp-t-1" aria-controls="lp-p-1" aria-selected="false" tabindex="-1">Channel</button><button type="button" role="tab" id="lp-t-2" aria-controls="lp-p-2" aria-selected="false" tabindex="-1">Reach</button><button type="button" role="tab" id="lp-t-3" aria-controls="lp-p-3" aria-selected="false" tabindex="-1">Audience</button><button type="button" role="tab" id="lp-t-4" aria-controls="lp-p-4" aria-selected="false" tabindex="-1">Comments</button><button type="button" role="tab" id="lp-t-5" aria-controls="lp-p-5" aria-selected="false" tabindex="-1">Leads</button></div></div>
+<div class="lp-view g2" id="lp-p-0" role="tabpanel" aria-labelledby="lp-t-0" style="align-items:stretch"><a class="card" href="#scorecard" style="text-decoration:none;color:inherit"><span class="ic">🎬</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 1 · Videos</span><h3>How are the videos doing?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">8.8K</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">41.6K</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">average engaged views per video to date</span><p><b>4.7x</b> your team’s videos at the same age. Without the big hit, <i>Once You Learn This</i>, still <b>3.0x</b>.</p><span class="proof" style="color:var(--cobalt)">See Part 1 →</span></a><div class="chart"><div class="chart-t"><b>Average engaged views per video, same age</b><div class="legend"><span><i style="background:#d5dae3"></i>Your team's videos</span><span><i style="background:var(--cobalt)"></i>Our videos</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:21.1%"><em>8.8K</em><i style="height:21.1%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>42K</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>Engaged views per video</span></div></div></div>
+<div class="lp-view g2" id="lp-p-1" role="tabpanel" aria-labelledby="lp-t-1" style="align-items:stretch" hidden><a class="card" href="#scorecard" style="text-decoration:none;color:inherit"><span class="ic">📈</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 1 · Channel</span><h3>What about the channel as a whole?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">39</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">7</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">videos published, same watch time</span><p>Watch time held (49.8K to 50.9K hours) and net subscribers rose <b>9%</b>.</p><span class="proof" style="color:var(--cobalt)">See Part 1 →</span></a><div class="chart"><div class="chart-t"><b>Long-form watch hours, 67 days each</b><div class="legend"><span><i style="background:#d5dae3"></i>Before</span><span><i style="background:var(--cobalt)"></i>Since 15 Oct</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:98.0%"><em>50K</em><i style="height:98.0%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>51K</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>Watch hours</span></div></div></div>
+<div class="lp-view g2" id="lp-p-2" role="tabpanel" aria-labelledby="lp-t-2" style="align-items:stretch" hidden><a class="card" href="#reach" style="text-decoration:none;color:inherit"><span class="ic">🧭</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 2 · Reach</span><h3>Is YouTube reaching new people?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">88.8K</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">103.2K</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">new viewers on long-form</span><p><b>+16%</b> new viewers, and each of our videos gets <b>4.2x</b> the impressions.</p><span class="proof" style="color:var(--cobalt)">See Part 2 →</span></a><div class="chart"><div class="chart-t"><b>Long-form viewers, 67 days each</b><div class="legend"><span><i style="background:#d5dae3"></i>Before</span><span><i style="background:var(--cobalt)"></i>Since 15 Oct</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:57.0%"><em>89K</em><i style="height:57.0%;background:#d5dae3"></i></div><div class="bar c" style="--h:66.2%"><em>103K</em><i style="height:66.2%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:99.5%"><em>155K</em><i style="height:99.5%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>156K</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>New viewers</span><span>Returning viewers</span></div></div></div>
+<div class="lp-view g2" id="lp-p-3" role="tabpanel" aria-labelledby="lp-t-3" style="align-items:stretch" hidden><a class="card" href="#audience" style="text-decoration:none;color:inherit"><span class="ic">👥</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 4 · Audience</span><h3>Has the audience changed?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">5 min</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">8 min</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">watched per view, typical video</span><p>Watching longer, and twice as many subscribe: <b>3.1</b> new subscribers per 1,000 views, against 1.4.</p><span class="proof" style="color:var(--cobalt)">See Part 4 →</span></a><div class="chart"><div class="chart-t"><b>Typical video</b><div class="legend"><span><i style="background:#d5dae3"></i>Your team's videos</span><span><i style="background:var(--cobalt)"></i>Our videos</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:59.9%"><em>4.8</em><i style="height:59.9%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>7.9</em><i style="height:100.0%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:17.6%"><em>1.4</em><i style="height:17.6%;background:#d5dae3"></i></div><div class="bar c" style="--h:38.7%"><em>3.1</em><i style="height:38.7%"></i></div></div></div><div class="xl"><span>Minutes watched per view</span><span>New subs per 1,000 views</span></div></div></div>
+<div class="lp-view g2" id="lp-p-4" role="tabpanel" aria-labelledby="lp-t-4" style="align-items:stretch" hidden><a class="card" href="#comments" style="text-decoration:none;color:inherit"><span class="ic">💬</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 5 · Comments</span><h3>What are viewers saying?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">13</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">48</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">real comments, typical video</span><p>More, and more personal: <b>38%</b> share their own numbers or situation, up from 26%.</p><span class="proof" style="color:var(--cobalt)">See Part 5 →</span></a><div class="chart"><div class="chart-t"><b>Typical video</b><div class="legend"><span><i style="background:#d5dae3"></i>Your team's videos</span><span><i style="background:var(--cobalt)"></i>Our videos</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:27.1%"><em>13</em><i style="height:27.1%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>48</em><i style="height:100.0%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:53.2%"><em>26</em><i style="height:53.2%;background:#d5dae3"></i></div><div class="bar c" style="--h:79.7%"><em>38</em><i style="height:79.7%"></i></div></div></div><div class="xl"><span>Real comments per video</span><span>% sharing their own situation</span></div></div></div>
+<div class="lp-view g2" id="lp-p-5" role="tabpanel" aria-labelledby="lp-t-5" style="align-items:stretch" hidden><a class="card" href="#leads" style="text-decoration:none;color:inherit"><span class="ic">📞</span><span class="col-label" style="color:var(--cobalt);margin-bottom:0">Part 6 · Leads</span><h3>Is it bringing leads?</h3><div style="display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:6px 0 2px"><span style="font-size:22px;font-weight:700;color:var(--ink-50);letter-spacing:-.02em">6%</span><span style="font-family:Caveat,cursive;font-size:26px;color:var(--ink-30)">to</span><strong style="font-size:clamp(32px,3.6vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--green)">23%</strong></div><span style="font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-50)">of qualified leads from YouTube</span><p><b>24 of the 35</b> leads Root traced to a specific video came from our 7 videos.</p><span class="proof" style="color:var(--cobalt)">See Part 6 →</span></a><div class="chart"><div class="chart-t"><b>Share of qualified leads from YouTube</b><div class="legend"><span><i style="background:#d5dae3"></i>12 Oct to 1 Nov</span><span><i style="background:var(--cobalt)"></i>2 Nov to 20 Dec</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:25.1%"><em>6%</em><i style="height:25.1%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>23%</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>Share of leads</span></div></div></div>
+  </div>
+
+  <div class="sub-head">
+    <h3>The whole review in one minute</h3>
+    <p>If you read nothing else, read this.</p>
+  </div>
+  <div class="tldr" style="margin-top:0">
+    <div class="tl g"><h3>What went up</h3><ol>
+      <li><b>4.7x the engaged views</b> per video, compared at the same age.</li>
+      <li><b>+16% new viewers</b> and +9% net subscribers, on far fewer uploads.</li>
+      <li><b>Two thumbnail wins</b> on older videos: +35% and +21% watch-time share.</li>
+      <li><b>YouTube leads:</b> from 6% to 23% of all qualified leads.</li>
+    </ol></div>
+    <div class="tl b"><h3>What we learned</h3><ol>
+      <li><b>One bigger video a week holds the channel:</b> same watch time, fewer videos.</li>
+      <li><b>Big ideas bring reach, specific plans bring leads:</b> <i>If You're 55, This Is The Plan I'd Use To Retire By 60</i> had our smallest week but the most clicks per view.</li>
+      <li><b>Viewers talk about their own lives now:</b> their age, their number, their job.</li>
+    </ol></div>
+    <div class="tl r"><h3>What to watch</h3><ol>
+      <li><b>December is quiet:</b> engaged views dipped in the last four weeks, as they usually do before the holidays.</li>
+      <li><b>Healthcare questions are rising:</b> 57 people raised it on our 7 videos, against 35 on your team's 39.</li>
+    </ol></div>
+  </div>
+</div></section>
+
+<section id="scorecard"><div class="wrap">
+  <div class="head">
+    <span class="chip k mono">Part 1 · The Scorecard</span>
+    <h2>Your videos average <span class="red">4.7x the engaged views</span></h2>
+    <p>Our 6 videos with at least a week out, against the 39 the team published in the 67 days before we started, each compared at the same age. <i>5 Signs</i> (19 Dec) is left out: it's 2 days old.</p>
+  </div>
+  <div class="vs">
+    <div class="stat lose"><strong>8.8K</strong><span>average engaged views of your team's videos, at the same ages as ours (9 to 44 days)</span></div>
+    <div class="vs-mid">vs</div>
+    <div class="stat win"><strong>41.6K</strong><span>average engaged views to date, our 6 videos</span></div>
+  </div>
+  <div class="g2" style="margin-top:24px">
+    <div class="card t-blue"><span class="col-label">Without the big hit</span><h3>Still 3.0x</h3><p>Leave out <i>Once You Learn This</i> (118.8K) and our other 5 videos average 26.2K.</p></div>
+    <div class="card t-blue"><span class="col-label">Even against their full lifetime</span><h3>9.6K per video</h3><p>Your team's videos from 9 Aug to 14 Oct have had 67 to 134 days. They average 9.6K engaged views to date, below our 41.6K at 9 to 44 days.</p></div>
+  </div>
+  <div class="g3" style="margin-top:24px">
+    <div class="stat"><strong class="green">50.9K</strong><span>hours of long-form watch time since 15 Oct, against 49.8K before, with far fewer uploads: our 7 plus your team's last 13 (to 6 Nov), against 39</span></div>
+    <div class="stat"><strong class="green">2,595</strong><span>net new subscribers since 15 Oct, against 2,387 before (+9%)</span></div>
+    <div class="stat"><strong class="green">3.1</strong><span>subscribers per 1,000 engaged views on our videos, against 1.4 before</span></div>
+  </div>
+
+  <div class="sub-head">
+    <h3>Every video, in the order it went out</h3>
+    <p>Engaged views in each video's first 7 days. <b>Blue</b> = the videos we made. Grey = Ari's team's videos (to 6 Nov).</p>
+  </div>
+  <div class="chart">
+    <div class="chart-t"><b>First 7 days, engaged views</b>
+      <div class="legend"><span><i style="background:var(--cobalt)"></i>Talking Heads videos</span><span><i style="background:#d5dae3"></i>Before</span></div>
+    </div>
+    <div class="bars many">
+            <div class="bar" style="--h:19.2%" title="Retire Today If You Answer &quot;YES&quot; To All 5 Questions (9 Aug): 12.1K"><i style="height:19.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:22.4%" title="After Pre-Retirees Realize This, They STOP Saving And Finally Retire (11 Aug): 14.1K"><i style="height:22.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:17.8%" title="We are 62 With $3M. How Much Can We Spend In Retirement? (12 Aug): 11.3K"><i style="height:17.8%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:5.4%" title="Huge Unrealized Gains? Here’s How To Diversify Without Getting Crushed In Taxes (15 Aug): 3.4K"><i style="height:5.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.1%" title="5 Questions To Ask Yourself 5 Years Before Retirement  (16 Aug): 3.8K"><i style="height:6.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.0%" title="Ari Taublieb Responds To Your Questions (18 Aug): 3.8K"><i style="height:6.0%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:20.7%" title="Why $2.5M Is Enough To Retire Today If You Want To Spend Like This (20 Aug): 13.1K"><i style="height:20.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:17.1%" title="If Your Retirement Graph Looks Like This, Retire TODAY (No More Excuses) (22 Aug): 10.8K"><i style="height:17.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:9.7%" title="How Much Can I Spend In Retirement? (23 Aug): 6.1K"><i style="height:9.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:5.1%" title="5 Tax-Friendly Retirement States Nobody Told You About (25 Aug): 3.2K"><i style="height:5.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:9.7%" title="Why Smart Retirees Are Ditching Bonds As They Age (27 Aug): 6.2K"><i style="height:9.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.9%" title="Before You Retire in Florida, Watch This (Shocking Math)  (29 Aug): 3.1K"><i style="height:4.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:31.4%" title="Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)  (30 Aug): 19.8K"><i style="height:31.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:13.7%" title="STOP! If You’re About To Do Roth Conversions, Know This First (Complete Guide) (1 Sep): 8.6K"><i style="height:13.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:22.5%" title="The Truth Retiring With $2M vs. $3M - Why It&#x27;s Not Worth Waiting (3 Sep): 14.2K"><i style="height:22.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:7.7%" title="It’s Time To Retire If You Answer &quot;Yes&quot; to All 6 Questions (5 Sep): 4.9K"><i style="height:7.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:2.7%" title="7 Questions You Need To Ask Before Hiring A Financial Advisor (6 Sep): 1.7K"><i style="height:2.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:12.2%" title="Why $1.2M Is Enough to Retire If You Want To Spend Like This (8 Sep): 7.7K"><i style="height:12.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:16.9%" title="What $500k, $1M and $2M Will Pay You In Retirement (10 Sep): 10.7K"><i style="height:16.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:3.5%" title="4 Best States To Retire In For Tax Purposes (2026 Updated) (12 Sep): 2.2K"><i style="height:3.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:9.8%" title="9 Unsexy Money Lessons Retirees Wish They Knew Earlier (13 Sep): 6.2K"><i style="height:9.8%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:10.6%" title="CFP® Reveals Shocking Truth - Here’s How Much You Need To Retire  (15 Sep): 6.7K"><i style="height:10.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:3.4%" title="Why You Need To Fire Your Financial Advisor (CFP® Reveals Shocking Truth)  (17 Sep): 2.1K"><i style="height:3.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:5.4%" title="7 Brutally Honest Truths Retirees Wish They Knew Sooner (19 Sep): 3.4K"><i style="height:5.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:9.4%" title="Average 401(k) Balance By Age In 2026 - Are You On Track To Retire? (20 Sep): 5.9K"><i style="height:9.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.1%" title="Why Smart Retirees Don&#x27;t Delay Collecting Their Pension (22 Sep): 2.6K"><i style="height:4.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:9.5%" title="If You&#x27;re Over 59.5 With A 401(k) or Retired, Watch This (24 Sep): 6.0K"><i style="height:9.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.8%" title="If You Only Watch One Retirement Video, Make It This (Special Workshop Announcement) (25 Sep): 3.0K"><i style="height:4.8%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:1.0%" title="Watch This If You Work At OpenAI (Stay A Millionaire) (26 Sep): 657"><i style="height:1.0%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:21.2%" title="Here&#x27;s Exactly What Retirement Looks Like With $2M+ (27 Sep): 13.4K"><i style="height:21.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.1%" title="Burnt Out? Steal My 7-Step Checklist To Retire At 55  (29 Sep): 3.8K"><i style="height:6.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:19.1%" title="Why Wealthy Retirees Are Ditching Roth Conversions  (30 Sep): 12.0K"><i style="height:19.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:30.2%" title="Do This With Your 401(k) The Day You Turn 59.5 (3 Oct): 19.1K"><i style="height:30.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:7.1%" title="Why Retirees With $1M+ Stopped Doing Roth Conversions  (4 Oct): 4.5K"><i style="height:7.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:8.5%" title="Why Nobody Talks About This When Interviewing A Financial Advisor  (6 Oct): 5.3K"><i style="height:8.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.5%" title="8 Truths Retirees Wish They Knew Before They Retired (8 Oct): 2.8K"><i style="height:4.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.3%" title="Burnt Out With $1.2M+ In Your 401(k)? Stop Delaying Retirement  (10 Oct): 4.0K"><i style="height:6.3%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:7.4%" title="Why Smart Retirees Don’t Just Convert To Roth (Do THIS Instead)  (11 Oct): 4.7K"><i style="height:7.4%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:49.6%" title="I Tested Retiring With $1.5M - Here&#x27;s What Happened (13 Oct): 31.3K"><i style="height:49.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.9%" title="I&#x27;m Single, 53, Burnt Out, With $800k. When Can I Quit? (15 Oct): 4.4K"><i style="height:6.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:20.2%" title="My Honest Advice To Anyone Retiring With $1.5M (17 Oct): 12.7K"><i style="height:20.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:25.1%" title="How Much Do I Need To Spend $10k/mo. forever? (18 Oct): 15.9K"><i style="height:25.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:3.3%" title="Retire Today If You Answer “YES” To All 10 Questions (20 Oct): 2.1K"><i style="height:3.3%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.5%" title="Why Smart Retirees Do NOT Wait For $3M To Retire (Shocking Truth) (21 Oct): 4.1K"><i style="height:6.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:13.7%" title="If You Only Watch One Retirement Video, Watch This (22 Oct): 8.7K"><i style="height:13.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:22.1%" title="$2.2M vs. $1.5M: Here&#x27;s The Shocking Difference In Retirement  (24 Oct): 13.9K"><i style="height:22.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.6%" title="You Don&#x27;t Need More Money To Retire, You Need This (25 Oct): 2.9K"><i style="height:4.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:6.9%" title="Why $1M+ Is Enough To Retire Today If You Spend Like This  (27 Oct): 4.3K"><i style="height:6.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:5.6%" title="Do Not Retire If Your Graph Looks Like This (6 Warning Signs) (29 Oct): 3.6K"><i style="height:5.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:4.2%" title="If You&#x27;re 50+, This Is The Exact Plan To Retire By 55 (31 Oct): 2.6K"><i style="height:4.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:7.6%" title="Retire TODAY If You Answer YES To All 7 Questions ($1M+ Needed) (1 Nov): 4.8K"><i style="height:7.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:13.6%" title="How The Wealthy Actually Make $1.5M Turn Into $100k+/year Retirement Income (3 Nov): 8.6K"><i style="height:13.6%;background:#d5dae3"></i></div>
+      <div class="bar c k" style="--h:100.0%" title="Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple (7 Nov): 63.2K"><em>63K</em><i style="height:100.0%"></i></div>
+      <div class="bar c k" style="--h:42.0%" title="I&#x27;m (Politely) Begging You To Retire Before It’s Too Late… (14 Nov): 26.5K"><em>27K</em><i style="height:42.0%"></i></div>
+      <div class="bar c k" style="--h:36.7%" title="How Many Retirees Actually Have $2 Million? (It’s Not What You Think) (21 Nov): 23.2K"><em>23K</em><i style="height:36.7%"></i></div>
+      <div class="bar c k" style="--h:11.9%" title="If You’re 55, This Is The Plan I’d Use To Retire By 60 (28 Nov): 7.5K"><em>7.5K</em><i style="height:11.9%"></i></div>
+      <div class="bar c k" style="--h:28.0%" title="You’ve Been Lied To About Retirement Healthcare (5 Dec): 17.7K"><em>18K</em><i style="height:28.0%"></i></div>
+      <div class="bar c k" style="--h:58.5%" title="Once Wealthy Retirees See This, They Stop Worrying About Investing (12 Dec): 37.0K"><em>37K</em><i style="height:58.5%"></i></div>
+    </div>
+    <div class="xl"><span>Aug</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Sep</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Oct</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Nov</span><span></span><span></span><span></span><span></span><span></span><span>Dec</span><span></span></div>
+  </div>
+  <p class="src">5 Signs You're Financially Ahead of Most Retirees (19 Dec) doesn't have 7 days yet and isn't on the chart.</p>
+
+  <div class="sub-head">
+    <span class="part">Our 7 videos</span>
+    <h3>Ranked by engaged views to date</h3>
+    <p>Each badge compares the video with your team's videos at the same age. Green = 2x or more.</p>
+  </div>
+  <div class="vgrid">
+<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">#1 · 12.8x your team’s at the same age</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · 118.8K engaged views in 44 days</small></a>
+<a class="v" href="https://youtu.be/2LzRvluttk8" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/2LzRvluttk8.jpg" alt="" loading="lazy"></div><span class="badge g">#2 · 4.7x your team’s at the same age</span><b>Once Wealthy Retirees See This, They Stop Worrying About Investing</b><small>12 Dec · 37.6K engaged views in 9 days</small></a>
+<a class="v" href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/FKaFpx6Alkw.jpg" alt="" loading="lazy"></div><span class="badge g">#3 · 4.0x your team’s at the same age</span><b>I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</b><small>14 Nov · 36.8K engaged views in 37 days</small></a>
+<a class="v" href="https://youtu.be/flyRNJqP_Xs" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/flyRNJqP_Xs.jpg" alt="" loading="lazy"></div><span class="badge g">#4 · 3.2x your team’s at the same age</span><b>How Many Retirees Actually Have $2 Million? (It’s Not What You Think)</b><small>21 Nov · 28.8K engaged views in 30 days</small></a>
+<a class="v" href="https://youtu.be/ElFadzN04WI" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/ElFadzN04WI.jpg" alt="" loading="lazy"></div><span class="badge g">#5 · 2.1x your team’s at the same age</span><b>You’ve Been Lied To About Retirement Healthcare</b><small>5 Dec · 18.4K engaged views in 16 days</small></a>
+<a class="v" href="https://youtu.be/PpwlMBVzHoU" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/PpwlMBVzHoU.jpg" alt="" loading="lazy"></div><span class="badge ">#6 · 1.1x your team’s at the same age</span><b>If You’re 55, This Is The Plan I’d Use To Retire By 60</b><small>28 Nov · 9.3K engaged views in 23 days</small></a>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">The whole channel, week by week</span>
+    <h3>Same watch time, a quarter of the uploads</h3>
+    <p>Long-form watch hours per week, all videos old and new. From 9 Aug to 14 Oct the channel averaged <b>5.2K hours a week</b> on 4 to 6 uploads. Since 7 Nov it averages <b>5.8K</b> on one.</p>
+  </div>
+  <div class="chart">
+    <div class="chart-t"><b>Watch hours per week, long-form</b>
+      <div class="legend"><span><i style="background:var(--cobalt)"></i>Weeks with Talking Heads videos</span><span><i style="background:#d5dae3"></i>Earlier weeks</span></div>
+    </div>
+    <div class="bars many">
+            <div class="bar" style="--h:74.9%" title="Week of 22 Jun"><em>5.7K</em><i style="height:74.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:82.1%" title="Week of 29 Jun"><em>6.2K</em><i style="height:82.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:98.5%" title="Week of 6 Jul"><em>7.5K</em><i style="height:98.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:99.2%" title="Week of 13 Jul"><em>7.5K</em><i style="height:99.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:81.9%" title="Week of 20 Jul"><em>6.2K</em><i style="height:81.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:74.9%" title="Week of 27 Jul"><em>5.7K</em><i style="height:74.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:85.5%" title="Week of 3 Aug"><em>6.5K</em><i style="height:85.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:90.2%" title="Week of 10 Aug"><em>6.8K</em><i style="height:90.2%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:82.6%" title="Week of 17 Aug"><em>6.2K</em><i style="height:82.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:64.7%" title="Week of 24 Aug"><em>4.9K</em><i style="height:64.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:86.8%" title="Week of 31 Aug"><em>6.6K</em><i style="height:86.8%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:66.9%" title="Week of 7 Sep"><em>5.1K</em><i style="height:66.9%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:50.1%" title="Week of 14 Sep"><em>3.8K</em><i style="height:50.1%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:51.6%" title="Week of 21 Sep"><em>3.9K</em><i style="height:51.6%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:59.3%" title="Week of 28 Sep"><em>4.5K</em><i style="height:59.3%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:57.5%" title="Week of 5 Oct"><em>4.3K</em><i style="height:57.5%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:78.3%" title="Week of 12 Oct"><em>5.9K</em><i style="height:78.3%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:63.8%" title="Week of 19 Oct"><em>4.8K</em><i style="height:63.8%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:44.7%" title="Week of 26 Oct"><em>3.4K</em><i style="height:44.7%;background:#d5dae3"></i></div>
+      <div class="bar" style="--h:59.3%" title="Week of 2 Nov"><em>4.5K</em><i style="height:59.3%;background:#d5dae3"></i></div>
+      <div class="bar c k" style="--h:100.0%" title="Week of 9 Nov"><em>7.6K</em><i style="height:100.0%"></i></div>
+      <div class="bar c k" style="--h:90.0%" title="Week of 16 Nov"><em>6.8K</em><i style="height:90.0%"></i></div>
+      <div class="bar c k" style="--h:58.0%" title="Week of 23 Nov"><em>4.4K</em><i style="height:58.0%"></i></div>
+      <div class="bar c k" style="--h:62.3%" title="Week of 30 Nov"><em>4.7K</em><i style="height:62.3%"></i></div>
+      <div class="bar c k" style="--h:82.7%" title="Week of 7 Dec"><em>6.3K</em><i style="height:82.7%"></i></div>
+      <div class="bar c k" style="--h:65.7%" title="Week of 14 Dec"><em>5.0K</em><i style="height:65.7%"></i></div>
+    </div>
+    <div class="xl"><span>Jun</span><span></span><span>Jul</span><span></span><span></span><span></span><span>Aug</span><span></span><span></span><span></span><span></span><span>Sep</span><span></span><span></span><span></span><span>Oct</span><span></span><span></span><span></span><span>Nov</span><span></span><span></span><span></span><span></span><span>Dec</span><span></span></div>
+  </div>
+  <p class="src">The last four weeks run into Thanksgiving and the holidays, when retirement viewing usually drops.</p>
+</div></section>
+
+<section id="reach"><div class="wrap">
+  <div class="head">
+    <span class="chip g mono">Part 2 · Reach</span>
+    <h2>YouTube shows each video to <span class="red">4.2x more people</span></h2>
+    <p>Where the views come from, and who they come from. Long-form only.</p>
+  </div>
+  <div class="vs">
+    <div class="stat lose"><strong>114K</strong><span>thumbnail impressions per video, your team's 39 videos (9 Aug to 14 Oct)</span></div>
+    <div class="vs-mid">vs</div>
+    <div class="stat win"><strong>483K</strong><span>thumbnail impressions per video, our 6 videos (7 Nov to 20 Dec)</span></div>
+  </div>
+  <div style="margin-top:24px"><div class="chart"><div class="chart-t"><b>Thumbnail impressions per video, inside its own period</b><div class="legend"><span><i style="background:var(--cobalt)"></i>Our videos</span><span><i style="background:#d5dae3"></i>Your team's videos, 9 Aug to 14 Oct</span></div></div><div class="bars many"><div class="bar" style="--h:19.1%" title="Retire Today If You Answer &quot;YES&quot; To All 5 Questions (9 Aug): 238K"><i style="height:19.1%;background:#d5dae3"></i></div><div class="bar" style="--h:15.8%" title="After Pre-Retirees Realize This, They STOP Saving And Finally Retire (11 Aug): 197K"><i style="height:15.8%;background:#d5dae3"></i></div><div class="bar" style="--h:14.5%" title="We are 62 With $3M. How Much Can We Spend In Retirement? (12 Aug): 181K"><i style="height:14.5%;background:#d5dae3"></i></div><div class="bar" style="--h:5.0%" title="Huge Unrealized Gains? Here’s How To Diversify Without Getting Crushed In Taxes (15 Aug): 63K"><i style="height:5.0%;background:#d5dae3"></i></div><div class="bar" style="--h:5.0%" title="5 Questions To Ask Yourself 5 Years Before Retirement  (16 Aug): 62K"><i style="height:5.0%;background:#d5dae3"></i></div><div class="bar" style="--h:4.9%" title="Ari Taublieb Responds To Your Questions (18 Aug): 61K"><i style="height:4.9%;background:#d5dae3"></i></div><div class="bar" style="--h:13.1%" title="Why $2.5M Is Enough To Retire Today If You Want To Spend Like This (20 Aug): 164K"><i style="height:13.1%;background:#d5dae3"></i></div><div class="bar" style="--h:12.6%" title="If Your Retirement Graph Looks Like This, Retire TODAY (No More Excuses) (22 Aug): 157K"><i style="height:12.6%;background:#d5dae3"></i></div><div class="bar" style="--h:8.0%" title="How Much Can I Spend In Retirement? (23 Aug): 99K"><i style="height:8.0%;background:#d5dae3"></i></div><div class="bar" style="--h:4.9%" title="5 Tax-Friendly Retirement States Nobody Told You About (25 Aug): 61K"><i style="height:4.9%;background:#d5dae3"></i></div><div class="bar" style="--h:9.5%" title="Why Smart Retirees Are Ditching Bonds As They Age (27 Aug): 119K"><i style="height:9.5%;background:#d5dae3"></i></div><div class="bar" style="--h:4.7%" title="Before You Retire in Florida, Watch This (Shocking Math)  (29 Aug): 59K"><i style="height:4.7%;background:#d5dae3"></i></div><div class="bar" style="--h:33.2%" title="Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)  (30 Aug): 415K"><i style="height:33.2%;background:#d5dae3"></i></div><div class="bar" style="--h:12.8%" title="STOP! If You’re About To Do Roth Conversions, Know This First (Complete Guide) (1 Sep): 160K"><i style="height:12.8%;background:#d5dae3"></i></div><div class="bar" style="--h:16.3%" title="The Truth Retiring With $2M vs. $3M - Why It&#x27;s Not Worth Waiting (3 Sep): 203K"><i style="height:16.3%;background:#d5dae3"></i></div><div class="bar" style="--h:6.0%" title="It’s Time To Retire If You Answer &quot;Yes&quot; to All 6 Questions (5 Sep): 75K"><i style="height:6.0%;background:#d5dae3"></i></div><div class="bar" style="--h:3.0%" title="7 Questions You Need To Ask Before Hiring A Financial Advisor (6 Sep): 37K"><i style="height:3.0%;background:#d5dae3"></i></div><div class="bar" style="--h:8.9%" title="Why $1.2M Is Enough to Retire If You Want To Spend Like This (8 Sep): 111K"><i style="height:8.9%;background:#d5dae3"></i></div><div class="bar" style="--h:13.0%" title="What $500k, $1M and $2M Will Pay You In Retirement (10 Sep): 162K"><i style="height:13.0%;background:#d5dae3"></i></div><div class="bar" style="--h:3.6%" title="4 Best States To Retire In For Tax Purposes (2026 Updated) (12 Sep): 45K"><i style="height:3.6%;background:#d5dae3"></i></div><div class="bar" style="--h:8.4%" title="9 Unsexy Money Lessons Retirees Wish They Knew Earlier (13 Sep): 105K"><i style="height:8.4%;background:#d5dae3"></i></div><div class="bar" style="--h:7.5%" title="CFP® Reveals Shocking Truth - Here’s How Much You Need To Retire  (15 Sep): 94K"><i style="height:7.5%;background:#d5dae3"></i></div><div class="bar" style="--h:2.7%" title="Why You Need To Fire Your Financial Advisor (CFP® Reveals Shocking Truth)  (17 Sep): 33K"><i style="height:2.7%;background:#d5dae3"></i></div><div class="bar" style="--h:4.4%" title="7 Brutally Honest Truths Retirees Wish They Knew Sooner (19 Sep): 55K"><i style="height:4.4%;background:#d5dae3"></i></div><div class="bar" style="--h:6.7%" title="Average 401(k) Balance By Age In 2026 - Are You On Track To Retire? (20 Sep): 84K"><i style="height:6.7%;background:#d5dae3"></i></div><div class="bar" style="--h:3.6%" title="Why Smart Retirees Don&#x27;t Delay Collecting Their Pension (22 Sep): 45K"><i style="height:3.6%;background:#d5dae3"></i></div><div class="bar" style="--h:7.6%" title="If You&#x27;re Over 59.5 With A 401(k) or Retired, Watch This (24 Sep): 95K"><i style="height:7.6%;background:#d5dae3"></i></div><div class="bar" style="--h:3.5%" title="If You Only Watch One Retirement Video, Make It This (Special Workshop Announcement) (25 Sep): 44K"><i style="height:3.5%;background:#d5dae3"></i></div><div class="bar" style="--h:1.4%" title="Watch This If You Work At OpenAI (Stay A Millionaire) (26 Sep): 18K"><i style="height:1.4%;background:#d5dae3"></i></div><div class="bar" style="--h:15.9%" title="Here&#x27;s Exactly What Retirement Looks Like With $2M+ (27 Sep): 199K"><i style="height:15.9%;background:#d5dae3"></i></div><div class="bar" style="--h:5.6%" title="Burnt Out? Steal My 7-Step Checklist To Retire At 55  (29 Sep): 69K"><i style="height:5.6%;background:#d5dae3"></i></div><div class="bar" style="--h:13.1%" title="Why Wealthy Retirees Are Ditching Roth Conversions  (30 Sep): 163K"><i style="height:13.1%;background:#d5dae3"></i></div><div class="bar" style="--h:23.7%" title="Do This With Your 401(k) The Day You Turn 59.5 (3 Oct): 295K"><i style="height:23.7%;background:#d5dae3"></i></div><div class="bar" style="--h:5.4%" title="Why Retirees With $1M+ Stopped Doing Roth Conversions  (4 Oct): 67K"><i style="height:5.4%;background:#d5dae3"></i></div><div class="bar" style="--h:6.7%" title="Why Nobody Talks About This When Interviewing A Financial Advisor  (6 Oct): 83K"><i style="height:6.7%;background:#d5dae3"></i></div><div class="bar" style="--h:3.6%" title="8 Truths Retirees Wish They Knew Before They Retired (8 Oct): 44K"><i style="height:3.6%;background:#d5dae3"></i></div><div class="bar" style="--h:4.4%" title="Burnt Out With $1.2M+ In Your 401(k)? Stop Delaying Retirement  (10 Oct): 55K"><i style="height:4.4%;background:#d5dae3"></i></div><div class="bar" style="--h:4.5%" title="Why Smart Retirees Don’t Just Convert To Roth (Do THIS Instead)  (11 Oct): 57K"><i style="height:4.5%;background:#d5dae3"></i></div><div class="bar" style="--h:15.1%" title="I Tested Retiring With $1.5M - Here&#x27;s What Happened (13 Oct): 188K"><i style="height:15.1%;background:#d5dae3"></i></div><div class="bar c k" style="--h:100.0%" title="Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple (7 Nov): 1.25M"><em>1.25M</em><i style="height:100.0%"></i></div><div class="bar c k" style="--h:37.0%" title="I&#x27;m (Politely) Begging You To Retire Before It’s Too Late… (14 Nov): 462K"><em>462K</em><i style="height:37.0%"></i></div><div class="bar c k" style="--h:30.1%" title="How Many Retirees Actually Have $2 Million? (It’s Not What You Think) (21 Nov): 375K"><em>375K</em><i style="height:30.1%"></i></div><div class="bar c k" style="--h:10.9%" title="If You’re 55, This Is The Plan I’d Use To Retire By 60 (28 Nov): 136K"><em>136K</em><i style="height:10.9%"></i></div><div class="bar c k" style="--h:19.3%" title="You’ve Been Lied To About Retirement Healthcare (5 Dec): 240K"><em>240K</em><i style="height:19.3%"></i></div><div class="bar c k" style="--h:35.0%" title="Once Wealthy Retirees See This, They Stop Worrying About Investing (12 Dec): 437K"><em>437K</em><i style="height:35.0%"></i></div></div><div class="xl"><span>Aug</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Sep</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Oct</span><span></span><span></span><span></span><span></span><span></span><span></span><span>Nov</span><span></span><span></span><span></span><span>Dec</span><span></span></div></div></div>
+  <p class="src">Each video's impressions are counted only inside its own period. Your team's videos had 34 days on average to collect them, ours 26, so this favours the team. 5 Signs (19 Dec) is left out: it's 2 days old.</p>
+  <div class="g2" style="margin-top:24px">
+    <div class="card t-blue"><span class="col-label">Fewer in total, far more each</span><h3>Impressions fell 15%, uploads fell by half</h3><p>The channel had 7.7M impressions before and 6.6M since, with 39 new long-form videos before and 20 since: your team's last 13 (to 6 Nov) and our 7, one a week from 7 Nov. Each of our videos gets about 4x the impressions.</p></div>
+    <div class="card t-blue"><span class="col-label">Clicks held</span><h3>4.9% to 5.1% click-through rate</h3><p>Usually CTR drops when YouTube shows a video to more people who don't know you. Here it rose slightly while the reach per video grew.</p></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">a) New people</span>
+    <h3>+16% new viewers, returning viewers held</h3>
+    <p>YouTube's own count of people watching long-form, 67 days each.</p>
+  </div>
+  <div class="chart"><div class="chart-t"><b>Viewers on long-form</b><div class="legend"><span><i style="background:#d5dae3"></i>Before</span><span><i style="background:var(--cobalt)"></i>Since 15 Oct</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:34.0%"><em>89K</em><i style="height:34.0%;background:#d5dae3"></i></div><div class="bar c" style="--h:39.5%"><em>103K</em><i style="height:39.5%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:59.4%"><em>155K</em><i style="height:59.4%;background:#d5dae3"></i></div><div class="bar c" style="--h:59.7%"><em>156K</em><i style="height:59.7%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:94.5%"><em>247K</em><i style="height:94.5%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>261K</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>New viewers</span><span>Returning viewers</span><span>All unique viewers</span></div></div>
+
+  <div class="sub-head">
+    <span class="part">b) Suggested videos</span>
+    <h3>Our videos travel further on suggested</h3>
+    <p>In their first 28 days, a typical video of ours gets <b>19%</b> of its engaged views from suggested videos (next to other videos), against <b>11%</b> before. And <b>63%</b> come from people who aren't subscribed, against <b>50%</b>.</p>
+  </div>
+  <div class="chart"><div class="chart-t"><b>Typical video, first 28 days</b><div class="legend"><span><i style="background:#d5dae3"></i>Your team's videos</span><span><i style="background:var(--cobalt)"></i>Our videos</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:16.9%"><em>11%</em><i style="height:16.9%;background:#d5dae3"></i></div><div class="bar c" style="--h:30.5%"><em>19%</em><i style="height:30.5%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:79.5%"><em>50%</em><i style="height:79.5%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>63%</em><i style="height:100.0%"></i></div></div></div><div class="xl"><span>Views from suggested videos</span><span>Views from people not subscribed</span></div></div>
+
+  <div class="sub-head">
+    <span class="part">c) Every traffic source</span>
+    <h3>Watch time rose on browse, suggested and end screens</h3>
+    <p>Long-form, the whole channel, 67 days each. Watch time is the fairer measure here: a long video counts once as a view but brings far more minutes.</p>
+  </div>
+  <div class="chart"><div class="chart-t"><b>Watch hours by traffic source, whole long-form channel</b><div class="legend"><span><i style="background:#d5dae3"></i>Before</span><span><i style="background:var(--cobalt)"></i>Since 15 Oct</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:94.3%"><em>30K</em><i style="height:94.3%;background:#d5dae3"></i></div><div class="bar c" style="--h:100.0%"><em>32K</em><i style="height:100.0%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:29.6%"><em>9.5K</em><i style="height:29.6%;background:#d5dae3"></i></div><div class="bar c" style="--h:32.0%"><em>10K</em><i style="height:32.0%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:9.5%"><em>3.1K</em><i style="height:9.5%;background:#d5dae3"></i></div><div class="bar c" style="--h:6.1%"><em>2.0K</em><i style="height:6.1%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:5.2%"><em>1.7K</em><i style="height:5.2%;background:#d5dae3"></i></div><div class="bar c" style="--h:6.1%"><em>2.0K</em><i style="height:6.1%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:4.6%"><em>1.5K</em><i style="height:4.6%;background:#d5dae3"></i></div><div class="bar c" style="--h:3.7%"><em>1.2K</em><i style="height:3.7%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:3.5%"><em>1.1K</em><i style="height:3.5%;background:#d5dae3"></i></div><div class="bar c" style="--h:2.4%"><em>774</em><i style="height:2.4%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:0.1%"><em>32</em><i style="height:0.1%;background:#d5dae3"></i></div><div class="bar c" style="--h:0.4%"><em>125</em><i style="height:0.4%"></i></div></div></div><div class="xl"><span>Browse</span><span>Suggested</span><span>Search</span><span>Direct</span><span>Channel page</span><span>External</span><span>End screens</span></div></div>
+  <div class="g2" style="margin-top:24px">
+    <div class="card t-green"><span class="col-label green">End screens, 3x</span><h3>Viewers go from one video to the next</h3><p>End screens brought 285 engaged views before and 887 since. Each of our videos now points to the next one, and people follow.</p></div>
+  </div>
+</div></section>
+
+<section id="thumbs"><div class="wrap">
+  <div class="head">
+    <span class="chip k mono">Part 3 · Thumbnail Tests</span>
+    <h2>New thumbnails on older videos: <span class="red">two clear wins</span></h2>
+    <p>Since October we've been redesigning thumbnails on your older videos and A/B testing them in YouTube Studio against the original. YouTube picks the winner by <b>watch-time share</b>: which version brings more viewing, clicks and watching combined.</p>
+  </div>
+  <div class="g3">
+    <div class="stat"><strong class="green">+35%</strong><span>watch-time share for the new thumbnail on <i>The Truth Retiring With $2M vs. $3M</i>. It's live now.</span></div>
+    <div class="stat"><strong class="green">+21%</strong><span>for the new thumbnail on <i>Do This With Your 401(k) The Day You Turn 59.5</i>. Also live.</span></div>
+    <div class="stat"><strong>15</strong><span>older videos tested so far, 16 tests in all</span></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">Win 1 · +35%</span>
+    <h3>The Truth Retiring With $2M vs. $3M</h3>
+    <p>The original asked a question. Both new versions showed the answer: what $2M pays you each year. The one that also gave the verdict won.</p>
+  </div>
+  <div class="vgrid">
+<div class="v"><div class="v-img"><img src="assets/ab/a8uKeevrbBg_0.jpg" alt="" loading="lazy"></div><span class="badge r">Original · 28.6%</span><small>Worth the wait? $2M vs $3M with piles of cash</small></div>
+<div class="v"><div class="v-img"><img src="assets/ab/a8uKeevrbBg_1.jpg" alt="" loading="lazy"></div><span class="badge ">New 1 · 32.7%</span><small>Retire now, with a $120K a year income line</small></div>
+<div class="v"><div class="v-img"><img src="assets/ab/a8uKeevrbBg_2.jpg" alt="" loading="lazy"></div><span class="badge g">New 2 · 38.7% · winner</span><small>You already have enough, with the same income line</small></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">Win 2 · +21%</span>
+    <h3>Do This With Your 401(k) The Day You Turn 59.5</h3>
+    <p>The original was a whiteboard full of small text. The new one has one growth curve and three words.</p>
+  </div>
+  <div class="vgrid" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin:0 auto">
+<div class="v"><div class="v-img"><img src="assets/ab/liJ88F4E8Gc_0.jpg" alt="" loading="lazy"></div><span class="badge r">Original · 45.3%</span><small>Over 59.5? A whiteboard with five steps</small></div>
+<div class="v"><div class="v-img"><img src="assets/ab/liJ88F4E8Gc_1.jpg" alt="" loading="lazy"></div><span class="badge g">New · 54.7% · winner</span><small>401(K) changes here, on a $10K to $1M curve</small></div>
+  </div>
+
+  <div class="sub-head">
+    <h3>What the tests taught us</h3>
+    <p>Small numbers, so these are leanings, but they match what's working on the new videos.</p>
+  </div>
+  <div class="g3">
+    <div class="card t-green"><span class="col-label green">Show the answer</span><h3>The outcome beats the question</h3><p>"Worth the wait?" lost to "You already have enough". Viewers click when the thumbnail tells them what they'll walk away with.</p></div>
+    <div class="card t-green"><span class="col-label green">One idea</span><h3>One chart, a few big words</h3><p>Both winners use a single simple chart and 2 to 4 words. It's the same style as <i>Once You Learn This</i> (Mathematically Unbeatable).</p></div>
+    <div class="card t-yellow"><span class="col-label" style="color:var(--amber)">Pick the right videos</span><h3>Tests need reach to finish</h3><p>Every test that reached a result had at least about 300 impressions a day. 11 of the 12 started in November were on videos YouTube shows 13 to 190 times a day, and ended with "not enough impressions".</p></div>
+  </div>
+  <details class="more" style="margin-top:24px">
+    <summary><span class="lbl">📋 Every backlog test on your channel <small>16 tests, read from YouTube Studio</small></span><span class="plus">+</span></summary>
+    <div class="more-body">
+      <div class="tbl-wrap"><table>
+        <tr><th>Result</th><th>Tests</th><th>Videos</th></tr>
+        <tr><td><b style="color:var(--green)">New thumbnail won</b></td><td>2</td><td>$2M vs. $3M (+35%), Do This With Your 401(k) (+21%). Both live.</td></tr>
+        <tr><td><b>No clear winner</b></td><td>1</td><td>What No One Tells You About Retiring With A Paid-Off Home (new +5%, original kept)</td></tr>
+        <tr><td><b style="color:var(--red)">Original won</b></td><td>1</td><td>STOP! If You're About To Do Roth Conversions (first test)</td></tr>
+        <tr><td><b>Not enough impressions</b></td><td>12</td><td>Older videos YouTube rarely shows now</td></tr>
+      </table></div>
+      <p class="src" style="text-align:left">Backlog tests only: older videos redesigned by Talking Heads. Launch tests on the new videos and the tests Ari's team ran before October aren't included.</p>
+    </div>
+  </details>
+</div></section>
+
+<section id="audience"><div class="wrap">
+  <div class="head">
+    <span class="chip g mono">Part 4 · Audience</span>
+    <h2>A little younger, and <span class="red">watching for longer</span></h2>
+    <p>Who watched, and how they watched, in each period.</p>
+  </div>
+  <div class="chart"><div class="chart-t"><b>Share of viewers by age, whole channel</b><div class="legend"><span><i style="background:#d5dae3"></i>Before</span><span><i style="background:var(--cobalt)"></i>Since 15 Oct</span></div></div><div class="bars"><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:13.2%"><em>5.3%</em><i style="height:13.2%;background:#d5dae3"></i></div><div class="bar c" style="--h:12.0%"><em>4.8%</em><i style="height:12.0%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:33.4%"><em>13.4%</em><i style="height:33.4%;background:#d5dae3"></i></div><div class="bar c" style="--h:39.4%"><em>15.8%</em><i style="height:39.4%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:78.3%"><em>31.4%</em><i style="height:78.3%;background:#d5dae3"></i></div><div class="bar c" style="--h:86.3%"><em>34.6%</em><i style="height:86.3%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:100.0%"><em>40.1%</em><i style="height:100.0%;background:#d5dae3"></i></div><div class="bar c" style="--h:92.8%"><em>37.2%</em><i style="height:92.8%"></i></div></div><div style="flex:1;display:flex;gap:4px;align-items:flex-end;height:100%;min-width:0"><div class="bar" style="--h:20.7%"><em>8.3%</em><i style="height:20.7%;background:#d5dae3"></i></div><div class="bar c" style="--h:16.5%"><em>6.6%</em><i style="height:16.5%"></i></div></div></div><div class="xl"><span>25 to 34</span><span>35 to 44</span><span>45 to 54</span><span>55 to 64</span><span>65+</span></div></div>
+  <p class="src">Men: 81% before, 83.4% since. Outside the US, Canada, Australia and the UK all grew.</p>
+
+  <div class="sub-head">
+    <span class="part">Subscribing</span>
+    <h3>Twice as many viewers subscribe</h3>
+    <p>A typical video of ours brings <b>3.1</b> new subscribers per 1,000 engaged views, against <b>1.4</b> before. First 28 days, or to date for videos younger than that.</p>
+  </div>
+  <div class="chart"><div class="chart-t"><b>New subscribers per 1,000 engaged views, each video</b><div class="legend"><span><i style="background:var(--cobalt)"></i>Our videos</span><span><i style="background:#d5dae3"></i>Your team's videos, 9 Aug to 14 Oct</span></div></div><div class="bars many"><div class="bar" style="--h:62.2%" title="Retire Today If You Answer &quot;YES&quot; To All 5 Questions (9 Aug): 3.7"><i style="height:62.2%;background:#d5dae3"></i></div><div class="bar" style="--h:30.1%" title="After Pre-Retirees Realize This, They STOP Saving And Finally Retire (11 Aug): 1.8"><i style="height:30.1%;background:#d5dae3"></i></div><div class="bar" style="--h:41.6%" title="We are 62 With $3M. How Much Can We Spend In Retirement? (12 Aug): 2.5"><i style="height:41.6%;background:#d5dae3"></i></div><div class="bar" style="--h:4.6%" title="Huge Unrealized Gains? Here’s How To Diversify Without Getting Crushed In Taxes (15 Aug): 0.3"><i style="height:4.6%;background:#d5dae3"></i></div><div class="bar" style="--h:16.5%" title="5 Questions To Ask Yourself 5 Years Before Retirement  (16 Aug): 1.0"><i style="height:16.5%;background:#d5dae3"></i></div><div class="bar" style="--h:4.2%" title="Ari Taublieb Responds To Your Questions (18 Aug): 0.3"><i style="height:4.2%;background:#d5dae3"></i></div><div class="bar" style="--h:25.1%" title="Why $2.5M Is Enough To Retire Today If You Want To Spend Like This (20 Aug): 1.5"><i style="height:25.1%;background:#d5dae3"></i></div><div class="bar" style="--h:23.1%" title="If Your Retirement Graph Looks Like This, Retire TODAY (No More Excuses) (22 Aug): 1.4"><i style="height:23.1%;background:#d5dae3"></i></div><div class="bar" style="--h:16.9%" title="How Much Can I Spend In Retirement? (23 Aug): 1.0"><i style="height:16.9%;background:#d5dae3"></i></div><div class="bar" style="--h:28.5%" title="5 Tax-Friendly Retirement States Nobody Told You About (25 Aug): 1.7"><i style="height:28.5%;background:#d5dae3"></i></div><div class="bar" style="--h:18.1%" title="Why Smart Retirees Are Ditching Bonds As They Age (27 Aug): 1.1"><i style="height:18.1%;background:#d5dae3"></i></div><div class="bar" style="--h:31.2%" title="Before You Retire in Florida, Watch This (Shocking Math)  (29 Aug): 1.9"><i style="height:31.2%;background:#d5dae3"></i></div><div class="bar" style="--h:100.0%" title="Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)  (30 Aug): 6.0"><i style="height:100.0%;background:#d5dae3"></i></div><div class="bar" style="--h:23.2%" title="STOP! If You’re About To Do Roth Conversions, Know This First (Complete Guide) (1 Sep): 1.4"><i style="height:23.2%;background:#d5dae3"></i></div><div class="bar" style="--h:30.8%" title="The Truth Retiring With $2M vs. $3M - Why It&#x27;s Not Worth Waiting (3 Sep): 1.9"><i style="height:30.8%;background:#d5dae3"></i></div><div class="bar" style="--h:18.8%" title="It’s Time To Retire If You Answer &quot;Yes&quot; to All 6 Questions (5 Sep): 1.1"><i style="height:18.8%;background:#d5dae3"></i></div><div class="bar" style="--h:18.2%" title="7 Questions You Need To Ask Before Hiring A Financial Advisor (6 Sep): 1.1"><i style="height:18.2%;background:#d5dae3"></i></div><div class="bar" style="--h:23.5%" title="Why $1.2M Is Enough to Retire If You Want To Spend Like This (8 Sep): 1.4"><i style="height:23.5%;background:#d5dae3"></i></div><div class="bar" style="--h:25.7%" title="What $500k, $1M and $2M Will Pay You In Retirement (10 Sep): 1.5"><i style="height:25.7%;background:#d5dae3"></i></div><div class="bar" style="--h:13.5%" title="4 Best States To Retire In For Tax Purposes (2026 Updated) (12 Sep): 0.8"><i style="height:13.5%;background:#d5dae3"></i></div><div class="bar" style="--h:23.1%" title="9 Unsexy Money Lessons Retirees Wish They Knew Earlier (13 Sep): 1.4"><i style="height:23.1%;background:#d5dae3"></i></div><div class="bar" style="--h:7.1%" title="CFP® Reveals Shocking Truth - Here’s How Much You Need To Retire  (15 Sep): 0.4"><i style="height:7.1%;background:#d5dae3"></i></div><div class="bar" style="--h:22.3%" title="Why You Need To Fire Your Financial Advisor (CFP® Reveals Shocking Truth)  (17 Sep): 1.3"><i style="height:22.3%;background:#d5dae3"></i></div><div class="bar" style="--h:22.7%" title="7 Brutally Honest Truths Retirees Wish They Knew Sooner (19 Sep): 1.4"><i style="height:22.7%;background:#d5dae3"></i></div><div class="bar" style="--h:18.0%" title="Average 401(k) Balance By Age In 2026 - Are You On Track To Retire? (20 Sep): 1.1"><i style="height:18.0%;background:#d5dae3"></i></div><div class="bar" style="--h:6.0%" title="Why Smart Retirees Don&#x27;t Delay Collecting Their Pension (22 Sep): 0.4"><i style="height:6.0%;background:#d5dae3"></i></div><div class="bar" style="--h:23.7%" title="If You&#x27;re Over 59.5 With A 401(k) or Retired, Watch This (24 Sep): 1.4"><i style="height:23.7%;background:#d5dae3"></i></div><div class="bar" style="--h:10.0%" title="If You Only Watch One Retirement Video, Make It This (Special Workshop Announcement) (25 Sep): 0.6"><i style="height:10.0%;background:#d5dae3"></i></div><div class="bar" style="--h:0.0%" title="Watch This If You Work At OpenAI (Stay A Millionaire) (26 Sep): 0.0"><i style="height:0.0%;background:#d5dae3"></i></div><div class="bar" style="--h:17.0%" title="Here&#x27;s Exactly What Retirement Looks Like With $2M+ (27 Sep): 1.0"><i style="height:17.0%;background:#d5dae3"></i></div><div class="bar" style="--h:31.2%" title="Burnt Out? Steal My 7-Step Checklist To Retire At 55  (29 Sep): 1.9"><i style="height:31.2%;background:#d5dae3"></i></div><div class="bar" style="--h:35.2%" title="Why Wealthy Retirees Are Ditching Roth Conversions  (30 Sep): 2.1"><i style="height:35.2%;background:#d5dae3"></i></div><div class="bar" style="--h:67.4%" title="Do This With Your 401(k) The Day You Turn 59.5 (3 Oct): 4.1"><i style="height:67.4%;background:#d5dae3"></i></div><div class="bar" style="--h:13.9%" title="Why Retirees With $1M+ Stopped Doing Roth Conversions  (4 Oct): 0.8"><i style="height:13.9%;background:#d5dae3"></i></div><div class="bar" style="--h:28.5%" title="Why Nobody Talks About This When Interviewing A Financial Advisor  (6 Oct): 1.7"><i style="height:28.5%;background:#d5dae3"></i></div><div class="bar" style="--h:37.8%" title="8 Truths Retirees Wish They Knew Before They Retired (8 Oct): 2.3"><i style="height:37.8%;background:#d5dae3"></i></div><div class="bar" style="--h:36.1%" title="Burnt Out With $1.2M+ In Your 401(k)? Stop Delaying Retirement  (10 Oct): 2.2"><i style="height:36.1%;background:#d5dae3"></i></div><div class="bar" style="--h:23.2%" title="Why Smart Retirees Don’t Just Convert To Roth (Do THIS Instead)  (11 Oct): 1.4"><i style="height:23.2%;background:#d5dae3"></i></div><div class="bar" style="--h:28.0%" title="I Tested Retiring With $1.5M - Here&#x27;s What Happened (13 Oct): 1.7"><i style="height:28.0%;background:#d5dae3"></i></div><div class="bar c k" style="--h:81.3%" title="Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple (7 Nov): 4.9"><em>4.9</em><i style="height:81.3%"></i></div><div class="bar c k" style="--h:64.1%" title="I&#x27;m (Politely) Begging You To Retire Before It’s Too Late… (14 Nov): 3.9"><em>3.9</em><i style="height:64.1%"></i></div><div class="bar c k" style="--h:44.6%" title="How Many Retirees Actually Have $2 Million? (It’s Not What You Think) (21 Nov): 2.7"><em>2.7</em><i style="height:44.6%"></i></div><div class="bar c k" style="--h:35.2%" title="If You’re 55, This Is The Plan I’d Use To Retire By 60 (28 Nov): 2.1"><em>2.1</em><i style="height:35.2%"></i></div><div class="bar c k" style="--h:42.3%" title="You’ve Been Lied To About Retirement Healthcare (5 Dec): 2.5"><em>2.5</em><i style="height:42.3%"></i></div><div class="bar c k" style="--h:57.5%" title="Once Wealthy Retirees See This, They Stop Worrying About Investing (12 Dec): 3.5"><em>3.5</em><i style="height:57.5%"></i></div></div><div class="xl"><span>Aug</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Sep</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Oct</span><span></span><span></span><span></span><span></span><span></span><span></span><span>Nov</span><span></span><span></span><span></span><span>Dec</span><span></span></div></div>
+  <div style="margin-top:24px"><div class="chart"><div class="chart-t"><b>Minutes watched per view, each video</b><div class="legend"><span><i style="background:var(--cobalt)"></i>Our videos</span><span><i style="background:#d5dae3"></i>Your team's videos, 9 Aug to 14 Oct</span></div></div><div class="bars many"><div class="bar" style="--h:55.5%" title="Retire Today If You Answer &quot;YES&quot; To All 5 Questions (9 Aug): 6"><i style="height:55.5%;background:#d5dae3"></i></div><div class="bar" style="--h:44.8%" title="After Pre-Retirees Realize This, They STOP Saving And Finally Retire (11 Aug): 4"><i style="height:44.8%;background:#d5dae3"></i></div><div class="bar" style="--h:54.5%" title="We are 62 With $3M. How Much Can We Spend In Retirement? (12 Aug): 5"><i style="height:54.5%;background:#d5dae3"></i></div><div class="bar" style="--h:56.4%" title="Huge Unrealized Gains? Here’s How To Diversify Without Getting Crushed In Taxes (15 Aug): 6"><i style="height:56.4%;background:#d5dae3"></i></div><div class="bar" style="--h:54.4%" title="5 Questions To Ask Yourself 5 Years Before Retirement  (16 Aug): 5"><i style="height:54.4%;background:#d5dae3"></i></div><div class="bar" style="--h:61.1%" title="Ari Taublieb Responds To Your Questions (18 Aug): 6"><i style="height:61.1%;background:#d5dae3"></i></div><div class="bar" style="--h:49.2%" title="Why $2.5M Is Enough To Retire Today If You Want To Spend Like This (20 Aug): 5"><i style="height:49.2%;background:#d5dae3"></i></div><div class="bar" style="--h:49.8%" title="If Your Retirement Graph Looks Like This, Retire TODAY (No More Excuses) (22 Aug): 5"><i style="height:49.8%;background:#d5dae3"></i></div><div class="bar" style="--h:54.9%" title="How Much Can I Spend In Retirement? (23 Aug): 5"><i style="height:54.9%;background:#d5dae3"></i></div><div class="bar" style="--h:34.4%" title="5 Tax-Friendly Retirement States Nobody Told You About (25 Aug): 3"><i style="height:34.4%;background:#d5dae3"></i></div><div class="bar" style="--h:46.1%" title="Why Smart Retirees Are Ditching Bonds As They Age (27 Aug): 5"><i style="height:46.1%;background:#d5dae3"></i></div><div class="bar" style="--h:44.3%" title="Before You Retire in Florida, Watch This (Shocking Math)  (29 Aug): 4"><i style="height:44.3%;background:#d5dae3"></i></div><div class="bar" style="--h:63.3%" title="Why Wealthy Retirees Have Stopped Converting To Roth (Case Study)  (30 Aug): 6"><i style="height:63.3%;background:#d5dae3"></i></div><div class="bar" style="--h:55.4%" title="STOP! If You’re About To Do Roth Conversions, Know This First (Complete Guide) (1 Sep): 6"><i style="height:55.4%;background:#d5dae3"></i></div><div class="bar" style="--h:54.0%" title="The Truth Retiring With $2M vs. $3M - Why It&#x27;s Not Worth Waiting (3 Sep): 5"><i style="height:54.0%;background:#d5dae3"></i></div><div class="bar" style="--h:50.5%" title="It’s Time To Retire If You Answer &quot;Yes&quot; to All 6 Questions (5 Sep): 5"><i style="height:50.5%;background:#d5dae3"></i></div><div class="bar" style="--h:52.7%" title="7 Questions You Need To Ask Before Hiring A Financial Advisor (6 Sep): 5"><i style="height:52.7%;background:#d5dae3"></i></div><div class="bar" style="--h:36.9%" title="Why $1.2M Is Enough to Retire If You Want To Spend Like This (8 Sep): 4"><i style="height:36.9%;background:#d5dae3"></i></div><div class="bar" style="--h:53.9%" title="What $500k, $1M and $2M Will Pay You In Retirement (10 Sep): 5"><i style="height:53.9%;background:#d5dae3"></i></div><div class="bar" style="--h:26.0%" title="4 Best States To Retire In For Tax Purposes (2026 Updated) (12 Sep): 3"><i style="height:26.0%;background:#d5dae3"></i></div><div class="bar" style="--h:54.5%" title="9 Unsexy Money Lessons Retirees Wish They Knew Earlier (13 Sep): 5"><i style="height:54.5%;background:#d5dae3"></i></div><div class="bar" style="--h:47.8%" title="CFP® Reveals Shocking Truth - Here’s How Much You Need To Retire  (15 Sep): 5"><i style="height:47.8%;background:#d5dae3"></i></div><div class="bar" style="--h:34.9%" title="Why You Need To Fire Your Financial Advisor (CFP® Reveals Shocking Truth)  (17 Sep): 3"><i style="height:34.9%;background:#d5dae3"></i></div><div class="bar" style="--h:44.1%" title="7 Brutally Honest Truths Retirees Wish They Knew Sooner (19 Sep): 4"><i style="height:44.1%;background:#d5dae3"></i></div><div class="bar" style="--h:31.2%" title="Average 401(k) Balance By Age In 2026 - Are You On Track To Retire? (20 Sep): 3"><i style="height:31.2%;background:#d5dae3"></i></div><div class="bar" style="--h:57.2%" title="Why Smart Retirees Don&#x27;t Delay Collecting Their Pension (22 Sep): 6"><i style="height:57.2%;background:#d5dae3"></i></div><div class="bar" style="--h:38.3%" title="If You&#x27;re Over 59.5 With A 401(k) or Retired, Watch This (24 Sep): 4"><i style="height:38.3%;background:#d5dae3"></i></div><div class="bar" style="--h:32.6%" title="If You Only Watch One Retirement Video, Make It This (Special Workshop Announcement) (25 Sep): 3"><i style="height:32.6%;background:#d5dae3"></i></div><div class="bar" style="--h:16.3%" title="Watch This If You Work At OpenAI (Stay A Millionaire) (26 Sep): 2"><i style="height:16.3%;background:#d5dae3"></i></div><div class="bar" style="--h:43.3%" title="Here&#x27;s Exactly What Retirement Looks Like With $2M+ (27 Sep): 4"><i style="height:43.3%;background:#d5dae3"></i></div><div class="bar" style="--h:46.1%" title="Burnt Out? Steal My 7-Step Checklist To Retire At 55  (29 Sep): 5"><i style="height:46.1%;background:#d5dae3"></i></div><div class="bar" style="--h:42.1%" title="Why Wealthy Retirees Are Ditching Roth Conversions  (30 Sep): 4"><i style="height:42.1%;background:#d5dae3"></i></div><div class="bar" style="--h:31.5%" title="Do This With Your 401(k) The Day You Turn 59.5 (3 Oct): 3"><i style="height:31.5%;background:#d5dae3"></i></div><div class="bar" style="--h:37.9%" title="Why Retirees With $1M+ Stopped Doing Roth Conversions  (4 Oct): 4"><i style="height:37.9%;background:#d5dae3"></i></div><div class="bar" style="--h:65.1%" title="Why Nobody Talks About This When Interviewing A Financial Advisor  (6 Oct): 6"><i style="height:65.1%;background:#d5dae3"></i></div><div class="bar" style="--h:63.9%" title="8 Truths Retirees Wish They Knew Before They Retired (8 Oct): 6"><i style="height:63.9%;background:#d5dae3"></i></div><div class="bar" style="--h:36.6%" title="Burnt Out With $1.2M+ In Your 401(k)? Stop Delaying Retirement  (10 Oct): 4"><i style="height:36.6%;background:#d5dae3"></i></div><div class="bar" style="--h:61.7%" title="Why Smart Retirees Don’t Just Convert To Roth (Do THIS Instead)  (11 Oct): 6"><i style="height:61.7%;background:#d5dae3"></i></div><div class="bar" style="--h:29.2%" title="I Tested Retiring With $1.5M - Here&#x27;s What Happened (13 Oct): 3"><i style="height:29.2%;background:#d5dae3"></i></div><div class="bar c k" style="--h:43.5%" title="Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple (7 Nov): 4"><em>4</em><i style="height:43.5%"></i></div><div class="bar c k" style="--h:79.9%" title="I&#x27;m (Politely) Begging You To Retire Before It’s Too Late… (14 Nov): 8"><em>8</em><i style="height:79.9%"></i></div><div class="bar c k" style="--h:86.4%" title="How Many Retirees Actually Have $2 Million? (It’s Not What You Think) (21 Nov): 9"><em>9</em><i style="height:86.4%"></i></div><div class="bar c k" style="--h:100.0%" title="If You’re 55, This Is The Plan I’d Use To Retire By 60 (28 Nov): 10"><em>10</em><i style="height:100.0%"></i></div><div class="bar c k" style="--h:73.7%" title="You’ve Been Lied To About Retirement Healthcare (5 Dec): 7"><em>7</em><i style="height:73.7%"></i></div><div class="bar c k" style="--h:79.5%" title="Once Wealthy Retirees See This, They Stop Worrying About Investing (12 Dec): 8"><em>8</em><i style="height:79.5%"></i></div></div><div class="xl"><span>Aug</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Sep</span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span>Oct</span><span></span><span></span><span></span><span></span><span></span><span></span><span>Nov</span><span></span><span></span><span></span><span>Dec</span><span></span></div></div></div>
+  <p class="src">Our videos run about 25 minutes, your team's about 10. People watch longer, and more of them subscribe.</p>
+  <div class="g3" style="margin-top:24px">
+    <div class="card t-blue"><span class="col-label">Younger</span><h3>50% are 35 to 54</h3><p>Up from 45%. That's the early-retirement audience: people planning to stop work, not already stopped.</p></div>
+    <div class="card t-blue"><span class="col-label">Longer</span><h3>8 minutes a view</h3><p>On our videos, against 5 minutes before. Our videos run about 25 minutes, your team's about 10.</p></div>
+    <div class="card t-blue"><span class="col-label">Subscribed</span><h3>3.1 new subs per 1,000 views</h3><p>Against 1.4 on the videos before: people who find a long, useful video tend to stay.</p></div>
+  </div>
+</div></section>
+
+<section id="comments"><div class="wrap">
+  <div class="head">
+    <span class="chip k mono">Part 5 · Comments</span>
+    <h2>Viewers now tell you <span class="red">about their own retirement</span></h2>
+    <p>We read every comment on the 59 long-form videos since 9 Aug (3,166 in all) and compared your team's 39 from before we started with our 7. We set aside the one-word keyword replies ("Optimize", "Superhero", "2026") that ask for a free guide.</p>
+  </div>
+  <div class="g3">
+    <div class="stat"><strong class="green">48</strong><span>real comments on a typical video of ours, against 13 before</span></div>
+    <div class="stat"><strong class="green">38%</strong><span>share their own numbers or situation (age, savings, pension, spouse), against 26% before</span></div>
+    <div class="stat"><strong>49%</strong><span>of all comments on our videos are still keyword replies. Before it was 67%, driven by a few videos with hundreds.</span></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">a) What they talk about</span>
+    <h3>Healthcare is now the topic viewers raise most</h3>
+    <p>Share of real comments that mention each theme, and how many different people wrote them. Your team's videos: 673 real comments from 588 people. Ours: 371 from 334 people.</p>
+  </div>
+  <div class="formulas">
+    <div class="fx up"><strong>5% → 16%</strong><span><b>Healthcare before Medicare</b>ACA, COBRA, health insurance. 35 people on your team’s videos, 57 on ours.</span></div>
+    <div class="fx up"><strong>5% → 9%</strong><span><b>The market</b>The recent drop, withdrawals, the 4% rule. 33 people on your team’s videos, 31 on ours.</span></div>
+    <div class="fx up"><strong>2% → 5%</strong><span><b>Work and one more year</b>Burnout, their job, when to quit. 16 people on your team’s videos, 20 on ours.</span></div>
+    <div class="fx dn"><strong>24% → 13%</strong><span><b>Tax and Roth</b>Fewer Roth videos, so fewer Roth questions. 154 people on your team’s videos, 49 on ours.</span></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">b) In their words</span>
+    <h3>What viewers wrote on our videos</h3>
+    <p>Comments with the most likes, plus the ones that show how people use the videos.</p>
+  </div>
+  <div class="g3">
+<figure class="cm"><figcaption><b>On Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b> · 41 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"5:40 She&#x27;s not saying, &quot;I wish I had less money.&quot; She&#x27;s actually saying, &quot;I should have retired earlier when I had my health.&quot; The money is irrelevant, except that it was the motivation to work longer."</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 10 people on our videos saying retire while you have your health</p></figure>
+<figure class="cm"><figcaption><b>On Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b> · 9 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"We’ve been burned at least six times by various financial advisors who take money from us and move our money from the previous investments to their “better “ portfolio investments. I appreciate you sharing your knowledge."</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 15 people on our videos talking about advisors or fees</p></figure>
+<figure class="cm"><figcaption><b>On You’ve Been Lied To About Retirement Healthcare</b> · 9 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"Love your channel!! My only regret is not having you provide this information before I retired!!! Keep educating people, you are changing lives!"</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 13 people on our videos wishing they'd found you sooner</p></figure>
+<figure class="cm"><figcaption><b>On I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</b> · 8 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"Ari - appreciate your content and videos. You certainly understand the mental dilemma that accompanies transitioning from a working saver to a retired spender. Thank you!"</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 8 people on our videos on how hard it is to start spending</p></figure>
+<figure class="cm"><figcaption><b>On Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b> · 4 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"Great video! I&#x27;m doing exactly what you said and planning my retirement budget for what my take home is. I&#x27;m 53 plan on retiring next year. Meet with my CFP on Monday to finalize the plan."</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 134 people on our videos sharing their own age, savings or plan</p></figure>
+<figure class="cm"><figcaption><b>On Once Wealthy Retirees See This, They Stop Worrying About Investing</b> · 14 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"Thanks for the video. I keep telling spouse that we only suffer a loss if we sell investments. We have enough cash reserves in a high yield savings to weather the market trends."</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 31 people on our videos on the market or withdrawals</p></figure>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">c) What they're asking for</span>
+    <h3>Requests for the next videos</h3>
+    <p>A handful of people each, but they ask for the same three things: retiring by 50, smaller portfolios, and singles.</p>
+  </div>
+  <div class="g3">
+<figure class="cm"><figcaption><b>On I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</b> · 5 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"I wish these videos were more realistic. Most people do not have a million saved in their 50’s. How about a video a for people in the $500,000-$800,000 range? That would be much more realistic and helpful."</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 5 people on our videos with less than $1M</p></figure>
+<figure class="cm"><figcaption><b>On Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b> · 6 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"You&#x27;re awesome, can you start running more examples of singles retiring in their 40s using superhero until 60?"</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 5 people on our videos who are single</p></figure>
+<figure class="cm"><figcaption><b>On If You’re 55, This Is The Plan I’d Use To Retire By 60</b> · 5 likes</figcaption><p style="margin:0 0 6px;font-size:15px;line-height:1.5">"Can you do this video for someone trying to retire by 50?"</p><p style="margin:8px 0 0;font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--cobalt)">1 of 5 people on our videos aiming to retire by 50</p></figure>
+  </div>
+
+</div></section>
+
+<section id="leads"><div class="wrap">
+  <div class="head">
+    <span class="chip g mono">Part 6 · Leads</span>
+    <h2>YouTube's share of your leads went from <span class="red">6% to 23%</span></h2>
+    <p>10 of 171 qualified leads came from YouTube in the 3 weeks before our first video, and 59 of 253 in the 7 weeks since: nearly 4x the share. From Root's weekly lead report (qualified website forms, all sources) and the Rebrandly link in each video's description.</p>
+  </div>
+  <div class="vs">
+    <div class="stat lose"><strong>6%</strong><span>of qualified leads from YouTube, 12 Oct to 1 Nov (10 of 171)</span></div>
+    <div class="vs-mid">vs</div>
+    <div class="stat win"><strong>23%</strong><span>of qualified leads from YouTube, 2 Nov to 20 Dec (59 of 253)</span></div>
+  </div>
+  <div class="g3" style="margin-top:24px">
+    <div class="stat"><strong class="green">24 of 35</strong><span>leads Root traced to a specific YouTube video since 12 Oct came from our 7 videos</span></div>
+    <div class="stat"><strong class="green">13</strong><span>leads from <i>Once You Learn This</i>, the most of any video in the report</span></div>
+    <div class="stat"><strong>1,060</strong><span>clicks on the booking links in our 7 video descriptions</span></div>
+  </div>
+
+  <div class="sub-head">
+    <span class="part">a) Reach vs leads</span>
+    <h3>The big idea brings the volume. The specific plan brings the clicks.</h3>
+    <p><i>Once You Learn This</i> brought the most leads because it had the most viewers. <i>If You're 55, This Is The Plan I'd Use To Retire By 60</i> had our smallest week but the highest click rate: 9.4 clicks per 1,000 engaged views and 5 leads.</p>
+  </div>
+  <div class="vgrid" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;margin:0 auto">
+<a class="v" href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/vi8KavtcDlk.jpg" alt="" loading="lazy"></div><span class="badge g">13 leads · 439 clicks</span><b>Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</b><small>7 Nov · 63.2K engaged views in 7 days</small></a>
+<a class="v" href="https://youtu.be/PpwlMBVzHoU" target="_blank" rel="noopener"><div class="v-img"><img src="assets/thumbs/PpwlMBVzHoU.jpg" alt="" loading="lazy"></div><span class="badge g">5 leads · 9.4 clicks per 1K</span><b>If You’re 55, This Is The Plan I’d Use To Retire By 60</b><small>28 Nov · 7.5K engaged views in 7 days</small></a>
+  </div>
+  <p class="callout">Big ideas grow the channel. <span class="hl">Specific plans turn viewers into calls.</span> We want both in the calendar.</p>
+
+  <div class="sub-head">
+    <span class="part">b) Week by week</span>
+    <h3>Your total leads move with YouTube views</h3>
+    <p>Across the 10 weeks of reports, weeks with more long-form engaged views also had more qualified leads overall (correlation 0.75). Many of the leads Root marks as "direct traffic" likely started on YouTube. That's 10 weeks, so a leaning, not proof.</p>
+  </div>
+  <details class="more">
+    <summary><span class="lbl">📋 Every video we made: views, reach, clicks and leads <small>7 videos</small></span><span class="plus">+</span></summary>
+    <div class="more-body">
+      <div class="tbl-wrap"><table>
+        <tr><th>Video</th><th>Out</th><th>Length</th><th>7-day engaged views</th><th>Engaged views to date</th><th>Non-subscribers</th><th>Suggested</th><th>Subs per 1K</th><th>Link clicks</th><th>Clicks per 1K</th><th>Leads traced</th></tr>
+                <tr><td><a href="https://youtu.be/vi8KavtcDlk" target="_blank" rel="noopener">Once You Learn This, Retiring ASAP Becomes Embarrassingly Simple</a></td><td>7 Nov</td><td>14 min</td><td>63.2K</td><td>118.8K</td><td>85%</td><td>6%</td><td>4.9</td><td>439</td><td>3.7</td><td>13</td></tr>
+        <tr><td><a href="https://youtu.be/FKaFpx6Alkw" target="_blank" rel="noopener">I&#x27;m (Politely) Begging You To Retire Before It’s Too Late…</a></td><td>14 Nov</td><td>25 min</td><td>26.5K</td><td>36.8K</td><td>68%</td><td>22%</td><td>3.9</td><td>218</td><td>5.9</td><td>1</td></tr>
+        <tr><td><a href="https://youtu.be/flyRNJqP_Xs" target="_blank" rel="noopener">How Many Retirees Actually Have $2 Million? (It’s Not What You Think)</a></td><td>21 Nov</td><td>25 min</td><td>23.2K</td><td>28.8K</td><td>62%</td><td>26%</td><td>2.7</td><td>111</td><td>3.9</td><td>0</td></tr>
+        <tr><td><a href="https://youtu.be/PpwlMBVzHoU" target="_blank" rel="noopener">If You’re 55, This Is The Plan I’d Use To Retire By 60</a></td><td>28 Nov</td><td>29 min</td><td>7.5K</td><td>9.3K</td><td>50%</td><td>24%</td><td>2.1</td><td>88</td><td>9.4</td><td>5</td></tr>
+        <tr><td><a href="https://youtu.be/ElFadzN04WI" target="_blank" rel="noopener">You’ve Been Lied To About Retirement Healthcare</a></td><td>5 Dec</td><td>22 min</td><td>17.7K</td><td>18.4K</td><td>57%</td><td>16%</td><td>2.5</td><td>54</td><td>2.9</td><td>2</td></tr>
+        <tr><td><a href="https://youtu.be/2LzRvluttk8" target="_blank" rel="noopener">Once Wealthy Retirees See This, They Stop Worrying About Investing</a></td><td>12 Dec</td><td>25 min</td><td>37.0K</td><td>37.6K</td><td>68%</td><td>17%</td><td>3.5</td><td>115</td><td>3.1</td><td>3</td></tr>
+        <tr><td><a href="https://youtu.be/djivWl5KmoU" target="_blank" rel="noopener">5 Signs You’re Financially Ahead of Most Retirees</a></td><td>19 Dec</td><td>23 min</td><td>n/a</td><td>10.4K</td><td>63%</td><td>19%</td><td>1.5</td><td>35</td><td>3.4</td><td>0</td></tr>
+      </table></div>
+      <p class="src" style="text-align:left">Non-subscribers and Suggested = share of the first 28 days' engaged views (or to date, if newer). Clicks = Rebrandly link clicks to 22 Dec. Leads traced = Root's "Main Channel Conversion Videos" list to 20 Dec.</p>
+    </div>
+  </details>
+  <div class="card t-yellow" style="margin-top:24px"><h3>What we can't compare yet</h3><p>Root's weekly lead report starts on 12 Oct, so there's no weekly total for the period before. Before that, Root tracked 22 leads to specific videos between 25 Jul and 12 Oct (about 2 a week) with a different method. Since 12 Oct it's 35 in 10 weeks (about 3.5 a week). If Root can share the weekly totals from July to October, we can close this gap.</p></div>
+</div></section>
+
+<section id="next"><div class="wrap">
+  <div class="head">
+    <span class="chip k mono">Part 7 · What This Points To</span>
+    <h2>Keep the one big video a week, and <span class="red">learn from every one</span></h2>
+    <p>The format works. From here we keep testing the mix of ideas, track what each video brings in, and use the growing data to sharpen what makes you different.</p>
+  </div>
+  <div class="g3">
+    <div class="card do t-green"><span class="col-label green">1 · We'll do more of</span>
+      <ul class="doc-l">
+        <li><span><b>Big "retire sooner" ideas</b> like <i>Once You Learn This</i> and <i>I'm (Politely) Begging You To Retire</i>: they bring reach and subscribers.</span></li>
+        <li><span><b>Specific plans by age</b> like <i>Retire By 60</i>: fewer views, the most clicks per view. Next: retire by 50, as viewers asked.</span></li>
+        <li><span><b>Healthcare before 65:</b> the theme viewers raise most.</span></li>
+        <li><span><b>Smaller-portfolio and singles versions</b> of the plans.</span></li>
+      </ul>
+    </div>
+    <div class="card do t-blue"><span class="col-label">2 · We'll keep tracking</span>
+      <ul class="doc-l">
+        <li><span><b>Clicks and leads per video:</b> a Rebrandly link on every video, read against Root's weekly lead report.</span></li>
+        <li><span><b>Which ideas bring reach and which bring leads,</b> so each month's mix has both.</span></li>
+        <li><span><b>What viewers ask in the comments,</b> theme by theme, as a source of next ideas.</span></li>
+        <li><span><b>Thumbnail tests</b> on new and older videos.</span></li>
+      </ul>
+    </div>
+    <div class="card do t-yellow"><span class="col-label" style="color:var(--amber)">3 · What more videos will show us</span>
+      <ul class="doc-l">
+        <li><span><b>Clear patterns:</b> 7 videos is a strong start, not yet a pattern. Every new video adds a data point on what works.</span></li>
+        <li><span><b>Your audience, in more detail:</b> who watches, what stage they're at, and what makes them book a call.</span></li>
+        <li><span><b>Your own angles:</b> what only you say, and how you stand out from other retirement creators.</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>About the data.</b> Long-form public videos only (over 3 minutes, no lives, no Shorts, and not the unlisted podcast versions of the weekly videos). Before = 9 Aug to 14 Oct 2026; since = 15 Oct to 20 Dec 2026 (67 days each). We started on 15 Oct (kickoff and deep dive); our first video went out on 7 Nov, and Ari's team published until 6 Nov. Engaged views, watch time, subscribers, traffic sources, audience and per-video numbers come from the YouTube Analytics API (pulled 22 Dec, data to 20 Dec). We use engaged views instead of views because YouTube changed how views are counted on 27 Aug. Impressions, click-through rate and new, returning and unique viewers come from YouTube Studio (Advanced mode, content type Videos). "Typical" = the median video. Comments = every comment on the 59 videos, read 22 Dec; keyword replies are short comments made only of the guide keywords; themes are matched by keywords and are approximate. Leads = Root's Ari Weekly Lead Report (12 Oct to 20 Dec) and Rebrandly link clicks (22 Dec).</p>
+  <p style="margin-top:14px">Prepared by Talking Heads · Private, for Ari Taublieb</p>
+</div></footer>
+<script>
+// Count the proof-of-work numbers up when they scroll into view
+(function () {
+  var els = document.querySelectorAll('.work-g b[data-n]');
+  if (!els.length || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return; io.unobserve(e.target);
+      var el = e.target, to = +el.dataset.n, t0 = null;
+      (function step(t) { if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1400), k = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(to * k).toLocaleString('en-GB'); if (p < 1) requestAnimationFrame(step); })(performance.now());
+    });
+  }, { threshold: .4 });
+  els.forEach(function (el) { el.textContent = '0'; io.observe(el); });
+})();
+
+// Highlight the nav link for the section in view
+(function () {
+  var links = [].slice.call(document.querySelectorAll('.links a'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function onScroll() {
+    var y = window.scrollY + 140, cur = -1;
+    secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+
+// Launch plan: switch between the week-by-week list and the calendar
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.lp-tabs [role=tab]'));
+  if (!tabs.length) return;
+  function show(t) {
+    tabs.forEach(function (x) {
+      var on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { show(t); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length]; show(n); n.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
+
